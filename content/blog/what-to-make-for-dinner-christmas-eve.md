@@ -94,7 +94,7 @@ Build-your-own meals keep everyone happy and let kids help.
 
 ## How do you plan Christmas Eve and Christmas Day together?
 
-Treat the two days as one menu. It saves money, time and fridge space.
+Treat the two days as one menu. It saves money, time and fridge space. If Christmas Day itself needs to be low-effort, these [easy Christmas dinner ideas for when you're short on time](../easy-dinner-ideas-christmas/) pair well.
 
 ### Shop once
 

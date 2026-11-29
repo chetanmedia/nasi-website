@@ -53,3 +53,4 @@
 - 2026-11-28 | google-doc-recipe-card-template | Google Docs Recipe Card Template | ~1570 words | google doc recipe card template (today's row already published; oldest planned)
 - 2026-11-28 | new-years-eve-dinner-ideas | New Year's Eve Dinner Ideas | ~1040 words | new years eve dinner ideas (catch-up)
 - 2026-11-28 | bean-and-ham-soup-recipes | Ham and Bean Soup Recipes | ~950 words | bean and ham soup recipes (catch-up)
+- 2026-11-29 | easy-dinner-ideas-christmas | Easy Christmas Dinner When You Are Short on Time | ~1129 words | easy dinner ideas christmas (today's row already published; oldest planned)
