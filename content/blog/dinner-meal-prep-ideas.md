@@ -71,7 +71,7 @@ Pick two or three from different groups so the week has variety.
 23. **Marinated chicken or pork.** Bag it with marinade, then grill or pan-sear on the night.
 24. **Taco night.** Cook the filling ahead and set out toppings when it is time to eat.
 
-Want more protein in the mix? Our [high-protein meal prep ideas](../meal-prep-ideas-high-protein/) have plenty, and the [vegetarian meal prep ideas](../veg-meal-prep-ideas/) cover meat-free weeks.
+Want more protein in the mix? Our [high-protein meal prep ideas](../meal-prep-ideas-high-protein/) have plenty, and the [vegetarian meal prep ideas](../veg-meal-prep-ideas/) cover meat-free weeks. For one budget-friendly protein done six ways, try these [ground turkey meal prep ideas](../meal-prep-ideas-with-ground-turkey/).
 
 ## How do I plan a week of meal prep dinners?
 

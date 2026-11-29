@@ -54,3 +54,5 @@
 - 2026-11-28 | new-years-eve-dinner-ideas | New Year's Eve Dinner Ideas | ~1040 words | new years eve dinner ideas (catch-up)
 - 2026-11-28 | bean-and-ham-soup-recipes | Ham and Bean Soup Recipes | ~950 words | bean and ham soup recipes (catch-up)
 - 2026-11-29 | easy-dinner-ideas-christmas | Easy Christmas Dinner When You Are Short on Time | ~1129 words | easy dinner ideas christmas (today's row already published; oldest planned)
+- 2026-11-29 | how-to-save-recipes-on-iphone | How to Save Recipes on iPhone: Notes, Safari or a Recipe App? | ~1089 words | how to save recipes on iphone (catch-up)
+- 2026-11-29 | meal-prep-ideas-with-ground-turkey | Meal Prep Ideas With Ground Turkey | ~938 words | meal prep ideas with ground turkey (catch-up)

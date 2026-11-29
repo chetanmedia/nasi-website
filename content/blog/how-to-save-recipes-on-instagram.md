@@ -36,7 +36,7 @@ Go to your profile, tap the menu in the top corner, and choose **Saved**. Everyt
 
 ## How do you organize saved recipes into Instagram collections?
 
-A single Saved list gets messy fast. Collections fix that.
+A single Saved list gets messy fast. Collections fix that. (If your recipes are scattered beyond Instagram too, see [how to save recipes on iPhone](../how-to-save-recipes-on-iphone/) for Notes, Safari and app options.)
 
 ### Create a collection
 

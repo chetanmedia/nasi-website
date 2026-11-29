@@ -122,7 +122,7 @@ If your store has a weekly flyer or app, glance at it before Step 3. Let what is
 
 ### Cook once, eat twice
 
-Big-batch meals like chili, soup, curry and stew cost less per serving and give you a free dinner later in the week. They also freeze well.
+Big-batch meals like chili, soup, curry and stew cost less per serving and give you a free dinner later in the week. They also freeze well. Ground turkey is a cheap base for this, and these [ground turkey meal prep ideas](../meal-prep-ideas-with-ground-turkey/) show how one batch becomes several meals.
 
 ### Use the freezer as a pause button
 
