@@ -94,7 +94,7 @@ There is no single cheapest app. It depends on where your recipes start.
 - **Mostly recipe websites?** A web clipper like Paprika or Copy Me That may suit you better.
 - **Both?** ReciMe's strength is handling both in one place, and that is a fair reason to pay for it.
 
-For a wider look at the options, see our roundup of [apps like ReciMe](../apps-like-recime/) and our guide to the [best recipe apps](../recipe-app-best/).
+For what the app is like to use day to day, see our full [ReciMe review](../recime-review/). For a wider look at the options, see our roundup of [apps like ReciMe](../apps-like-recime/), our [ReciMe vs Paprika](../recime-vs-paprika/) comparison and our guide to the [best recipe apps](../recipe-app-best/).
 
 ## Is ReciMe worth paying for?
 

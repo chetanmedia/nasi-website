@@ -115,7 +115,7 @@ ReciMe is one of several apps that try to turn social posts into recipes. Here i
 | Platforms | iPhone, Android | iPhone | iPhone, Android, Mac, Windows | iPhone, Android, web |
 | Price | Free tier, Plus reported at $39.99/yr | Free with 3 imports a week, Pro $29.99/yr | One-time purchase per platform | Free tier, paid upgrade |
 
-If you want a wider look, our list of [apps like ReciMe](../apps-like-recime/) goes deeper on each alternative.
+If you want a wider look, our list of [apps like ReciMe](../apps-like-recime/) goes deeper on each alternative, and the head-to-head guides on [ReciMe vs Paprika](../recime-vs-paprika/) and [ReciMe vs Recipe Keeper](../recime-vs-recipe-keeper/) compare it feature by feature.
 
 ## Who should use ReciMe?
 
