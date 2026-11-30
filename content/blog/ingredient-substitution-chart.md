@@ -57,7 +57,7 @@ Baking powder is baking soda plus an acid, so you can make it from baking soda a
 
 ## Flavor swaps
 
-Fresh herbs to dried is roughly **3 to 1**. Add dried herbs early in cooking so they soften. Add fresh herbs at the end.
+Fresh herbs to dried is roughly **3 to 1**. Add dried herbs early in cooking so they soften. Add fresh herbs at the end. If a swap leaves you converting between weight and volume, our [grams to cups chart](../grams-to-cups/) has the common baking ingredients.
 
 ## Keep your swaps with the recipe
 

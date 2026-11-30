@@ -57,3 +57,5 @@
 - 2026-11-29 | how-to-save-recipes-on-iphone | How to Save Recipes on iPhone: Notes, Safari or a Recipe App? | ~1089 words | how to save recipes on iphone (catch-up)
 - 2026-11-29 | meal-prep-ideas-with-ground-turkey | Meal Prep Ideas With Ground Turkey | ~938 words | meal prep ideas with ground turkey (catch-up)
 - 2026-11-30 | paprika-recipe-manager | Paprika Recipe Manager Review: Still Worth It? | ~1750 words | paprika recipe manager (today's row already published; oldest planned)
+- 2026-11-30 | grams-to-cups | Grams to Cups: Flour, Sugar, Butter and More | ~1120 words | grams to cups (catch-up)
+- 2026-11-30 | air-fryer-recipes-chicken | Air Fryer Chicken Recipes | ~1250 words | air fryer recipes chicken (catch-up)

@@ -49,7 +49,7 @@ Everything else falls out of those. Half a cup is two quarter cups, so 8 tablesp
 - **Liquids:** use a clear measuring jug at eye level.
 - **Dry ingredients:** spoon flour into the cup and level it with a knife. Scooping straight from the bag packs it down and can add up to a fifth more flour.
 - **Sticky things like honey:** lightly oil the spoon first and it slides right out.
-- **Baking:** if a recipe gives grams, use a scale. It is more accurate than any cup.
+- **Baking:** if a recipe gives grams, use a scale. It is more accurate than any cup. No scale? Our [grams to cups chart for flour, sugar and butter](../grams-to-cups/) gets you close.
 
 ## Scaling a recipe without the maths
 

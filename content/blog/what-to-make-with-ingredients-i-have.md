@@ -155,4 +155,6 @@ If you are just starting to build that collection, here is [how to save recipes 
 - Finish with something fresh, sour or crunchy.
 - Keep a short list of pantry staples stocked.
 
+If chicken is the one thing you always have, these [air fryer chicken ideas](../air-fryer-recipes-chicken/) cover quick, crispy and cozy nights.
+
 That's really all it takes. Open the fridge, pick a template, and dinner is closer than you think.
