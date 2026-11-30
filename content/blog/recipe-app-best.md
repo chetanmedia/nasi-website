@@ -82,7 +82,7 @@ If your recipes mostly come from food blogs and big recipe sites, the older orga
 
 ### Paprika
 
-Paprika has been a favorite with serious home cooks for years. It has a built-in browser: open a recipe page, tap a button, and it pulls the recipe out of the clutter. It handles meal planning, grocery lists, scaling and pantry tracking, and it stores recipes on your device so you can cook offline.
+Paprika has been a favorite with serious home cooks for years. It has a built-in browser: open a recipe page, tap a button, and it pulls the recipe out of the clutter. It handles meal planning, grocery lists, scaling and pantry tracking, and it stores recipes on your device so you can cook offline. Read our [Paprika Recipe Manager review](../paprika-recipe-manager/) for the full picture on cost and features.
 
 **Price:** A one-time purchase, sold separately for each platform (mobile and desktop). On the US App Store the iPhone and iPad version has been listed at $4.99, but check your store, since prices vary by region and change during sales.
 

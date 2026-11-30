@@ -30,7 +30,7 @@ ReciMe's pitch is getting recipes out of social media. You share a post from Tik
 
 ### Paprika: web-first and offline
 
-Paprika has been around for years and has a loyal following. It includes a browser inside the app. You open a recipe page, tap to save, and Paprika pulls out the ingredients and steps. Recipes are stored on your device and sync between your devices through a free Paprika cloud account, so you can cook without a connection.
+Paprika has been around for years and has a loyal following. It includes a browser inside the app. You open a recipe page, tap to save, and Paprika pulls out the ingredients and steps. Recipes are stored on your device and sync between your devices through a free Paprika cloud account, so you can cook without a connection. Our full [Paprika Recipe Manager review](../paprika-recipe-manager/) covers its pricing and features in more detail.
 
 ## How do ReciMe and Paprika compare side by side?
 
