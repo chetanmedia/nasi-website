@@ -60,3 +60,5 @@
 - 2026-11-30 | grams-to-cups | Grams to Cups: Flour, Sugar, Butter and More | ~1120 words | grams to cups (catch-up)
 - 2026-11-30 | air-fryer-recipes-chicken | Air Fryer Chicken Recipes | ~1250 words | air fryer recipes chicken (catch-up)
 - 2026-12-01 | recipe-keeper-vs-paprika | Recipe Keeper vs Paprika: A Side-by-Side Comparison | ~2000 words | recipe keeper vs paprika (today's row already published; oldest planned)
+- 2026-12-01 | how-to-meal-prep | New Year Meal Prep: Start the Year With a Plan | ~1190 words | how to meal prep (catch-up)
+- 2026-12-01 | app-recipe-keeper | Best Recipe Keeper Apps for iPhone | ~1580 words | app recipe keeper (catch-up)
