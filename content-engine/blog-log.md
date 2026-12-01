@@ -59,3 +59,4 @@
 - 2026-11-30 | paprika-recipe-manager | Paprika Recipe Manager Review: Still Worth It? | ~1750 words | paprika recipe manager (today's row already published; oldest planned)
 - 2026-11-30 | grams-to-cups | Grams to Cups: Flour, Sugar, Butter and More | ~1120 words | grams to cups (catch-up)
 - 2026-11-30 | air-fryer-recipes-chicken | Air Fryer Chicken Recipes | ~1250 words | air fryer recipes chicken (catch-up)
+- 2026-12-01 | recipe-keeper-vs-paprika | Recipe Keeper vs Paprika: A Side-by-Side Comparison | ~2000 words | recipe keeper vs paprika (today's row already published; oldest planned)
