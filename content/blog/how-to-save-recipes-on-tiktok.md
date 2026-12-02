@@ -112,7 +112,7 @@ It depends on how likely you are to cook the dish. Here is a quick way to decide
 | Writing it by hand | 10 to 15 minutes | Yes | Depends where you save it | One or two keepers |
 | Recipe app import | Under a minute | Yes | Yes | Anything you will actually cook |
 
-A simple habit that works: bookmark freely while you scroll, then once a week go through your saves. Anything you still want to cook gets turned into a written recipe. Anything else can stay as a bookmark or be removed.
+A simple habit that works: bookmark freely while you scroll, then once a week go through your saves. Anything you still want to cook gets turned into a written recipe. Anything else can stay as a bookmark or be removed. For a full breakdown of the no-cost options, see [how to save TikTok recipes for free](../saving-tiktok-recipes/).
 
 ## How do you keep TikTok recipes organized once you save them?
 

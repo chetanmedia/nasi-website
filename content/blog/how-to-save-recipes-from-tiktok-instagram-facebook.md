@@ -67,7 +67,7 @@ All three apps save a *pointer to a video*, not the recipe itself. That causes t
 
 ## The better way: turn the reel into a real recipe
 
-The fix is to get the recipe *out* of the video and into one place where it is written down. You can type it out yourself, or let an app do it.
+The fix is to get the recipe *out* of the video and into one place where it is written down. You can type it out yourself, or let an app do it. If you want to stay on a zero budget, here is [how to save TikTok recipes for free and keep the amounts](../saving-tiktok-recipes/).
 
 This is exactly what [Nasi](../../) was built for:
 
