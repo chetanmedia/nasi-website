@@ -47,7 +47,7 @@ These are the cozy, old-school versions most families grew up with.
 
 ## What are easy slow cooker and Instant Pot versions?
 
-Hands-off cooking is perfect for beans.
+Hands-off cooking is perfect for beans. If you like this method, try our [slow cooker chili base recipe and variations](../chili-recipe-for-slow-cooker/) too.
 
 7. **Slow cooker ham and bean soup.** Everything in the pot in the morning, dinner by evening.
 8. **Instant Pot ham and bean soup.** Dried beans, no soaking, done in about an hour with pressure and release time.

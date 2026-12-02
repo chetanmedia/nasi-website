@@ -63,3 +63,5 @@
 - 2026-12-01 | how-to-meal-prep | New Year Meal Prep: Start the Year With a Plan | ~1190 words | how to meal prep (catch-up)
 - 2026-12-01 | app-recipe-keeper | Best Recipe Keeper Apps for iPhone | ~1580 words | app recipe keeper (catch-up)
 - 2026-12-02 | saving-tiktok-recipes | How to Save TikTok Recipes for Free (and Keep the Amounts) | ~1510 words | saving tiktok recipes (today's row already published; oldest planned)
+- 2026-12-02 | monthly-grocery-budget-for-one | Monthly Grocery Budget for One Person (With a Sample Week) | ~1270 words | monthly grocery budget for one (catch-up)
+- 2026-12-02 | chili-recipe-for-slow-cooker | Slow Cooker Chili: The Base Recipe and 5 Variations | ~1060 words | chili recipe for slow cooker (catch-up)

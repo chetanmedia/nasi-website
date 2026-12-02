@@ -110,7 +110,7 @@ Step 2 above matters most here. Building meals around what you already own means
 
 ### Pick recipes that share ingredients
 
-If you buy a bunch of cilantro for tacos, plan a curry or rice bowl later in the week that uses the rest. If you buy a big pack of chicken thighs, use it in two different meals. Shared ingredients are the quiet secret of cheap weeks.
+If you buy a bunch of cilantro for tacos, plan a curry or rice bowl later in the week that uses the rest. If you buy a big pack of chicken thighs, use it in two different meals. Shared ingredients are the quiet secret of cheap weeks. Cooking alone? Here is how to set a [monthly grocery budget for one person](../monthly-grocery-budget-for-one/), with a sample week.
 
 ### Lean on low-cost staples
 
