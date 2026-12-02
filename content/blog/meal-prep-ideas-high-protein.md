@@ -1,6 +1,6 @@
 ---
 title: High-Protein Meal Prep Ideas
-description: High-protein meal prep ideas for breakfast, lunch, dinner and snacks, plus a simple Sunday plan and safe fridge times so a protein-packed week takes one session.
+description: High-protein meal prep ideas for breakfast, lunch, dinner and snacks, plus a simple Sunday plan and safe fridge times for a protein-packed week.
 date: 2026-11-20
 cluster: PLAN
 cover: salmon

@@ -1,6 +1,6 @@
 ---
 title: Thanksgiving Dressing and Stuffing Recipes
-description: Thanksgiving dressing and stuffing recipes for every table, from classic sage to cornbread and sausage, with bread ratios, make-ahead steps and safe baking tips.
+description: Thanksgiving dressing and stuffing recipes, from classic sage to cornbread and sausage, with bread ratios, make-ahead steps and safe baking tips.
 date: 2026-11-03
 cluster: SEAS
 cover: shak
