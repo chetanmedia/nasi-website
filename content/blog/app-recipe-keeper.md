@@ -69,7 +69,7 @@ Copy Me That is a simple, affordable clipper. A browser extension and app save r
 
 ### Recipe Keeper
 
-Recipe Keeper feels like a well-organized family binder. You can import from websites, type your own recipes, add photos and sort everything into categories and courses. It runs on iPhone, iPad, Android, Windows and Mac, which makes it a natural pick for households with mixed devices.
+Recipe Keeper feels like a well-organized family binder. You can import from websites, type your own recipes, add photos and sort everything into categories and courses. It runs on iPhone, iPad, Android, Windows and Mac, which makes it a natural pick for households with mixed devices. Our [in-depth Recipe Keeper review](../recipe-keeper/) covers its free version, paid upgrade and alternatives.
 
 **Price:** Free to start, with a paid upgrade inside the app. Check your store page for the current price where you live.
 

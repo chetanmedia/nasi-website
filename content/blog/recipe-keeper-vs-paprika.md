@@ -109,7 +109,7 @@ That means your total cost depends on how many kinds of devices you use. Phone o
 
 ### Recipe Keeper pricing
 
-Recipe Keeper is free to download, with limits on the free version. A paid upgrade is sold inside the app and unlocks more recipes and sync across devices. Prices differ by platform and region and have changed over the years, so the in-app purchase list on your own store page is the only number you should trust.
+Recipe Keeper is free to download, with limits on the free version. A paid upgrade is sold inside the app and unlocks more recipes and sync across devices. Prices differ by platform and region and have changed over the years, so the in-app purchase list on your own store page is the only number you should trust. Our [Recipe Keeper review](../recipe-keeper/) explains how to check it and what the upgrade adds.
 
 ### Which costs less over time?
 

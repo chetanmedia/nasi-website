@@ -32,7 +32,7 @@ ReciMe's whole pitch is saving recipes from social posts. You share a TikTok, In
 
 ### Recipe Keeper: built for a home recipe box
 
-Recipe Keeper has been around for years as a digital recipe box. You add recipes from websites, type in your own, attach photos, and sort everything into categories. Its strength is keeping one tidy collection on many devices, including a computer, which matters if you like planning at a desk.
+Recipe Keeper has been around for years as a digital recipe box. You add recipes from websites, type in your own, attach photos, and sort everything into categories. Its strength is keeping one tidy collection on many devices, including a computer, which matters if you like planning at a desk. For pricing and the free version's limits, see our full [Recipe Keeper review](../recipe-keeper/).
 
 ### The short version
 
