@@ -66,3 +66,5 @@
 - 2026-12-02 | monthly-grocery-budget-for-one | Monthly Grocery Budget for One Person (With a Sample Week) | ~1270 words | monthly grocery budget for one (catch-up)
 - 2026-12-02 | chili-recipe-for-slow-cooker | Slow Cooker Chili: The Base Recipe and 5 Variations | ~1060 words | chili recipe for slow cooker (catch-up)
 - 2026-12-03 | recipe-keeper | Recipe Keeper Review: Pricing, Pro Version and Alternatives | ~1770 words | recipe keeper (today's row already published; oldest planned)
+- 2026-12-03 | how-to-meal-prep-for-week | How to Meal Prep for the Week: A Sunday Game Plan | ~1260 words | how to meal prep for week (catch-up)
+- 2026-12-03 | recipe-card-template-free | Free Recipe Card Templates (Editable and Printable) | ~1060 words | recipe card template free (catch-up)

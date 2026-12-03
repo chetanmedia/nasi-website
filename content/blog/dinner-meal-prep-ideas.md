@@ -87,7 +87,7 @@ Eat the most delicate food first. Fish and fresh-topped bowls go on Monday and T
 
 ### Write one shopping list
 
-Group ingredients so you buy onions, garlic and grains once for every recipe. Our guide on [how to meal plan for a week](../how-to-meal-plan-for-a-week/) walks through turning a menu into a grocery list.
+Group ingredients so you buy onions, garlic and grains once for every recipe. Our guide on [how to meal plan for a week](../how-to-meal-plan-for-a-week/) walks through turning a menu into a grocery list, and our guide on [how to meal prep for the week](../how-to-meal-prep-for-week/) turns that list into a two-hour Sunday session.
 
 ## What does a Sunday prep session look like?
 

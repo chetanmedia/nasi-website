@@ -26,7 +26,7 @@ Think of meal prep as three small jobs: plan, shop and cook. Keep each one short
 
 ### Step 1: Choose one meal to prep
 
-Pick the meal that causes the most stress. For many people it is lunch on workdays. For others it is weeknight dinner. Prep just that meal for 3 or 4 days at first.
+Pick the meal that causes the most stress. For many people it is lunch on workdays. For others it is weeknight dinner. Prep just that meal for 3 or 4 days at first. When you are ready for a full session, follow our [hour-by-hour Sunday meal prep plan](../how-to-meal-prep-for-week/).
 
 ### Step 2: Pick two recipes, not five
 

@@ -20,7 +20,7 @@ To make a family recipe book, gather every recipe you can find, choose the ones 
 
 ## Why make a family recipe book at all?
 
-Family recipes are fragile. They live on one stained index card, in one relative's memory, or in a video someone sent years ago. When that card gets lost or that person is no longer around to ask, the dish can disappear with them.
+Family recipes are fragile. They live on one stained index card, in one relative's memory, or in a video someone sent years ago. When that card gets lost or that person is no longer around to ask, the dish can disappear with them. Writing them onto [free printable recipe cards](../recipe-card-template-free/) is an easy first step.
 
 A family recipe book fixes that. It gives everyone the same, tested version of each dish. It also captures the stories: who made the pie every year, why the stuffing has raisins, what "a handful" actually meant. That is the part people treasure most.
 

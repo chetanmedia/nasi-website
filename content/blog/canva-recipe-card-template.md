@@ -20,7 +20,7 @@ To make a recipe card in Canva, search "recipe card" in the template library, pi
 
 ## Why make recipe cards in Canva?
 
-Canva is free to start, runs in a browser or on your phone, and handles the design part for you. You don't need to know anything about layouts or fonts.
+Canva is free to start, runs in a browser or on your phone, and handles the design part for you. You don't need to know anything about layouts or fonts. If you want ready-to-copy layouts that also work in Docs or Word, see our [free recipe card templates](../recipe-card-template-free/).
 
 ### What it's good for
 

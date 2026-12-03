@@ -29,7 +29,7 @@ Not every dish survives the fridge. The ones that do share a few traits.
 
 ### Sauce is your friend
 
-Food sitting in a sauce or broth stays moist. That's why curries, stews and chili often taste better the next day. The flavors settle in and nothing dries out.
+Food sitting in a sauce or broth stays moist. That's why curries, stews and chili often taste better the next day. The flavors settle in and nothing dries out. To cook a week of them in one go, use our [Sunday game plan for weekly meal prep](../how-to-meal-prep-for-week/).
 
 ### Sturdy ingredients last longer
 

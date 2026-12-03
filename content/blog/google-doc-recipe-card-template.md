@@ -32,7 +32,7 @@ Google Docs isn't a design tool, and that's the point. It's plain, fast and almo
 
 ### Where it falls short
 
-If you want illustrated borders, fancy fonts and photo backgrounds, Docs will feel limited. In that case, our guide to the [Canva recipe card template](../canva-recipe-card-template/) is a better fit. Lots of people do both: type in Docs, design in Canva.
+If you want illustrated borders, fancy fonts and photo backgrounds, Docs will feel limited. In that case, our guide to the [Canva recipe card template](../canva-recipe-card-template/) is a better fit. Lots of people do both: type in Docs, design in Canva. For three copy-and-paste layouts and a card size chart, see our [free editable recipe card templates](../recipe-card-template-free/).
 
 ## How do you make a recipe card template in Google Docs?
 
