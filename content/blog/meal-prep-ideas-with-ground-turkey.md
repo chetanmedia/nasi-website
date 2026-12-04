@@ -44,7 +44,7 @@ Bowls are the classic. Grain on the bottom, turkey in the middle, vegetables and
 These are perfect for cooking once and eating for weeks.
 
 7. **Baked turkey meatballs.** Bake a tray, freeze flat, then add to pasta, subs or soup.
-8. **Turkey chili.** Beans, tomatoes and spices. It tastes better on day two.
+8. **Turkey chili.** Beans, tomatoes and spices. It tastes better on day two. Our [turkey chili recipes for busy weeknights](../turkey-and-chili-recipe/) have 20 versions to rotate.
 9. **Turkey stuffed peppers.** Fill with turkey, rice and tomato sauce, top with cheese and bake.
 10. **Turkey and vegetable soup.** Carrots, celery, zucchini and small pasta in broth. Freeze without the pasta for best texture.
 11. **Turkey bolognese.** A big pot of sauce freezes in portions for quick pasta nights.

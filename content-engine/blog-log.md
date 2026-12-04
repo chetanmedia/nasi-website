@@ -68,3 +68,4 @@
 - 2026-12-03 | recipe-keeper | Recipe Keeper Review: Pricing, Pro Version and Alternatives | ~1770 words | recipe keeper (today's row already published; oldest planned)
 - 2026-12-03 | how-to-meal-prep-for-week | How to Meal Prep for the Week: A Sunday Game Plan | ~1260 words | how to meal prep for week (catch-up)
 - 2026-12-03 | recipe-card-template-free | Free Recipe Card Templates (Editable and Printable) | ~1060 words | recipe card template free (catch-up)
+- 2026-12-04 | turkey-and-chili-recipe | Turkey Chili Recipes for Busy Weeknights | ~1400 words | turkey and chili recipe (today's row already published; oldest planned)
