@@ -16,7 +16,7 @@ faq:
     a: Check the caption and the comments first, since many creators list amounts there. If they are spoken in the video, you can pause and write them down, or use an app like Nasi that watches the video, listens to the creator and reads the caption to write out the ingredient list for you.
 ---
 
-There are three ways to save recipes on TikTok: tap the bookmark icon to add the video to your Favorites, sort those favorites into Collections, or turn the video into a written recipe that lives outside the app. The first two take a second but break if the creator deletes the post. The third takes a little longer and never breaks, because you keep the ingredients and steps yourself.
+There are three ways to save recipes on TikTok: tap the bookmark icon to add the video to your Favorites, sort those favorites into Collections, or turn the video into a written recipe that lives outside the app. The first two take a second but break if the creator deletes the post. The third takes a little longer and never breaks, because you keep the ingredients and steps yourself. Here is [how to turn a cooking video into a written recipe](../app-to-save-tiktok-recipes/) step by step.
 
 Here is how each one works, when to use it, and how to stop losing the recipes you actually want to cook.
 

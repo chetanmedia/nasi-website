@@ -69,3 +69,5 @@
 - 2026-12-03 | how-to-meal-prep-for-week | How to Meal Prep for the Week: A Sunday Game Plan | ~1260 words | how to meal prep for week (catch-up)
 - 2026-12-03 | recipe-card-template-free | Free Recipe Card Templates (Editable and Printable) | ~1060 words | recipe card template free (catch-up)
 - 2026-12-04 | turkey-and-chili-recipe | Turkey Chili Recipes for Busy Weeknights | ~1400 words | turkey and chili recipe (today's row already published; oldest planned)
+- 2026-12-04 | app-to-save-tiktok-recipes | How to Turn a Cooking Video Into a Written Recipe | ~1190 words | app to save tiktok recipes (catch-up)
+- 2026-12-04 | recipe-app-free | Best Free Recipe Apps With No Paywall Surprises | ~1750 words | recipe app free (catch-up)

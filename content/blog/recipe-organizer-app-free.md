@@ -22,7 +22,7 @@ The best free recipe organizer app is the one whose free plan fits how you actua
 
 ## What makes a free recipe organizer app worth using?
 
-A recipe organizer has one job: get a recipe out of wherever you found it and into a place where you can find it and cook from it later. Free plans differ a lot in how well they do that job.
+A recipe organizer has one job: get a recipe out of wherever you found it and into a place where you can find it and cook from it later. Free plans differ a lot in how well they do that job. If you want to see where each paywall kicks in, read our guide to [free recipe apps with no paywall surprises](../recipe-app-free/).
 
 ### The four things we checked
 

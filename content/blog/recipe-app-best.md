@@ -140,7 +140,7 @@ Yummly, once one of the most popular recipe apps, shut down its website and apps
 
 ## What is the best free recipe app?
 
-Most apps on this list have a useful free tier. The right one depends on how many recipes you save:
+Most apps on this list have a useful free tier. The right one depends on how many recipes you save, and our comparison of [free recipe apps with no paywall surprises](../recipe-app-free/) shows where each free tier stops:
 
 - **Saving a few video recipes a week:** Nasi's free plan gives you 3 imports every week, plus scanning and manual recipes.
 - **Clipping lots of web recipes on a budget:** Copy Me That's free tier, then Premium if you outgrow it.

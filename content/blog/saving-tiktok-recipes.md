@@ -130,7 +130,7 @@ If you loved it, keep it and add a note ("used less chili," "doubled the garlic"
 
 Downloading is fine as a backup, but it is not a great way to cook. A video takes up storage, cannot be searched, and still makes you scrub back and forth for amounts. Some creators also turn downloads off.
 
-If a recipe really matters to you, a written copy is better. Text is tiny, searchable, easy to scale and easy to read at arm's length while you stir. Always keep the creator's name with it, so you can find their account and credit them when you share it.
+If a recipe really matters to you, a written copy is better. Text is tiny, searchable, easy to scale and easy to read at arm's length while you stir. Always keep the creator's name with it, so you can find their account and credit them when you share it. For a step-by-step method, see [how to turn a cooking video into a written recipe](../app-to-save-tiktok-recipes/).
 
 ## What about food safety when following TikTok recipes?
 
