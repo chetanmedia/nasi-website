@@ -72,3 +72,5 @@
 - 2026-12-04 | app-to-save-tiktok-recipes | How to Turn a Cooking Video Into a Written Recipe | ~1190 words | app to save tiktok recipes (catch-up)
 - 2026-12-04 | recipe-app-free | Best Free Recipe Apps With No Paywall Surprises | ~1750 words | recipe app free (catch-up)
 - 2026-12-05 | grocery-budget-calculator | Grocery Budget Calculator: How Much Should You Spend on Food? | ~1540 words | grocery budget calculator (today's row already published; oldest planned)
+- 2026-12-05 | good-super-bowl-food | Good Super Bowl Food: Crowd-Pleasers That Travel | ~1070 words | good super bowl food (catch-up)
+- 2026-12-05 | soup-recipes-butternut-squash | Butternut Squash Soup Recipes | ~1030 words | soup recipes butternut squash (catch-up)
