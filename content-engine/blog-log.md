@@ -71,3 +71,4 @@
 - 2026-12-04 | turkey-and-chili-recipe | Turkey Chili Recipes for Busy Weeknights | ~1400 words | turkey and chili recipe (today's row already published; oldest planned)
 - 2026-12-04 | app-to-save-tiktok-recipes | How to Turn a Cooking Video Into a Written Recipe | ~1190 words | app to save tiktok recipes (catch-up)
 - 2026-12-04 | recipe-app-free | Best Free Recipe Apps With No Paywall Surprises | ~1750 words | recipe app free (catch-up)
+- 2026-12-05 | grocery-budget-calculator | Grocery Budget Calculator: How Much Should You Spend on Food? | ~1540 words | grocery budget calculator (today's row already published; oldest planned)
