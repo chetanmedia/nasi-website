@@ -146,6 +146,6 @@ Some people use both kinds of app: a classic recipe keeper for blog recipes and 
 
 ## So, is Recipe Keeper worth it?
 
-For a family recipe box that works on almost any device, Recipe Keeper is a reliable, sensible choice, and the free version makes it easy to test. Check the in-app purchase list for the current price before you upgrade, and make sure it covers the devices you use.
+For a family recipe box that works on almost any device, Recipe Keeper is a reliable, sensible choice, and the free version makes it easy to test. Check the in-app purchase list for the current price before you upgrade, and make sure it covers the devices you use. To see how it stacks up against other options, read our comparison of [digital cookbook apps that replace a recipe binder](../digital-cookbook/).
 
 If your recipes mostly start in your social feed, though, a recipe keeper built for websites will leave you typing out amounts by hand. In that case, try a video-first app with five of your saved reels and see which one you reach for after a week.

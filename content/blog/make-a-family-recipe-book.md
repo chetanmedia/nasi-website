@@ -166,6 +166,6 @@ If you are starting with holiday dishes, our list of [Southern Thanksgiving reci
 
 The slowest part of a family recipe book is getting everything into one consistent format. That is where [Nasi](../../) helps. Scan a photo of a handwritten card or a cookbook page and Nasi turns it into a clean recipe with ingredients and numbered steps. You can also paste text from a message, upload a PDF with one recipe in it, type a recipe in by hand, or share a TikTok, Instagram or Facebook cooking video and Nasi will write it up for you (here is [how saving from social video works](../how-to-save-recipes-from-tiktok-instagram-facebook/)).
 
-Everything lands in a searchable cookbook, so you can make a "Family Recipes" collection, scale servings for a big gathering, and cook from it with hands-free cook mode. Once the collection feels complete, you have a tidy, tested set of recipes ready to print.
+Everything lands in a searchable cookbook, so you can make a "Family Recipes" collection, scale servings for a big gathering, and cook from it with hands-free cook mode. Once the collection feels complete, you have a tidy, tested set of recipes ready to print. If you are still choosing where to keep them, see our guide to [the best digital cookbook apps](../digital-cookbook/).
 
 Start with one recipe this week. Scan the card you would least want to lose. The rest of the book grows from there.
