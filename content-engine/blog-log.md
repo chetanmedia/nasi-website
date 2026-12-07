@@ -76,3 +76,5 @@
 - 2026-12-05 | soup-recipes-butternut-squash | Butternut Squash Soup Recipes | ~1030 words | soup recipes butternut squash (catch-up)
 - 2026-12-06 | digital-cookbook | Best Digital Cookbook Apps to Replace Your Recipe Binder | ~1580 words | digital cookbook (today's row already published; oldest planned)
 - 2026-12-07 | meal-planning-app-free | Free Meal Planning Apps That Are Actually Good | ~2100 words | meal planning app free (today's row already published; oldest planned)
+- 2026-12-07 | super-bowl-food-party | Super Bowl Party Food Plan (With a Shared Grocery List) | ~1250 words | super bowl food party (catch-up)
+- 2026-12-07 | how-to-print-pinterest-recipes | How to Save and Print Pinterest Recipes Without the Ads | ~1150 words | how to print pinterest recipes (catch-up)
