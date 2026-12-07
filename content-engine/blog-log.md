@@ -75,3 +75,4 @@
 - 2026-12-05 | good-super-bowl-food | Good Super Bowl Food: Crowd-Pleasers That Travel | ~1070 words | good super bowl food (catch-up)
 - 2026-12-05 | soup-recipes-butternut-squash | Butternut Squash Soup Recipes | ~1030 words | soup recipes butternut squash (catch-up)
 - 2026-12-06 | digital-cookbook | Best Digital Cookbook Apps to Replace Your Recipe Binder | ~1580 words | digital cookbook (today's row already published; oldest planned)
+- 2026-12-07 | meal-planning-app-free | Free Meal Planning Apps That Are Actually Good | ~2100 words | meal planning app free (today's row already published; oldest planned)
