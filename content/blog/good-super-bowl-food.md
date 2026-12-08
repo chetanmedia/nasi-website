@@ -53,7 +53,7 @@ This is when people get hungry. Bring out the warm, filling bites.
 
 ## What heartier food works at halftime?
 
-Halftime is a natural break for something more like a meal.
+Halftime is a natural break for something more like a meal. Need more options? Here are [35 game day recipe ideas](../super-bowl-food-ideas/) grouped by dips, wings and mains.
 
 15. **Big pot of chili.** Set out shredded cheese, sour cream, green onions and chips as toppings. A [slow cooker chili](../chili-recipe-for-slow-cooker/) is the easiest to transport.
 16. **Pulled pork or chicken.** Cook it low and slow the day before, then reheat with a splash of broth.

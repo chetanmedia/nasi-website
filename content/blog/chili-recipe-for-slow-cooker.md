@@ -61,7 +61,7 @@ Use the base method and swap a few ingredients.
 
 ### 1. Turkey chili
 
-Swap the beef for 2 lb ground turkey and use chicken broth. Add an extra teaspoon of cumin and a pinch of cinnamon, since turkey is milder. Cook the turkey to 165°F before it goes in. For more ideas, see our [ground turkey meal prep ideas](../meal-prep-ideas-with-ground-turkey/). If you want a quicker stovetop version, these [turkey chili recipes for busy weeknights](../turkey-and-chili-recipe/) are ready in about 35 minutes.
+Swap the beef for 2 lb ground turkey and use chicken broth. Add an extra teaspoon of cumin and a pinch of cinnamon, since turkey is milder. Cook the turkey to 165°F before it goes in. For more ideas, see our [ground turkey meal prep ideas](../meal-prep-ideas-with-ground-turkey/). If you want a quicker stovetop version, these [turkey chili recipes for busy weeknights](../turkey-and-chili-recipe/) are ready in about 35 minutes. Prefer a creamy, mild chili? Try [crockpot white chicken chili](../crockpot-recipes-white-chicken-chili/).
 
 ### 2. White chicken chili
 

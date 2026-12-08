@@ -52,7 +52,7 @@ This is the one-pot base. Everything else on this page is a riff on it.
 4. Add the tomatoes, beans and broth. Bring to a boil, then lower to a gentle simmer for 20 minutes, stirring now and then.
 5. Season with salt and pepper, then stir in the lime juice. Taste and adjust.
 
-Makes about 6 servings. If you need to feed a bigger crowd or just two people, the [recipe scaler](../../tools/recipe-scaler/) will redo the amounts for you.
+Makes about 6 servings. If you need to feed a bigger crowd or just two people, the [recipe scaler](../../tools/recipe-scaler/) will redo the amounts for you. For a hands-off chicken version, see our [crockpot white chicken chili](../crockpot-recipes-white-chicken-chili/).
 
 ## Why does turkey chili sometimes taste flat?
 

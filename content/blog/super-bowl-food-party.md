@@ -36,7 +36,7 @@ Six slots is enough for 8 to 20 people. For a bigger crowd, double the dips befo
 
 ### Pick dishes that hold
 
-The game runs about four hours with the pregame and halftime show. Choose food that tastes good warm or at room temperature for a while. Slow cooker dishes are perfect, and they keep your oven free.
+The game runs about four hours with the pregame and halftime show. Choose food that tastes good warm or at room temperature for a while. Slow cooker dishes are perfect, and they keep your oven free. For more menu inspiration, browse these [35 Super Bowl food ideas](../super-bowl-food-ideas/).
 
 ## How much food do you need per guest?
 

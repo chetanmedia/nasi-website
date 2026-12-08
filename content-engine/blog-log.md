@@ -79,3 +79,5 @@
 - 2026-12-07 | super-bowl-food-party | Super Bowl Party Food Plan (With a Shared Grocery List) | ~1250 words | super bowl food party (catch-up)
 - 2026-12-07 | how-to-print-pinterest-recipes | How to Save and Print Pinterest Recipes Without the Ads | ~1150 words | how to print pinterest recipes (catch-up)
 - 2026-12-08 | meal-planning-for-grocery-budget | Meal Planning for a Grocery Budget: The Simple Math | ~1680 words | meal planning for grocery budget (today's row already published; oldest planned)
+- 2026-12-08 | super-bowl-food-ideas | Super Bowl Food Ideas: 35 Game Day Recipes | ~1300 words | super bowl food ideas (catch-up)
+- 2026-12-08 | crockpot-recipes-white-chicken-chili | Crockpot White Chicken Chili | ~1400 words | crockpot recipes white chicken chili (catch-up)
