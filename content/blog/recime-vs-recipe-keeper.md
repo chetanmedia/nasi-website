@@ -15,7 +15,7 @@ faq:
   - q: How much does ReciMe cost?
     a: ReciMe is free to download with a capped number of smart imports. In fall 2026, price trackers listed ReciMe Plus at $39.99 a year in the US with a free trial, but the upgrade screen in the app shows your exact price.
   - q: What if I want an app just for recipes from reels?
-    a: Nasi is an iPhone app that turns TikTok, Instagram Reels and Facebook videos into full recipes by watching the video, listening to the creator and reading the caption. It is free with 3 imports every week, and Nasi Pro is $29.99 a year with a 3-day free trial.
+    a: Nasi is an iPhone and Android app that turns TikTok, Instagram Reels and Facebook videos into full recipes by watching the video, listening to the creator and reading the caption. It is free with 3 imports every week, and Nasi Pro is $29.99 a year with a 3-day free trial.
 ---
 
 ReciMe vs Recipe Keeper is really a question about where your recipes come from. ReciMe is built to pull recipes out of TikTok, Instagram and other social posts, and it runs on a subscription. Recipe Keeper is an older, steady recipe organizer built around websites and recipes you add yourself, and it works across phones, tablets and computers. If you find dinner in your feed, lean ReciMe. If you cook from blogs and family cards, lean Recipe Keeper.
@@ -158,6 +158,6 @@ Still undecided? Our roundup of the [best recipe apps](../recipe-app-best/) cove
 
 That is the gap both apps leave open. Plenty of creators never type the recipe. They say "a good glug of soy sauce" and move on, and caption-based imports miss it.
 
-Nasi was built for exactly this. Share a TikTok, Instagram Reel or Facebook video to Nasi, or paste the link, and it watches the video, listens to the creator and reads the caption. You get ingredients with amounts, numbered steps, servings and cook time, with a link back to the creator. Nasi does not import recipe websites, so for a blog recipe you can screenshot it and scan it, or paste the text. It is iPhone only, free with 3 imports every week, and Nasi Pro is $29.99 a year with a 3-day free trial.
+Nasi was built for exactly this. Share a TikTok, Instagram Reel or Facebook video to Nasi, or paste the link, and it watches the video, listens to the creator and reads the caption. You get ingredients with amounts, numbered steps, servings and cook time, with a link back to the creator. Nasi does not import recipe websites, so for a blog recipe you can screenshot it and scan it, or paste the text. It runs on iPhone and Android, is free with 3 imports every week, and Nasi Pro is $29.99 a year with a 3-day free trial.
 
 Whichever app you pick, try it with ten of your own real recipes before you pay. The one that gets those right is the one you will keep using. You can find more guides on the [Nasi Kitchen Journal home page](../../).

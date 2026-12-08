@@ -62,6 +62,14 @@ html.lenis, html.lenis body { height: auto }
 .store.sm svg { width: 20px; height: 20px }
 .store.sm small { font-size: 9px }
 .store.sm b { font-size: 15px }
+.stores { display: inline-flex; flex-wrap: wrap; gap: 12px }
+.store.play svg { width: 26px; height: 26px }
+.store.sm.play svg { width: 19px; height: 19px }
+.getapp { gap: 4px; padding-left: 12px }
+.getapp svg { width: 18px !important; height: 18px !important }
+.getapp svg + svg { width: 16px !important; height: 16px !important; margin-right: 4px }
+.getapp b { font-size: 14.5px }
+.final-cta .stores { justify-content: center }
 .srcb { position: absolute; left: 10px; bottom: 10px; display: inline-flex; gap: 5px; align-items: center; padding: 5px 9px; border-radius: 99px; background: rgba(0, 0, 0, .55); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); font: 600 11.5px/1 var(--f-u); color: #fff }
 .ok { margin-left: auto; width: 30px; height: 30px; border-radius: 50%; background: var(--green); color: #05290f; display: grid; place-items: center; flex: none }
 
@@ -944,3 +952,10 @@ mark { background: none; color: var(--orange); font-weight: 600 }
 .jcard:hover b { color: var(--gold2) }
 .jcard small { color: var(--mut); font-size: 13.5px }
 @media (max-width: 900px) { .jgrid { grid-template-columns: 1fr; gap: 30px } .jhead { margin-bottom: 30px } }
+@media (max-width: 520px) {
+  .stores { gap: 8px; flex-wrap: nowrap }
+  .stores .store { padding: 9px 13px 9px 10px; gap: 7px; border-radius: 14px }
+  .stores .store svg { width: 22px; height: 22px }
+  .stores .store small { font-size: 9.5px }
+  .stores .store b { font-size: 16.5px }
+}

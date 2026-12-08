@@ -41,7 +41,7 @@ Here is the short version. Each app has a free way in. The table shows what the 
 
 | App | Free plan | Best free use | Imports social video | Imports recipe websites | Paid upgrade | Platforms |
 |---|---|---|---|---|---|---|
-| Nasi | Free with 3 imports every week | Recipes from TikTok, Instagram and Facebook videos | Yes | No (scan a screenshot or paste text) | Pro $29.99/year, 3-day free trial | iPhone |
+| Nasi | Free with 3 imports every week | Recipes from TikTok, Instagram and Facebook videos | Yes | No (scan a screenshot or paste text) | Pro $29.99/year, 3-day free trial | iPhone, Android |
 | Copy Me That | Free tier with web clipper | Clipping website recipes on a budget | No | Yes | Premium $12.99/year | iPhone, Android, web |
 | Recipe Keeper | Free tier with a recipe cap (check app) | A long-term digital recipe box | No | Yes | One-time Pro upgrade | iPhone, Android, Windows, Mac, web |
 | Samsung Food | Free, with a paid tier for extras | Meal planning and recipe discovery | Not its main focus | Yes | Food+ (check app) | iPhone, Android, web |
@@ -59,7 +59,7 @@ Nasi was built for the recipes you find while scrolling. Share a TikTok, Instagr
 The free plan gives you 3 imports every week. You can also scan a photo, screenshot, cookbook page or handwritten card, upload a PDF (one recipe per PDF), paste text, or type a recipe by hand. Nasi does not open recipe website, YouTube or Pinterest links. For those, screenshot the recipe and scan it, or copy the text and paste it in.
 
 **Good for:** people whose "saved" folders are full of reels.
-**Watch for:** iPhone only, and 3 imports a week on the free plan.
+**Watch for:** 3 imports a week on the free plan.
 
 ### Copy Me That: free for web clipping
 
@@ -174,4 +174,4 @@ Many apps quote a low monthly price that adds up. Look at the yearly number and 
 
 If your recipe collection lives in reels, Nasi is the free organizer we would try first. Share a video, and a few moments later you have a clean recipe in a searchable cookbook, with ingredients, steps, servings and a link back to the creator. Add favorites, scale servings, send ingredients to your shopping list, and plan the week.
 
-The free plan gives you 3 imports every week. If you need more, Nasi Pro is $29.99 a year with a 3-day free trial, which works out to $2.50 a month, and adds unlimited imports, smart scanning, cook mode, and sync and backup. It is iPhone only. For a wider look at paid and free options, see our ranking of [the best recipe apps](../recipe-app-best/), or head back to the [Nasi home page](../../).
+The free plan gives you 3 imports every week. If you need more, Nasi Pro is $29.99 a year with a 3-day free trial, which works out to $2.50 a month, and adds unlimited imports, smart scanning, cook mode, and sync and backup. It runs on iPhone and Android. For a wider look at paid and free options, see our ranking of [the best recipe apps](../recipe-app-best/), or head back to the [Nasi home page](../../).

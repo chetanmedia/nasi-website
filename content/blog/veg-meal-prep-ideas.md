@@ -125,7 +125,7 @@ A few tips:
 
 Most good veg meal prep ideas show up in your feed, not in a cookbook. A curry Reel on Instagram, a tofu TikTok, a lentil soup video on Facebook. Then they get buried.
 
-[Nasi](../../) keeps them in one place on your iPhone. Share a TikTok, Instagram Reel or Facebook video to Nasi and it watches the video, listens to the creator and reads the caption, then writes out the ingredients with amounts and numbered steps, with a link back to the creator.
+[Nasi](../../) keeps them in one place on your phone. Share a TikTok, Instagram Reel or Facebook video to Nasi and it watches the video, listens to the creator and reads the caption, then writes out the ingredients with amounts and numbered steps, with a link back to the creator.
 
 From there, the weekly meal planner lets you drop recipes onto each day of the week. Tap "Add to shopping list" and the ingredients go straight to your list, so prep day starts with one organized grocery trip. Nasi is free with 3 imports every week, and Nasi Pro is $29.99 a year with a 3-day free trial.
 

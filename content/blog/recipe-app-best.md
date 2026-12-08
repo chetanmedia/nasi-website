@@ -42,7 +42,7 @@ Here is the short version. Details on each app follow.
 
 | App | Best for | Saves from social video | Saves from recipe websites | Price model | Platforms |
 |---|---|---|---|---|---|
-| Nasi | Recipes from TikTok, Instagram and Facebook videos | Yes (TikTok, Instagram Reels, Facebook) | No (scan a screenshot or paste text instead) | Free with 3 imports a week; Pro $29.99/year | iPhone |
+| Nasi | Recipes from TikTok, Instagram and Facebook videos | Yes (TikTok, Instagram Reels, Facebook) | No (scan a screenshot or paste text instead) | Free with 3 imports a week; Pro $29.99/year | iPhone, Android |
 | ReciMe | Saving from social and the web in one place | Yes | Yes | Free tier plus subscription (check app for current price) | iPhone, Android |
 | Paprika | Website recipes and offline cooking | No | Yes, with built-in browser | One-time purchase per platform | iPhone, iPad, Android, Mac, Windows |
 | Copy Me That | Budget web clipping | No | Yes, with browser extension | Free tier; Premium $12.99/year | iPhone, Android, web |
@@ -64,7 +64,7 @@ Nasi is built for exactly this. Share a TikTok, Instagram Reel or Facebook video
 
 It also scans photos, screenshots, cookbook pages and handwritten cards, takes a PDF (one recipe per PDF), or lets you paste text or write a recipe by hand. Once saved, you get searchable cookbooks and favorites, servings scaling, a shopping list (the Tote), a weekly meal plan and hands-free cook mode with timers and voice commands.
 
-**Good to know:** Nasi does not import from recipe website links, YouTube or Pinterest. For those, the workaround is to screenshot the recipe and scan it, or copy the text and paste it in. It is also iPhone only.
+**Good to know:** Nasi does not import from recipe website links, YouTube or Pinterest. For those, the workaround is to screenshot the recipe and scan it, or copy the text and paste it in. It runs on iPhone and Android.
 
 **Price:** Free with 3 imports every week. Nasi Pro is $29.99 a year with a 3-day free trial, and adds unlimited imports, smart scanning, cook mode, and sync and backup.
 
@@ -159,7 +159,7 @@ Look at your last ten saved recipes. If most are videos on TikTok or Instagram, 
 
 ### 2. What device do you use?
 
-Some apps are iPhone only (Nasi), and some run everywhere (Paprika, Recipe Keeper, Samsung Food). If you cook from a Windows laptop or an Android tablet, that decides it.
+Some apps are phone-first (Nasi runs on iPhone and Android), and some run everywhere (Paprika, Recipe Keeper, Samsung Food). If you cook from a Windows laptop or a tablet, that decides it.
 
 ### 3. Do you want to pay once or yearly?
 
@@ -171,7 +171,7 @@ Install your top two. Save the same five recipes in each: one video, one website
 
 ## Which recipe app should you choose?
 
-- **You save from TikTok, Instagram Reels or Facebook:** Nasi (iPhone) or ReciMe (iPhone and Android).
+- **You save from TikTok, Instagram Reels or Facebook:** Nasi or ReciMe (both on iPhone and Android).
 - **You save from recipe websites and want offline access:** Paprika.
 - **You want the cheapest web clipper:** Copy Me That.
 - **You want a permanent recipe box on every device:** Recipe Keeper.

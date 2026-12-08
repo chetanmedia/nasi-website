@@ -102,7 +102,7 @@ The right app depends on where your recipes come from. Here is a quick side-by-s
 | Recipe Keeper | Family recipe box across many devices | Yes | No | Free version plus in-app upgrade | iPhone, iPad, Android, computers |
 | Paprika | Website recipes and a one-time price | Yes | No | One-time purchase per platform | iPhone, iPad, Android, Mac, Windows |
 | ReciMe | Social media recipes | Yes | Yes | Free tier plus subscription | iPhone, Android |
-| Nasi | Recipes from cooking videos | No (screenshot or paste text) | Yes | Free with 3 imports a week; Pro $29.99 a year | iPhone |
+| Nasi | Recipes from cooking videos | No (screenshot or paste text) | Yes | Free with 3 imports a week; Pro $29.99 a year | iPhone, Android |
 
 Prices and features change, so check each app's store page before you buy. For a deeper head-to-head of the two classics, read our [Recipe Keeper vs Paprika comparison](../recipe-keeper-vs-paprika/). If you want the wider field, our roundup of the [best recipe apps](../recipe-app-best/) covers more options.
 
@@ -140,7 +140,7 @@ A few honest notes so you know what you are getting:
 
 - Nasi does not import from recipe websites, blogs, YouTube or Pinterest. For those, take a screenshot and scan it, or copy the recipe text and paste it in.
 - You can also scan a cookbook page or a handwritten card, upload a PDF (one recipe per PDF), or write a recipe by hand.
-- Nasi is iPhone only. It is free with 3 imports every week. Nasi Pro is $29.99 a year (that's $2.50 a month) with a 3-day free trial, and adds unlimited imports, smart scanning, cook mode, and sync and backup.
+- Nasi runs on iPhone and Android. It is free with 3 imports every week. Nasi Pro is $29.99 a year (that's $2.50 a month) with a 3-day free trial, and adds unlimited imports, smart scanning, cook mode, and sync and backup.
 
 Some people use both kinds of app: a classic recipe keeper for blog recipes and a video-first app for reels. That works fine. Pick the setup you will actually open when you are hungry.
 

@@ -131,7 +131,7 @@ Our [Thanksgiving menu planner](../thanksgiving-recipes-menu/) and [side dish gu
 
 ## Plan your Thanksgiving appetizers with Nasi
 
-Most of us find our favorite appetizer ideas on TikTok and Instagram, then lose them by November. With [Nasi](../../) on your iPhone, you share a cooking video to the app and get a written recipe back, with ingredients, steps and a link to the creator.
+Most of us find our favorite appetizer ideas on TikTok and Instagram, then lose them by November. With [Nasi](../../) on your phone, you share a cooking video to the app and get a written recipe back, with ingredients, steps and a link to the creator.
 
 Then drop your chosen appetizers into Nasi's weekly meal plan alongside the turkey and sides, so you can see the whole week at a glance. Add the ingredients to your shopping list in one tap, and scale servings up for a bigger crowd. Nasi is free with 3 imports every week, and Nasi Pro is $29.99 a year with a 3-day free trial.
 

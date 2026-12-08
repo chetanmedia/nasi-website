@@ -119,6 +119,6 @@ Put on music or a podcast, clear the counter first and wash as you go. If prep f
 
 A plan only works if you can find the recipes when it is time to shop and cook. Many New Year meal prep ideas show up as short cooking videos, and those are easy to lose in a pile of saved posts.
 
-Nasi is an iPhone app that turns TikTok, Instagram Reels and Facebook cooking videos into written recipes with ingredient amounts and numbered steps. You can also scan a photo or a cookbook page, or paste text. Once your recipes are saved, drop them into the weekly meal plan, scale servings to fit your containers, and add ingredients to a shopping list in one tap. Nasi is free with 3 imports every week, and Nasi Pro is $29.99 a year with a 3-day free trial.
+Nasi is an iPhone and Android app that turns TikTok, Instagram Reels and Facebook cooking videos into written recipes with ingredient amounts and numbered steps. You can also scan a photo or a cookbook page, or paste text. Once your recipes are saved, drop them into the weekly meal plan, scale servings to fit your containers, and add ingredients to a shopping list in one tap. Nasi is free with 3 imports every week, and Nasi Pro is $29.99 a year with a 3-day free trial.
 
 Start with two recipes this Sunday. By February, you will have a short list of favorites and a routine that runs itself.

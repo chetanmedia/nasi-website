@@ -33,7 +33,7 @@ Here is the quick comparison. Prices are what we could confirm in late 2026 from
 | Copy Me That | Budget web clipping | Yes, with browser extension | No | Free; Premium $12.99/year | iPhone, Android, web |
 | ReciMe | Social posts plus websites | Yes | Yes | Free tier; Plus reported at $39.99/year | iPhone, Android |
 | Samsung Food | Free planning and discovery | Yes | Not its main focus | Free; paid Food+ tier | iPhone, Android, web |
-| Nasi | Recipes from cooking videos | No (screenshot or paste instead) | Yes (TikTok, Instagram Reels, Facebook) | Free with 3 imports a week; Pro $29.99/year | iPhone |
+| Nasi | Recipes from cooking videos | No (screenshot or paste instead) | Yes (TikTok, Instagram Reels, Facebook) | Free with 3 imports a week; Pro $29.99/year | iPhone, Android |
 
 ## What should you look for in a recipe keeper app?
 
@@ -93,7 +93,7 @@ Nasi is built for cooking videos. You share a TikTok, Instagram Reel or Facebook
 
 You can also scan a photo, a screenshot, a cookbook page or a handwritten card, upload a PDF with one recipe, paste text, or type a recipe by hand. Nasi does not import from recipe websites, YouTube or Pinterest, so for a blog recipe you would screenshot the page or paste the text.
 
-**Price:** Free with 3 imports every week. Nasi Pro is $29.99 a year with a 3-day free trial, and adds unlimited imports, smart scanning, cook mode, and sync and backup. iPhone only.
+**Price:** Free with 3 imports every week. Nasi Pro is $29.99 a year with a 3-day free trial, and adds unlimited imports, smart scanning, cook mode, and sync and backup. On iPhone and Android.
 
 ## Which recipe keeper app is best for meal planning?
 
@@ -120,7 +120,7 @@ Here is the short version.
 - **You want the cheapest web clipper:** Copy Me That.
 - **You want free meal planning and lots of recipe ideas:** Samsung Food.
 - **You save from social posts and websites, and use Android too:** ReciMe.
-- **Your recipes mostly come from TikTok, Instagram and Facebook videos, on iPhone:** Nasi.
+- **Your recipes mostly come from TikTok, Instagram and Facebook videos:** Nasi.
 
 You can also combine two. Plenty of people keep blog recipes in Paprika and video recipes in a video-first app. For a wider look, see our roundup of the [best recipe apps](../recipe-app-best/).
 

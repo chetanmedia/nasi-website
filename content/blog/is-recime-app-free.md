@@ -81,7 +81,7 @@ Here is how ReciMe stacks up against a few popular recipe savers on price and on
 | App | Free version | Paid price | Social video import | Recipe website import | Platforms |
 |---|---|---|---|---|---|
 | ReciMe | Yes, capped imports | ReciMe Plus, listed at $39.99/year in the US (fall 2026) | Yes | Yes | iPhone, Android |
-| Nasi | Yes, 3 imports every week | Nasi Pro, $29.99/year with a 3-day free trial | TikTok, Instagram Reels, Facebook | No (scan a screenshot or paste text) | iPhone |
+| Nasi | Yes, 3 imports every week | Nasi Pro, $29.99/year with a 3-day free trial | TikTok, Instagram Reels, Facebook | No (scan a screenshot or paste text) | iPhone, Android |
 | Paprika | Paid app, no subscription | One-time purchase per platform (check store) | Not a focus | Yes | iPhone, Android, Mac, Windows |
 | Copy Me That | Yes | Optional premium (check site) | Not a focus | Yes | iPhone, Android, web |
 | Recipe Keeper | Yes, limited | One-time upgrade (check store) | Not a focus | Yes | iPhone, Android, Windows, Mac |
@@ -145,7 +145,7 @@ If price is the main reason you searched this, here are the honest options.
 
 This is where Nasi fits. You share a TikTok, Instagram Reel or Facebook video to Nasi, or paste the link. Nasi watches the video, listens to the creator and reads the caption. Then it writes out the ingredients with amounts, numbered steps, servings and cook time, with a link back to the creator.
 
-Nasi is free with 3 imports every week, and that allowance resets weekly. Nasi Pro is $29.99 a year, which works out to $2.50 a month, with a 3-day free trial. Pro adds unlimited imports, smart scanning, cook mode, and sync and backup. It is iPhone only.
+Nasi is free with 3 imports every week, and that allowance resets weekly. Nasi Pro is $29.99 a year, which works out to $2.50 a month, with a 3-day free trial. Pro adds unlimited imports, smart scanning, cook mode, and sync and backup. It runs on iPhone and Android.
 
 Nasi does not open recipe website, blog, YouTube or Pinterest links. For a recipe from one of those, you can screenshot the page and scan it, or copy the text and paste it in. If most of your recipes come from websites, a web clipper will serve you better.
 

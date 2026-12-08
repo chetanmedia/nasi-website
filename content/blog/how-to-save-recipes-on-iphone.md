@@ -94,7 +94,7 @@ For a wider look at options, see our roundup of the [best recipe apps](../recipe
 
 ## How does Nasi save recipes on iPhone?
 
-[Nasi](../../) is an iPhone app built for the way people find recipes now. Open a TikTok, Instagram Reel or Facebook video, tap **Share**, then **Nasi**, or paste the link into the app. Nasi watches the video, listens to the creator and reads the caption, then writes out the ingredients with amounts, numbered steps, servings and cook time, with a link back to the creator.
+[Nasi](../../) is an app for iPhone (and Android) built for the way people find recipes now. Open a TikTok, Instagram Reel or Facebook video, tap **Share**, then **Nasi**, or paste the link into the app. Nasi watches the video, listens to the creator and reads the caption, then writes out the ingredients with amounts, numbered steps, servings and cook time, with a link back to the creator.
 
 It also handles the other places recipes hide. You can scan a photo, a screenshot, a cookbook page or a handwritten card, upload a PDF (one recipe per PDF), paste text, or type a recipe by hand. Nasi doesn't import links from recipe websites, YouTube or Pinterest, so for those, take a screenshot and scan it, or copy the recipe text and paste it in.
 

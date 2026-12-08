@@ -97,7 +97,7 @@ ReciMe is free to start, with a cap on smart imports. ReciMe Plus lifts the cap 
 
 There is a third option if your saved folder is full of reels where the recipe is only spoken. Nasi watches the video, listens to the creator and reads the caption, then writes ingredients with amounts, numbered steps, servings and cook time, with a link back to the creator. It imports from TikTok, Instagram Reels and Facebook videos, and it can scan screenshots, cookbook pages and handwritten cards.
 
-Nasi does not import recipe websites, so for blog recipes you scan a screenshot or paste the text. It has cookbooks, servings scaling, a weekly meal plan, the Tote shopping list, and a hands-free cook mode with timers and voice commands. It is free with 3 imports a week, and Nasi Pro is $29.99 a year with a 3-day free trial. It is iPhone only. Our guide on [apps like ReciMe](../apps-like-recime/) compares it with more alternatives.
+Nasi does not import recipe websites, so for blog recipes you scan a screenshot or paste the text. It has cookbooks, servings scaling, a weekly meal plan, the Tote shopping list, and a hands-free cook mode with timers and voice commands. It is free with 3 imports a week, and Nasi Pro is $29.99 a year with a 3-day free trial. It runs on iPhone and Android. Our guide on [apps like ReciMe](../apps-like-recime/) compares it with more alternatives.
 
 ## Our verdict
 

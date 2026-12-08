@@ -124,7 +124,7 @@ If you also save from other apps, the same approach works for [Instagram Reels](
 
 ## How does Nasi save recipes from Facebook?
 
-[Nasi](../../) is an iPhone app built for exactly this. When you find a recipe video on Facebook, tap **Share**, then pick Nasi, or copy the link and paste it into the app. Nasi watches the video, listens to the creator and reads the caption. Then it writes out the ingredients with amounts, numbered steps, servings and cook time, with a link back to the creator so they get the credit.
+[Nasi](../../) is an iPhone and Android app built for exactly this. When you find a recipe video on Facebook, tap **Share**, then pick Nasi, or copy the link and paste it into the app. Nasi watches the video, listens to the creator and reads the caption. Then it writes out the ingredients with amounts, numbered steps, servings and cook time, with a link back to the creator so they get the credit.
 
 For group posts that are mostly text or a photo of a handwritten card, take a screenshot and scan it in Nasi, or copy the text and paste it. Either way, you get a clean recipe you can search, scale and add to your shopping list.
 

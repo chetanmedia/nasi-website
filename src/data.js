@@ -3,6 +3,9 @@ export const img = (id) => asset(`img/${id}.jpg`)
 export const ICON = asset('img/nasi-icon.png')
 
 export const APP_STORE_URL = 'https://apps.apple.com/us/app/nasi-recipe-saver/id6809348987'
+export const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.nasi.app'
+/* the right store for this device; desktop falls back to the download section */
+export const storeFor = () => (typeof navigator === 'undefined' ? '#download' : /android/i.test(navigator.userAgent) ? PLAY_URL : /iphone|ipad|ipod|macintosh/i.test(navigator.userAgent) && 'ontouchend' in document ? APP_STORE_URL : '#download')
 
 /* Source glyphs mirror the app: TikTok shows a music note, the rest get their own mark. */
 export const SRC = {
@@ -113,6 +116,7 @@ export const FAQ = [
   ['Which apps can I save from?', 'TikTok, Instagram Reels and Facebook videos. You can also scan a photo of a cookbook page or a handwritten card, upload a PDF with one recipe in it, paste text, or write a recipe yourself.'],
   ['What if the creator never says exact amounts?', 'Nasi works from what the creator shows, says and writes. When an amount is vague, like “a splash”, it suggests a sensible one. Give the list a quick look before you start and adjust anything you like.'],
   ['Is Nasi free?', 'Yes. Nasi is free to download and includes 3 imports every week. Nasi Pro unlocks unlimited imports, smart scanning, cook mode and sync & backup. It starts with a 3-day free trial, then costs $29.99 a year.'],
+  ['Is Nasi on Android?', 'Yes. Nasi is on the App Store for iPhone and on Google Play for Android, with the same free plan and Nasi Pro on both.'],
   ['Can I plan meals and shop from my recipes?', 'Yes. Drop recipes onto your week in Plan, then pin them to your Tote. Ingredients from every recipe land on one list you can tick off in the store.'],
   ['Can I use it while I cook?', 'Yes. Cook mode shows one big step at a time, runs the timers for you and works hands-free, so you never touch the screen with floury fingers.'],
 ]

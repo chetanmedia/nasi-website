@@ -132,7 +132,7 @@ Paprika is best judged against what you actually need. Here is how it stacks up 
 | TikTok and Instagram videos | No | Yes | Yes, plus Facebook videos |
 | Recipe websites | Yes | Yes | No (scan a screenshot or paste the text) |
 | Meal plan and grocery list | Yes | Yes | Yes |
-| Platforms | iPhone, iPad, Mac, Windows, Android | iPhone and Android | iPhone only |
+| Platforms | iPhone, iPad, Mac, Windows, Android | iPhone and Android | iPhone and Android |
 
 If you are weighing Paprika against ReciMe, our full [ReciMe vs Paprika](../recime-vs-paprika/) comparison goes deeper. For a classic recipe box alternative, see [ReciMe vs Recipe Keeper](../recime-vs-recipe-keeper/), and for the bigger picture, our roundup of the [best recipe apps](../recipe-app-best/).
 
@@ -157,7 +157,7 @@ There is no rule that says you can only have one app, either. Plenty of people k
 
 ## What if your recipes come from videos?
 
-This is where Nasi fits. Nasi is an iPhone app built for the gap Paprika leaves. Share a TikTok, Instagram Reel or Facebook video to Nasi, or paste the link, and it watches the video, listens to the creator and reads the caption. Then it writes a clean recipe with ingredients and amounts, numbered steps, servings and cook time, with a link back to the creator.
+This is where Nasi fits. Nasi is an iPhone and Android app built for the gap Paprika leaves. Share a TikTok, Instagram Reel or Facebook video to Nasi, or paste the link, and it watches the video, listens to the creator and reads the caption. Then it writes a clean recipe with ingredients and amounts, numbered steps, servings and cook time, with a link back to the creator.
 
 You can also scan a photo, a screenshot or a cookbook page, upload a PDF with one recipe, paste text, or type a recipe in. Nasi does not import from recipe websites, so if a blog recipe matters to you, take a screenshot and scan it, or paste the text. Once a recipe is in, you can scale servings, add it to your shopping list, drop it into your weekly meal plan, and cook in hands-free mode, where you say "next" or "back" to move through the steps and the screen stays awake.
 

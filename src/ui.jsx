@@ -1,6 +1,6 @@
 import { Suspense, lazy, useRef, useState, useEffect, useLayoutEffect, Fragment } from 'react'
 import { motion, useInView } from 'framer-motion'
-import { APP_STORE_URL, ICON, SRC } from './data'
+import { APP_STORE_URL, PLAY_URL, storeFor, ICON, SRC } from './data'
 import { hasWebGL } from './three/common'
 
 /* ---------- icons (24px grid, stroke) ---------- */
@@ -73,6 +73,29 @@ export function AppStore({ small }) {
     <a className={`store ${small ? 'sm' : ''}`} href={APP_STORE_URL} aria-label="Download Nasi on the App Store">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.72c1.25-.02 2.04-1.13 2.8-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.48-3.71zM14.08 5.85c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.78-.97 2.83 1.02.08 2.07-.52 2.71-1.29z" /></svg>
       <span><small>Download on the</small><b>App Store</b></span>
+    </a>
+  )
+}
+export function GooglePlay({ small }) {
+  return (
+    <a className={`store play ${small ? 'sm' : ''}`} href={PLAY_URL} aria-label="Get Nasi on Google Play">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00A0FF" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.3-.6-.7-.6-1.2V3c0-.5.2-.9.6-1.2z"/><path fill="#00D26A" d="M17.1 8.7 13.8 12 3.6 1.8c.4-.3 1-.3 1.5 0z"/><path fill="#FFC400" d="M20.4 10.6c.8.5.8 2.3 0 2.8l-3.3 1.9-3.3-3.3 3.3-3.3z"/><path fill="#FF3A44" d="M17.1 15.3 5.1 22.2c-.5.3-1.1.3-1.5 0L13.8 12z"/></svg>
+      <span><small>Get it on</small><b>Google Play</b></span>
+    </a>
+  )
+}
+export function StoreButtons({ small }) {
+  return <span className="stores"><AppStore small={small} /><GooglePlay small={small} /></span>
+}
+/* one button in the nav: opens the right store on a phone, or jumps to both buttons on desktop */
+export function GetApp() {
+  const [href, setHref] = useState('#download')
+  useEffect(() => setHref(storeFor()), [])
+  return (
+    <a className="store sm getapp" href={href} aria-label="Get the Nasi app">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.72c1.25-.02 2.04-1.13 2.8-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.48-3.71zM14.08 5.85c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.78-.97 2.83 1.02.08 2.07-.52 2.71-1.29z" /></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00A0FF" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.3-.6-.7-.6-1.2V3c0-.5.2-.9.6-1.2z"/><path fill="#00D26A" d="M17.1 8.7 13.8 12 3.6 1.8c.4-.3 1-.3 1.5 0z"/><path fill="#FFC400" d="M20.4 10.6c.8.5.8 2.3 0 2.8l-3.3 1.9-3.3-3.3 3.3-3.3z"/><path fill="#FF3A44" d="M17.1 15.3 5.1 22.2c-.5.3-1.1.3-1.5 0L13.8 12z"/></svg>
+      <span><b>Get the app</b></span>
     </a>
   )
 }

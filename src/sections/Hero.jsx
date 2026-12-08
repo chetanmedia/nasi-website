@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { motion, AnimatePresence, useScroll, useTransform, useMotionValueEvent } from 'framer-motion'
-import { Phone, Icon, AppIcon, AppStore, Scene, SourceMark } from '../ui'
+import { Phone, Icon, AppIcon, StoreButtons, GetApp, Scene, SourceMark } from '../ui'
 import { HomeScreen } from '../screens'
 import { img, byId } from '../data'
 
@@ -14,7 +14,7 @@ export function Nav() {
       <nav aria-label="Main">
         <a href="#how">How it works</a><a href="#sources">Import</a><a href="#plan">Meal plan</a><a href="#pricing">Pricing</a><a href="./tools/">Tools</a><a href="./blog/">Blog</a>
       </nav>
-      <AppStore small />
+      <GetApp />
     </header>
   )
 }
@@ -61,7 +61,7 @@ export function Hero() {
       <div className="wrap hero-grid">
         <div className="hero-copy">
           <motion.p className="pill" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.15 }}>
-            <AppIcon size={22} /> Nasi: Recipe Saver for iPhone
+            <AppIcon size={22} /> Nasi: Recipe Saver for iPhone & Android
           </motion.p>
           <h1 className="h1">
             {['Saw it on a reel?', 'Cook it tonight.'].map((l, i) => (
@@ -74,7 +74,7 @@ export function Hero() {
             Share a TikTok, Instagram or Facebook reel to Nasi. Get a clean recipe with exact amounts and step-by-step instructions.
           </motion.p>
           <motion.div className="cta-row" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.75, duration: 0.8 }}>
-            <AppStore />
+            <StoreButtons />
             <a className="ghost" href="#how">See how it works <Icon n="chevd" size={18} /></a>
           </motion.div>
         </div>

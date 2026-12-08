@@ -44,7 +44,7 @@ Prices and limits change often, so treat this as a snapshot and confirm on the u
 
 | App | Free version | Where the free tier stops | Imports social video | Imports recipe websites | Paid option | Platforms |
 |---|---|---|---|---|---|---|
-| Nasi | Yes, no time limit | 3 imports every week | Yes (TikTok, Instagram Reels, Facebook) | No (scan a screenshot or paste text) | Pro $29.99/year, 3-day free trial | iPhone |
+| Nasi | Yes, no time limit | 3 imports every week | Yes (TikTok, Instagram Reels, Facebook) | No (scan a screenshot or paste text) | Pro $29.99/year, 3-day free trial | iPhone, Android |
 | Copy Me That | Yes | Premium extras (check the app) | No | Yes, with web clipper | Premium $12.99/year | iPhone, Android, web |
 | Recipe Keeper | Yes | Recipe cap on the free version (reported as 20) | No | Yes | One-time Pro upgrade, per platform | iPhone, Android, Windows, Mac, web |
 | Samsung Food | Yes | Extra AI and planning features | Not its main focus | Yes | Food+ subscription (check app) | iPhone, Android, web |
@@ -61,7 +61,7 @@ You can also scan a photo, screenshot, cookbook page or handwritten card, upload
 
 **No-surprise check:** The weekly allowance resets every week, so the free version keeps working. Nasi Pro is $29.99 a year ($2.50 a month) with a 3-day free trial, and adds unlimited imports, smart scanning, cook mode, and sync and backup.
 
-**Watch out for:** Nasi does not import YouTube, Pinterest or recipe websites. For those, scan a screenshot or paste the text. It is iPhone only.
+**Watch out for:** Nasi does not import YouTube, Pinterest or recipe websites. For those, scan a screenshot or paste the text. It runs on iPhone and Android.
 
 ## Copy Me That: best free app for clipping websites
 

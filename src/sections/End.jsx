@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { motion, AnimatePresence, useMotionValue, useSpring, useTransform } from 'framer-motion'
-import { Icon, AppIcon, AppStore, Title, Eyebrow, Reveal } from '../ui'
-import { FAQ, APP_STORE_URL, img } from '../data'
+import { Icon, AppIcon, StoreButtons, Title, Eyebrow, Reveal } from '../ui'
+import { FAQ, storeFor, img } from '../data'
 import { useEffect } from 'react'
 
 export function Pricing() {
@@ -20,7 +20,7 @@ export function Pricing() {
             <ul className="feat">
               {['3 imports a week from reels, links, photos, PDFs and text', 'Cookbooks, favorites and search', 'Meal plan and hands-free cook mode'].map((f) => <li key={f}><Icon n="check" size={18} sw={2.6} />{f}</li>)}
             </ul>
-            <a className="go" href={APP_STORE_URL}>Download free</a>
+            <a className="go" href="#download" onClick={(e) => { const h = storeFor(); if (h !== '#download') { e.preventDefault(); location.href = h } }}>Download free</a>
           </Reveal>
           <Reveal className="price pro" delay={0.1}>
             <h3><span className="tagpro">Nasi Pro</span><span className="trial">3 days free</span></h3>
@@ -31,11 +31,11 @@ export function Pricing() {
                 <li key={h}><span className="pfi"><Icon n={ic} size={20} /></span><div><b>{h}</b><small>{p}</small></div></li>
               ))}
             </ul>
-            <a className="go cta" href={APP_STORE_URL}>Start my 3-day free trial <Icon n="arrow" size={18} sw={2.4} /></a>
+            <a className="go cta" href="#download" onClick={(e) => { const h = storeFor(); if (h !== '#download') { e.preventDefault(); location.href = h } }}>Start my 3-day free trial <Icon n="arrow" size={18} sw={2.4} /></a>
             <p className="nopay">No payment due today · Cancel anytime</p>
           </Reveal>
         </div>
-        <p className="legal">Nasi Pro starts with a 3-day free trial, then renews at $29.99 a year through your Apple ID unless cancelled at least 24 hours before the trial or period ends. Manage or cancel any time in your App Store account settings.</p>
+        <p className="legal">Nasi Pro starts with a 3-day free trial, then renews at $29.99 a year through your Apple ID or Google Play account unless cancelled at least 24 hours before the trial or period ends. Manage or cancel any time in your App Store or Google Play subscription settings.</p>
       </div>
     </section>
   )
@@ -114,8 +114,8 @@ export function Final() {
           <span className="shine" />
         </motion.div>
         <Title as="h2" className="center">Stop screenshotting recipes. *Start cooking them.*</Title>
-        <Reveal as="p" className="sub center">Free on the App Store, for iPhone.</Reveal>
-        <Reveal className="final-cta"><AppStore /></Reveal>
+        <Reveal as="p" className="sub center">Free on the App Store and Google Play.</Reveal>
+        <Reveal className="final-cta"><StoreButtons /></Reveal>
       </div>
     </section>
   )
@@ -125,12 +125,12 @@ export function Footer() {
   return (
     <footer className="foot">
       <div className="wrap foot-grid">
-        <div className="fb"><span className="brand"><AppIcon size={34} /><b>Nasi</b></span><p>Recipe Saver for iPhone. Save recipes from reels, links, photos and PDFs, then plan, shop and cook.</p></div>
+        <div className="fb"><span className="brand"><AppIcon size={34} /><b>Nasi</b></span><p>Recipe Saver for iPhone and Android. Save recipes from reels, photos and PDFs, then plan, shop and cook.</p></div>
         <div><h6>Product</h6><ul><li><a href="#how">How it works</a></li><li><a href="#sources">Import methods</a></li><li><a href="#plan">Meal plan &amp; Tote</a></li><li><a href="#cook">Cook mode</a></li><li><a href="#pricing">Pricing</a></li></ul></div>
         
         <div><h6>Help</h6><ul><li><a href="#faq">FAQ</a></li><li><a href="./tools/">Free kitchen tools</a></li><li><a href="./tools/substitute-finder/">Substitute finder</a></li><li><a href="./tools/recipe-scaler/">Recipe scaler</a></li><li><a href="./blog/">Blog</a></li><li><a href="./privacy/">Privacy Policy</a></li><li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use</a></li><li><a href="mailto:chetu699@gmail.com">chetu699@gmail.com</a></li></ul></div>
       </div>
-      <div className="wrap foot-base"><span>© 2026 Nasi. All rights reserved.</span><span>For iPhone · Made by Chetan Nagaraja</span></div>
+      <div className="wrap foot-base"><span>© 2026 Nasi. All rights reserved.</span><span>For iPhone &amp; Android · Made by Chetan Nagaraja</span></div>
     </footer>
   )
 }

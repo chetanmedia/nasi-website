@@ -38,7 +38,7 @@ Here is how five well-known options compare. Prices change, so check each app's 
 
 | App | Best for | Scan photos or cards | Import cooking videos | Import recipe websites | Price model | Platforms |
 |---|---|---|---|---|---|---|
-| Nasi | Video recipes plus handwritten cards | Yes | Yes (TikTok, Instagram, Facebook) | No (screenshot or paste text) | Free with 3 imports a week; Pro $29.99/year | iPhone |
+| Nasi | Video recipes plus handwritten cards | Yes | Yes (TikTok, Instagram, Facebook) | No (screenshot or paste text) | Free with 3 imports a week; Pro $29.99/year | iPhone, Android |
 | Paprika | Website recipes and offline cooking | Not its main focus | No | Yes, built-in browser | One-time purchase per platform | iPhone, iPad, Android, Mac, Windows |
 | Recipe Keeper | A long-term recipe box on any device | Yes, add your own photos | No | Yes | Free tier plus one-time Pro upgrade | iPhone, Android, Windows, Mac, web |
 | Copy Me That | Budget web clipping | No | No | Yes, browser extension | Free tier; Premium $12.99/year | iPhone, Android, web |
@@ -50,7 +50,7 @@ Nasi is built for the recipes most binders never captured: the ones you saw in a
 
 For the binder itself, Nasi scans photos, screenshots, cookbook pages and handwritten cards. You can also upload a PDF (one recipe per PDF), paste text or type a recipe by hand. Recipes go into searchable cookbooks, and you can scale servings, add ingredients to a shopping list, plan the week and cook in hands-free mode with timers and voice commands.
 
-It does not import recipe websites, blogs, YouTube or Pinterest links. For those, screenshot the recipe and scan it, or copy the text and paste it in. It is iPhone only.
+It does not import recipe websites, blogs, YouTube or Pinterest links. For those, screenshot the recipe and scan it, or copy the text and paste it in. It runs on iPhone and Android.
 
 ### Paprika
 

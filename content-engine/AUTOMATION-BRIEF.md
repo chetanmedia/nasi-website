@@ -32,7 +32,7 @@ Posts dated in the future stay hidden until their day, so posts can be queued ah
 - Use `##` headings phrased as real questions. The table of contents builds from them.
 - REF posts must include a quick-reference table. APP posts must include a comparison table.
 - Link every slug in the row's `internal_links` as `../{slug}/`, plus 1–2 other relevant posts. Link the home page as `../../`.
-- Mention Nasi naturally once, using the row's `nasi_feature`, in a closing section. The page adds its own App Store call-out, so there is no need to repeat one.
+- Mention Nasi naturally once, using the row's `nasi_feature`, in a closing section. The page adds its own App Store and Google Play call-out, so there is no need to repeat one.
 - Include 3–5 FAQ items in the front matter. They render on the page and as FAQ schema automatically.
 - Length: about 2,200 words for pillar posts, 1,800 for APP, 900 for REF and 1,400 for everything else.
 - Voice: warm and practical, short sentences, US spelling and units, with metric in brackets for REF posts. No hype words.
@@ -41,7 +41,9 @@ Posts dated in the future stay hidden until their day, so posts can be queued ah
 - **Imports:** TikTok, Instagram Reels and Facebook videos, photo or screenshot scan, PDF (one recipe per PDF), pasted text, or written by hand. Recipe websites are **not** supported. Do not claim them.
 - **Features:** meal plan, shopping list (Tote), hands-free cook mode with timers, servings scaling, cookbooks, search.
 - **Pricing:** free with 3 imports a week. Nasi Pro is $29.99 a year with a 3-day free trial ($2.50 a month). Do not quote a monthly price.
+- **Platforms:** iPhone (App Store) and Android (Google Play). Never call Nasi iPhone-only. In comparison tables, Nasi's platforms are "iPhone, Android". Say "on your phone", not "on your iPhone", unless the post is specifically about iPhone.
 - **App Store:** https://apps.apple.com/us/app/nasi-recipe-saver/id6809348987
+- **Google Play:** https://play.google.com/store/apps/details?id=com.nasi.app
 - **Competitor posts:** check the competitor's current pricing and features on its own site before writing. Never invent numbers.
 
 ## Daily run checklist

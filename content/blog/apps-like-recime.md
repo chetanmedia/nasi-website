@@ -40,7 +40,7 @@ Here is a quick comparison.
 | App | Best for | Imports social video | Imports recipe websites | Free option | Paid option | Platforms |
 |---|---|---|---|---|---|---|
 | ReciMe | Social and web recipes in one app | Yes | Yes | Free tier (check app) | Subscription (check app) | iPhone, Android |
-| Nasi | Recipes from TikTok, Instagram and Facebook videos | Yes | No (scan a screenshot or paste text) | Free with 3 imports every week | Pro $29.99/year, 3-day free trial | iPhone |
+| Nasi | Recipes from TikTok, Instagram and Facebook videos | Yes | No (scan a screenshot or paste text) | Free with 3 imports every week | Pro $29.99/year, 3-day free trial | iPhone, Android |
 | Paprika | Website recipes and offline cooking | No | Yes, built-in browser | No | One-time purchase per platform | iPhone, iPad, Android, Mac, Windows |
 | Copy Me That | Budget web clipping | No | Yes, browser extension | Yes | Premium $12.99/year | iPhone, Android, web |
 | Recipe Keeper | A long-term digital recipe box | No | Yes | Free tier with a recipe cap | One-time Pro upgrade | iPhone, Android, Windows, Mac, web |
@@ -155,4 +155,4 @@ Do not delete anything until you have cooked from the new app a few times and yo
 
 If you found ReciMe because you wanted to stop losing recipes in your saved reels, Nasi is the alternative we would try first. It turns TikTok, Instagram Reels and Facebook videos into clean recipes with amounts, steps, servings and cook time, then lets you search them, scale servings, add them to your shopping list, plan the week and cook hands-free with timers and voice commands.
 
-It is free with 3 imports every week. Nasi Pro is $29.99 a year with a 3-day free trial, which works out to $2.50 a month, and adds unlimited imports, smart scanning, cook mode, and sync and backup. It is iPhone only. To see how it stacks up against more apps, read our ranking of [the best recipe apps](../recipe-app-best/) or visit the [Nasi home page](../../).
+It is free with 3 imports every week. Nasi Pro is $29.99 a year with a 3-day free trial, which works out to $2.50 a month, and adds unlimited imports, smart scanning, cook mode, and sync and backup. It runs on iPhone and Android. To see how it stacks up against more apps, read our ranking of [the best recipe apps](../recipe-app-best/) or visit the [Nasi home page](../../).

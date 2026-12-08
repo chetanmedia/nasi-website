@@ -173,7 +173,7 @@ Here is a simple way to decide.
 
 Plenty of home cooks now find most of their dinners in their feed, not on blogs. That is the gap both Recipe Keeper and Paprika leave open.
 
-Nasi is an iPhone app made for exactly that. You share a TikTok, Instagram Reel or Facebook video to Nasi, or paste the link, and it watches the video, listens to the creator and reads the caption. Then it writes out the ingredients with amounts, numbered steps, servings and cook time, with a link back to the creator. You can also scan a photo, a screenshot, a cookbook page or a handwritten card, upload a PDF with one recipe in it, paste text, or type a recipe by hand.
+Nasi is an iPhone and Android app made for exactly that. You share a TikTok, Instagram Reel or Facebook video to Nasi, or paste the link, and it watches the video, listens to the creator and reads the caption. Then it writes out the ingredients with amounts, numbered steps, servings and cook time, with a link back to the creator. You can also scan a photo, a screenshot, a cookbook page or a handwritten card, upload a PDF with one recipe in it, paste text, or type a recipe by hand.
 
 Nasi does not import from recipe websites or YouTube, so if you live on blogs, Paprika or Recipe Keeper will still serve you well. For recipes on a website, you can screenshot the page or paste the text into Nasi. Saved recipes go into searchable cookbooks, and you can scale servings, add ingredients to a shopping list, plan your week and cook hands-free with timers and voice commands like "next" and "back."
 

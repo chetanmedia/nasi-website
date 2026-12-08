@@ -115,7 +115,7 @@ One green vegetable side is usually enough, two if you have a big crowd. If you 
 
 ## Cook your Thanksgiving sprouts hands-free with Nasi
 
-Found a great Brussels sprouts recipe on TikTok or Instagram? Share it to [Nasi](../../) on your iPhone and it becomes a written recipe with ingredients, amounts and numbered steps, linked back to the creator.
+Found a great Brussels sprouts recipe on TikTok or Instagram? Share it to [Nasi](../../) and it becomes a written recipe with ingredients, amounts and numbered steps, linked back to the creator.
 
 On the day, Nasi's cook mode keeps your screen awake, runs timers, and lets you say "next" or "back" to move through the steps, so you are not tapping the screen with buttery hands while three pans are going. Nasi is free with 3 imports every week, and Nasi Pro is $29.99 a year with a 3-day free trial.
 

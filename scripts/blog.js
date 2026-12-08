@@ -1,5 +1,10 @@
 /* Nasi Kitchen Journal: topic filters, reading progress and table-of-contents highlight. */
 (function () {
+  // nav "Get the app": open the right store on phones, otherwise go to the download section
+  const ua = navigator.userAgent, CFG = { ios: 'https://apps.apple.com/us/app/nasi-recipe-saver/id6809348987', android: 'https://play.google.com/store/apps/details?id=com.nasi.app' }
+  const store = /android/i.test(ua) ? CFG.android : /iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && 'ontouchend' in document) ? CFG.ios : null
+  if (store) document.querySelectorAll('[data-getapp]').forEach((a) => { a.href = store })
+
   // topic filter on the index
   const chips = document.querySelector('.chips')
   if (chips) {

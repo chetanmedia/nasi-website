@@ -59,7 +59,7 @@ a { color: inherit }
 .appcard.wide b { font-size: 22px }
 .appcard.wide p { grid-column: 2; grid-row: 2; margin-top: -6px }
 .appcard.wide img { grid-row: span 2 }
-.appcard.wide .btn { grid-column: 3; grid-row: 1 / span 2 }
+.appcard.wide .btns { grid-column: 3; grid-row: 1 / span 2 }
 
 /* post */
 .post { padding-block: 56px 40px }
@@ -188,3 +188,11 @@ a { color: inherit }
 .toolcard small { display: block; margin-top: 4px; color: var(--mut); font-size: 14.5px; line-height: 1.5 }
 .toolcard em { font-style: normal; padding: 11px 16px; border-radius: 99px; background: #fff; color: #111; font: 600 14px/1 var(--f) }
 @media (max-width: 560px) { .toolcard { grid-template-columns: auto minmax(0, 1fr) } .toolcard em { grid-column: 1 / -1; text-align: center } }
+
+/* store links: one "Get the app" button in the nav, both stores in app cards */
+.getapp { gap: 4px; padding-left: 12px }
+.getapp svg { width: 17px; height: 17px }
+.getapp svg + svg { width: 15px; height: 15px; margin-right: 4px }
+.appcard .btns { display: flex; flex-wrap: wrap; gap: 8px }
+.appcard .btns .btn { flex: 1; text-align: center; white-space: nowrap }
+.appcard .btns .btn + .btn { background: rgba(255, 255, 255, .1); box-shadow: none; border: 1px solid rgba(255, 255, 255, .18) }

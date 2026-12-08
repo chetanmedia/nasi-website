@@ -7,7 +7,7 @@ cover: reel1
 keywords: [app to save tiktok recipes, tiktok recipes app, turn video into recipe, tiktok recipe to text, save cooking videos as recipes]
 faq:
   - q: Is there an app that turns TikTok videos into recipes?
-    a: Yes. Some recipe apps, including Nasi on iPhone, take a TikTok link and write out the ingredients with amounts and numbered steps. Nasi watches the video, listens to the creator and reads the caption, then links back to the original post.
+    a: Yes. Some recipe apps, including Nasi, take a TikTok link and write out the ingredients with amounts and numbered steps. Nasi watches the video, listens to the creator and reads the caption, then links back to the original post.
   - q: How do I get the ingredient amounts from a TikTok recipe?
     a: Check the caption and the pinned comment first, since many creators list amounts there. If the amounts are only spoken, play the video at a slower speed with captions on and write each one down as you hear it.
   - q: Can I save TikTok recipes without an app?
@@ -117,7 +117,7 @@ Short videos are edited for speed, so read your written version once before you 
 
 ## How does Nasi turn a cooking video into a recipe?
 
-[Nasi](../../) is an iPhone app built for exactly this job. Tap Share on a TikTok, Instagram Reel or Facebook video and pick Nasi, or paste the link. Nasi watches the video, listens to the creator and reads the caption, then writes the ingredients with amounts, numbered steps, servings and cook time, with a link back to the creator.
+[Nasi](../../) is an iPhone and Android app built for exactly this job. Tap Share on a TikTok, Instagram Reel or Facebook video and pick Nasi, or paste the link. Nasi watches the video, listens to the creator and reads the caption, then writes the ingredients with amounts, numbered steps, servings and cook time, with a link back to the creator.
 
 From there you can scale servings, add ingredients to your shopping list, plan the recipe into your week, and cook hands-free with timers. Nasi does not import YouTube, Pinterest or recipe websites; for those, scan a screenshot or paste the text. Nasi is free with 3 imports every week, and Nasi Pro is $29.99 a year with a 3-day free trial for unlimited imports.
 

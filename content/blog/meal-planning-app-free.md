@@ -40,7 +40,7 @@ Here is how the main options compare on their free versions. Prices and limits c
 
 | App | Free version | Where the free tier stops | Weekly planner | Grocery list | Imports social video | Imports recipe websites | Platforms |
 |---|---|---|---|---|---|---|---|
-| Nasi | Yes, no time limit | 3 imports every week | Yes | Yes (the Tote) | Yes (TikTok, Instagram Reels, Facebook) | No (scan a screenshot or paste text) | iPhone |
+| Nasi | Yes, no time limit | 3 imports every week | Yes | Yes (the Tote) | Yes (TikTok, Instagram Reels, Facebook) | No (scan a screenshot or paste text) | iPhone, Android |
 | Samsung Food | Yes | Extra AI and planning features are paid (Food+) | Yes | Yes | Not its main focus | Yes | iPhone, Android, web |
 | Copy Me That | Yes | Some extras are in Premium ($12.99/year) | Yes | Yes | No | Yes, with web clipper | iPhone, Android, web |
 | Recipe Keeper | Yes | Recipe cap on the free version | Yes | Yes | No | Yes | iPhone, Android, Windows, Mac, web |
@@ -59,7 +59,7 @@ Nasi is built for that gap. Share a TikTok, Instagram Reel or Facebook video to 
 
 **Where free stops:** 3 imports every week. That is enough to plan three new dinners a week on top of recipes you already saved. Nasi Pro is $29.99 a year (about $2.50 a month) with a 3-day free trial, and adds unlimited imports, smart scanning, cook mode, and sync and backup.
 
-**Keep in mind:** Nasi is iPhone only, and it does not import from recipe websites, blogs, YouTube or Pinterest. For those, take a screenshot and scan it, or paste the recipe text.
+**Keep in mind:** Nasi does not import from recipe websites, blogs, YouTube or Pinterest. For those, take a screenshot and scan it, or paste the recipe text.
 
 ### You mostly cook from recipe websites: Samsung Food
 

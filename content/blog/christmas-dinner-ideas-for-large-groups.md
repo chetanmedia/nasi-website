@@ -128,7 +128,7 @@ When lots of food sits out, food safety matters more than usual.
 
 ## How can Nasi help you cook for a crowd?
 
-If your Christmas ideas are scattered across saved Reels, screenshots and a handwritten card from your aunt, [Nasi](../../) pulls them into one place on your iPhone. Share a TikTok, Instagram Reel or Facebook video to Nasi and it writes out the recipe with amounts and steps. Snap a photo of a recipe card or cookbook page and it scans that, too.
+If your Christmas ideas are scattered across saved Reels, screenshots and a handwritten card from your aunt, [Nasi](../../) pulls them into one place on your phone. Share a TikTok, Instagram Reel or Facebook video to Nasi and it writes out the recipe with amounts and steps. Snap a photo of a recipe card or cookbook page and it scans that, too.
 
 Then use the servings scaler to turn a recipe for 6 into one for 20, and the ingredient amounts update for you. Add everything to the shopping list in one tap, so your big Christmas grocery run is one organized list instead of five.
 
