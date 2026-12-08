@@ -78,3 +78,4 @@
 - 2026-12-07 | meal-planning-app-free | Free Meal Planning Apps That Are Actually Good | ~2100 words | meal planning app free (today's row already published; oldest planned)
 - 2026-12-07 | super-bowl-food-party | Super Bowl Party Food Plan (With a Shared Grocery List) | ~1250 words | super bowl food party (catch-up)
 - 2026-12-07 | how-to-print-pinterest-recipes | How to Save and Print Pinterest Recipes Without the Ads | ~1150 words | how to print pinterest recipes (catch-up)
+- 2026-12-08 | meal-planning-for-grocery-budget | Meal Planning for a Grocery Budget: The Simple Math | ~1680 words | meal planning for grocery budget (today's row already published; oldest planned)

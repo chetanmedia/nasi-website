@@ -58,7 +58,7 @@ Most weeks have two or three full nights, two quick nights and one or two no-coo
 
 ### Step 2: Check what you already have
 
-Look in the fridge, freezer and pantry. Write down anything that needs using soon: half a bag of spinach, chicken thighs in the freezer, a can of coconut milk, the rest of that rice. Plan at least one or two meals around these. This one habit is the biggest money saver in meal planning.
+Look in the fridge, freezer and pantry. Write down anything that needs using soon: half a bag of spinach, chicken thighs in the freezer, a can of coconut milk, the rest of that rice. Plan at least one or two meals around these. This one habit is the biggest money saver in meal planning. If money is tight this week, our guide to [meal planning for a grocery budget](../meal-planning-for-grocery-budget/) adds a simple cost-per-dinner check.
 
 ### Step 3: Pick 4 or 5 dinners
 

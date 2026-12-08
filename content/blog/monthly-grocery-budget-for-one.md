@@ -51,7 +51,7 @@ Use a note on your phone or the calculator while you shop. Round each item up to
 
 ### Shop with a list, every time
 
-A list is the single best budget tool. It keeps impulse buys down and stops you from buying a second jar of something you already own. Check your fridge and pantry before you write it.
+A list is the single best budget tool. It keeps impulse buys down and stops you from buying a second jar of something you already own. Check your fridge and pantry before you write it. For the per-dinner math behind a budget plan, see [meal planning for a grocery budget](../meal-planning-for-grocery-budget/).
 
 ## What does a week of groceries for one look like?
 

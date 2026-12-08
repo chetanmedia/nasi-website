@@ -89,7 +89,7 @@ And a few bring it down:
 - **Overlapping ingredients.** A bunch of cilantro used in three meals costs a third as much per meal as one used once.
 - **Pantry staples.** Rice, oats, dried or canned beans, lentils, pasta, eggs, frozen vegetables and canned tomatoes stretch every other ingredient.
 
-If you live alone, our guide to a [monthly grocery budget for one](../monthly-grocery-budget-for-one/) has a sample week built around that.
+If you live alone, our guide to a [monthly grocery budget for one](../monthly-grocery-budget-for-one/) has a sample week built around that. Once you have your number, [meal planning for a grocery budget](../meal-planning-for-grocery-budget/) shows how to split it into a cost per dinner.
 
 ## Is the USDA grocery budget realistic?
 
