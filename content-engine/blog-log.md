@@ -82,3 +82,5 @@
 - 2026-12-08 | super-bowl-food-ideas | Super Bowl Food Ideas: 35 Game Day Recipes | ~1300 words | super bowl food ideas (catch-up)
 - 2026-12-08 | crockpot-recipes-white-chicken-chili | Crockpot White Chicken Chili | ~1400 words | crockpot recipes white chicken chili (catch-up)
 - 2026-12-09 | meal-planning-app-with-grocery-list | Best Meal Planning Apps With a Grocery List Built In | ~1920 words | meal planning app with grocery list (today's row already published; oldest planned)
+- 2026-12-09 | valentines-dinner-ideas | Valentine's Dinner Ideas to Cook at Home | ~980 words | valentines dinner ideas (catch-up)
+- 2026-12-09 | best-family-recipe-book | Best Ways to Preserve Family Recipes for Good | ~1120 words | best family recipe book (catch-up)
