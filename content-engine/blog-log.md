@@ -81,3 +81,4 @@
 - 2026-12-08 | meal-planning-for-grocery-budget | Meal Planning for a Grocery Budget: The Simple Math | ~1680 words | meal planning for grocery budget (today's row already published; oldest planned)
 - 2026-12-08 | super-bowl-food-ideas | Super Bowl Food Ideas: 35 Game Day Recipes | ~1300 words | super bowl food ideas (catch-up)
 - 2026-12-08 | crockpot-recipes-white-chicken-chili | Crockpot White Chicken Chili | ~1400 words | crockpot recipes white chicken chili (catch-up)
+- 2026-12-09 | meal-planning-app-with-grocery-list | Best Meal Planning Apps With a Grocery List Built In | ~1920 words | meal planning app with grocery list (today's row already published; oldest planned)
