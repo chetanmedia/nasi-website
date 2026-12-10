@@ -33,7 +33,7 @@
 - 2026-11-21 | how-many-tablespoons-in-1-4-c | How Many Tablespoons in 1/4 Cup? | ~1110 words | how many tablespoons in 1/4 c
 - 2026-11-21 | easy-soup-recipes-chicken | Easy Chicken Soup Recipes | ~1250 words | easy soup recipes chicken (catch-up)
 - 2026-11-21 | christmas-dinner-ideas | Christmas Dinner Ideas: Menus for Every Size Table | ~1050 words | christmas dinner ideas (catch-up)
-- 2026-11-22 | recime-review | ReciMe Review: Honest Pros, Cons and Who It Suits | ~1700 words | recime review
+- 2026-11-22 | recime-review | ReciMe Review: Honest Pros, Cons and Who It Suits | ~1800 words | recime review
 - 2026-11-22 | best-of-christmas-cookies | The Best Christmas Cookies, Ranked | ~1000 words | best of christmas cookies (catch-up)
 - 2026-11-22 | recime-vs-paprika | ReciMe vs Paprika: Which Recipe App Fits How You Cook? | ~1000 words | recime vs paprika (catch-up)
 - 2026-11-23 | christmas-dinner-ideas-sides | Christmas Side Dishes | ~1600 words | christmas dinner ideas sides
@@ -84,3 +84,4 @@
 - 2026-12-09 | meal-planning-app-with-grocery-list | Best Meal Planning Apps With a Grocery List Built In | ~1920 words | meal planning app with grocery list (today's row already published; oldest planned)
 - 2026-12-09 | valentines-dinner-ideas | Valentine's Dinner Ideas to Cook at Home | ~980 words | valentines dinner ideas (catch-up)
 - 2026-12-09 | best-family-recipe-book | Best Ways to Preserve Family Recipes for Good | ~1120 words | best family recipe book (catch-up)
+- 2026-12-10 | grocery-budget-family-of-4 | Grocery Budget for a Family of 4: What Is Normal Now? | ~1800 words | grocery budget family of 4 (today's row already published; oldest planned)

@@ -32,7 +32,7 @@ If you spent $1,040 over eight weeks, your real weekly average is $130. This is 
 
 ### Step 2: Check a benchmark
 
-The USDA publishes monthly Food Plans that estimate the cost of eating healthy meals cooked at home. They come in four levels: Thrifty, Low-Cost, Moderate-Cost and Liberal. Each one breaks the cost down by age and sex, so a family of four with two young kids gets a different number than four adults.
+The USDA publishes monthly Food Plans that estimate the cost of eating healthy meals cooked at home. They come in four levels: Thrifty, Low-Cost, Moderate-Cost and Liberal. Each one breaks the cost down by age and sex, so a family of four with two young kids gets a different number than four adults. For real-world ranges, see [what a normal grocery budget for a family of 4 looks like](../grocery-budget-family-of-4/).
 
 Find the latest "Cost of Food at Home" report on the USDA Food and Nutrition Service site, add up the line for each person in your house, and divide by 4.3 to turn the monthly figure into a weekly one.
 

@@ -93,7 +93,7 @@ Make dinner in a double batch and eat it for lunch the next day. Freeze a third 
 
 ### Scale recipes down
 
-Halve or quarter family recipes. Eggs are the tricky part, so beat one egg and use half by weight when needed. Our [ingredient substitution chart](../ingredient-substitution-chart/) helps when you are short on something.
+Halve or quarter family recipes (if you shop for a bigger household, our guide to a [grocery budget for a family of 4](../grocery-budget-family-of-4/) has the benchmarks). Eggs are the tricky part, so beat one egg and use half by weight when needed. Our [ingredient substitution chart](../ingredient-substitution-chart/) helps when you are short on something.
 
 ### Lean on the freezer
 
