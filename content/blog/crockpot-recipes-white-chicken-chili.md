@@ -108,7 +108,7 @@ Cool leftovers quickly and refrigerate within two hours. They keep in the fridge
 
 To freeze, portion the chili into freezer bags or containers and freeze for up to 3 months. Dairy can separate a little when frozen, so you can freeze the chili before the creamy finish and stir it in when you reheat. Thaw overnight in the fridge, then reheat on the stove until steaming hot all the way through.
 
-Need more cozy one-pot ideas? Try our [butternut squash soup recipes](../soup-recipes-butternut-squash/) or [turkey chili](../turkey-and-chili-recipe/). And if you are cooking from what is already in the kitchen, see [what to make with ingredients you have](../what-to-make-with-ingredients-i-have/).
+Need more cozy one-pot ideas? Try our [butternut squash soup recipes](../soup-recipes-butternut-squash/) or [turkey chili](../turkey-and-chili-recipe/). For a lean, juicy main, browse these [crockpot pork tenderloin recipes](../crockpot-recipes-pork-tenderloin/). And if you are cooking from what is already in the kitchen, see [what to make with ingredients you have](../what-to-make-with-ingredients-i-have/).
 
 ## How can Nasi help you cook white chicken chili?
 

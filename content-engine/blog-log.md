@@ -85,3 +85,4 @@
 - 2026-12-09 | valentines-dinner-ideas | Valentine's Dinner Ideas to Cook at Home | ~980 words | valentines dinner ideas (catch-up)
 - 2026-12-09 | best-family-recipe-book | Best Ways to Preserve Family Recipes for Good | ~1120 words | best family recipe book (catch-up)
 - 2026-12-10 | grocery-budget-family-of-4 | Grocery Budget for a Family of 4: What Is Normal Now? | ~1800 words | grocery budget family of 4 (today's row already published; oldest planned)
+- 2026-12-10 | crockpot-recipes-pork-tenderloin | Crockpot Pork Tenderloin Recipes | ~1200 words | crockpot recipes pork tenderloin (catch-up)

@@ -109,7 +109,7 @@ Chili often tastes better the next day. Get leftovers into the fridge within 2 h
 
 The base fits a 6-quart cooker. For a 4-quart cooker, halve everything. For a crowd, use an 8-quart cooker and multiply by 1.5. Keep the cooker between half and two thirds full so it cooks evenly. Spices do not always need to scale fully, so add about 75% when doubling, then taste and adjust.
 
-If you are working through leftovers, our guide to [what to make with ingredients you have](../what-to-make-with-ingredients-i-have/) is a good next stop, and [bean and ham soup](../bean-and-ham-soup-recipes/) is another slow cooker winner for cold nights.
+If you are working through leftovers, our guide to [what to make with ingredients you have](../what-to-make-with-ingredients-i-have/) is a good next stop, and [bean and ham soup](../bean-and-ham-soup-recipes/) is another slow cooker winner for cold nights. Want something besides chili? These [crockpot pork tenderloin ideas](../crockpot-recipes-pork-tenderloin/) cook in just 3 to 4 hours.
 
 ## How can Nasi help with chili night?
 
