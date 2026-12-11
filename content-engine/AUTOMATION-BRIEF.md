@@ -2,6 +2,8 @@
 
 Each day the scheduled task writes **one post** from `content-engine/nasi-content-plan.json` (the 181-day Ubersuggest plan) and commits it to the repo. Netlify runs `npm run build`, and the journal, sitemap and RSS update themselves.
 
+> **One post a day, no catch-up posts (from 11 Dec 2026, Chetan's decision).** Nasi lost almost all of its Google visibility on 2 Dec 2026, and publishing 2–3 posts a day is a likely cause. Write exactly ONE post per run. Do not write extra "catch-up" rows, even if a run prompt says to. Rows marked `skipped – covered by <slug>` or `skipped – low intent` are closed: never write them. Before writing any row, check that no existing post in `content/blog/` already answers the same search (for example "how to save recipes from Instagram" vs `how-to-save-recipes-on-instagram`). If one does, mark the row `skipped – covered by <slug>` and take the next row.
+
 ## Pick today's post
 1. Take the first row with `"status": "planned"`, in date order. If launch slipped, ignore the plan dates and just go in order. Seasonal rows (`pinned: true`) belong 3–4 weeks before their holiday. If that window has passed, skip the row and leave it for next year.
 2. After publishing, set that row's `status` to `"published"`.

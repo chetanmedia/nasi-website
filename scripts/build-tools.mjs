@@ -10,12 +10,16 @@ import { UNITS, VOL_UNITS, WT_UNITS, INGREDIENTS, ING, convert, fmt, niceFractio
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const OUT = path.join(ROOT, 'dist/tools')
 const urls = []
-const write = (rel, html) => {
+const write = (rel, html, { sitemap = true } = {}) => {
   const dir = path.join(OUT, rel)
   fs.mkdirSync(dir, { recursive: true })
   fs.writeFileSync(path.join(dir, 'index.html'), html)
-  urls.push(`${SITE}/tools/${rel ? rel + '/' : ''}`)
+  if (sitemap) urls.push(`${SITE}/tools/${rel ? rel + '/' : ''}`)
 }
+/* The ~120 single-amount converter pages are noindexed and left out of the sitemap (11 Dec 2026,
+ * approved by Chetan): they drew impressions but ~0.03% CTR and no app taps, and the site lost
+ * Google visibility on 2 Dec. They stay live for visitors; links on them are still followed. */
+const CONVERT_ROBOTS = 'noindex, follow'
 const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`
 const faqLd = (faq) => ({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })
 const crumbLd = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) })
@@ -162,7 +166,7 @@ ${rows.map((r) => `<tr><td>${ING[r.i].e} ${ING[r.i].name}</td><td>${fmt(r.c)} cu
     ]
   }
   const rel = nearby(p)
-  return head({ title: `${p.seo || p.title} · Nasi`, description: desc, url, image: `${SITE}/og.jpg`, up, css: ['tools/tools.css'], type: 'website', extra: ld(faqLd(faq)) + ld(crumbLd([['Home', SITE + '/'], ['Tools', SITE + '/tools/'], ['Kitchen converter', SITE + '/tools/kitchen-converter/'], [p.title, url]])) }) + nav(up, 'tools') + `
+  return head({ title: `${p.seo || p.title} · Nasi`, description: desc, url, image: `${SITE}/og.jpg`, up, css: ['tools/tools.css'], type: 'website', robots: CONVERT_ROBOTS, extra: ld(faqLd(faq)) + ld(crumbLd([['Home', SITE + '/'], ['Tools', SITE + '/tools/'], ['Kitchen converter', SITE + '/tools/kitchen-converter/'], [p.title, url]])) }) + nav(up, 'tools') + `
 <main class="wrap tool">
   <header class="thead small">
     <p class="crumbs"><a href="${up}tools/">Tools</a> <span>/</span> <a href="${up}tools/kitchen-converter/">Kitchen converter</a></p>
@@ -488,7 +492,7 @@ for (const f of ['core.js', 'subs.js', 'converter.js', 'turkey.js', 'substitute.
 write('', hubPage())
 write('kitchen-converter', converterPage())
 write('turkey-calculator', turkeyPage())
-for (const p of pages) write(`convert/${p.slug}`, amountPage(p))
+for (const p of pages) write(`convert/${p.slug}`, amountPage(p), { sitemap: false })
 write('substitute-finder', finderPage())
 for (const s of SUBS) write(`substitute/${s.id}`, subPage(s))
 write('recipe-scaler', scalerPage())

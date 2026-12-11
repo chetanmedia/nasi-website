@@ -8,7 +8,7 @@ export const SITE = CFG.url.replace(/\/$/, '')
 export const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
 export const ICON = (up) => `${up}img/nasi-icon.png`
-export function head({ title, description, url, image, up, extra = '', css = [], type = 'article' }) {
+export function head({ title, description, url, image, up, extra = '', css = [], type = 'article', robots = '' }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -16,7 +16,7 @@ export function head({ title, description, url, image, up, extra = '', css = [],
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${url}">
+<link rel="canonical" href="${url}">${robots ? `\n<meta name="robots" content="${robots}">` : ''}
 <meta name="theme-color" content="#0B1220">
 <meta property="og:type" content="${type}">
 <meta property="og:title" content="${esc(title)}">

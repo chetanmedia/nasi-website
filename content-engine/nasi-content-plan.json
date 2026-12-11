@@ -3673,9 +3673,9 @@
   },
   {
     "day": 99,
-    "date": "2027-02-02",
-    "weekday": "Tue",
-    "month": "Feb 2027",
+    "date": "2027-03-15",
+    "weekday": "Mon",
+    "month": "Mar 2027",
     "cluster": "PLAN",
     "cluster_name": "Meal planning & grocery",
     "funnel": "MOFU",
@@ -3735,7 +3735,7 @@
       "substitute-for-gruy-re-cheese"
     ],
     "word_count": 900,
-    "status": "planned"
+    "status": "skipped – low intent"
   },
   {
     "day": 101,
@@ -3775,9 +3775,9 @@
   },
   {
     "day": 102,
-    "date": "2027-02-05",
-    "weekday": "Fri",
-    "month": "Feb 2027",
+    "date": "2027-03-18",
+    "weekday": "Thu",
+    "month": "Mar 2027",
     "cluster": "IDEAS",
     "cluster_name": "Dinner ideas & roundups",
     "funnel": "TOFU",
@@ -3811,8 +3811,8 @@
   },
   {
     "day": 103,
-    "date": "2027-02-06",
-    "weekday": "Sat",
+    "date": "2027-02-02",
+    "weekday": "Tue",
     "month": "Feb 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
@@ -3853,12 +3853,12 @@
       "grocery-list-app-shared"
     ],
     "word_count": 1800,
-    "status": "planned"
+    "status": "skipped – covered by app-to-save-tiktok-recipes"
   },
   {
     "day": 104,
-    "date": "2027-02-07",
-    "weekday": "Sun",
+    "date": "2027-02-05",
+    "weekday": "Fri",
     "month": "Feb 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
@@ -3970,8 +3970,8 @@
   },
   {
     "day": 107,
-    "date": "2027-02-10",
-    "weekday": "Wed",
+    "date": "2027-02-06",
+    "weekday": "Sat",
     "month": "Feb 2027",
     "cluster": "SAVE",
     "cluster_name": "Save recipes from social",
@@ -4002,13 +4002,13 @@
       "just-the-recipe-app"
     ],
     "word_count": 1400,
-    "status": "planned"
+    "status": "skipped – covered by how-to-save-recipes-on-instagram"
   },
   {
     "day": 108,
-    "date": "2027-02-11",
-    "weekday": "Thu",
-    "month": "Feb 2027",
+    "date": "2027-03-20",
+    "weekday": "Sat",
+    "month": "Mar 2027",
     "cluster": "PLAN",
     "cluster_name": "Meal planning & grocery",
     "funnel": "MOFU",
@@ -4042,9 +4042,9 @@
   },
   {
     "day": 109,
-    "date": "2027-02-12",
-    "weekday": "Fri",
-    "month": "Feb 2027",
+    "date": "2027-03-21",
+    "weekday": "Sun",
+    "month": "Mar 2027",
     "cluster": "IDEAS",
     "cluster_name": "Dinner ideas & roundups",
     "funnel": "TOFU",
@@ -4078,8 +4078,8 @@
   },
   {
     "day": 110,
-    "date": "2027-02-13",
-    "weekday": "Sat",
+    "date": "2027-02-07",
+    "weekday": "Sun",
     "month": "Feb 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
@@ -4150,9 +4150,9 @@
   },
   {
     "day": 112,
-    "date": "2027-02-15",
-    "weekday": "Mon",
-    "month": "Feb 2027",
+    "date": "2027-03-23",
+    "weekday": "Tue",
+    "month": "Mar 2027",
     "cluster": "PLAN",
     "cluster_name": "Meal planning & grocery",
     "funnel": "MOFU",
@@ -4186,8 +4186,8 @@
   },
   {
     "day": 113,
-    "date": "2027-02-16",
-    "weekday": "Tue",
+    "date": "2027-02-10",
+    "weekday": "Wed",
     "month": "Feb 2027",
     "cluster": "FAM",
     "cluster_name": "Family recipes & cookbooks",
@@ -4218,13 +4218,13 @@
       "best-family-recipe-book"
     ],
     "word_count": 1400,
-    "status": "planned"
+    "status": "skipped – covered by make-a-family-recipe-book"
   },
   {
     "day": 114,
-    "date": "2027-02-17",
+    "date": "2027-03-24",
     "weekday": "Wed",
-    "month": "Feb 2027",
+    "month": "Mar 2027",
     "cluster": "IDEAS",
     "cluster_name": "Dinner ideas & roundups",
     "funnel": "TOFU",
@@ -4258,7 +4258,7 @@
   },
   {
     "day": 115,
-    "date": "2027-02-18",
+    "date": "2027-02-11",
     "weekday": "Thu",
     "month": "Feb 2027",
     "cluster": "SAVE",
@@ -4295,11 +4295,11 @@
       "how-to-save-recipes-from-instagram"
     ],
     "word_count": 1400,
-    "status": "planned"
+    "status": "skipped – covered by digital-cookbook"
   },
   {
     "day": 116,
-    "date": "2027-02-19",
+    "date": "2027-02-12",
     "weekday": "Fri",
     "month": "Feb 2027",
     "cluster": "APP",
@@ -4381,9 +4381,9 @@
   },
   {
     "day": 118,
-    "date": "2027-02-21",
-    "weekday": "Sun",
-    "month": "Feb 2027",
+    "date": "2027-03-25",
+    "weekday": "Thu",
+    "month": "Mar 2027",
     "cluster": "PLAN",
     "cluster_name": "Meal planning & grocery",
     "funnel": "MOFU",
@@ -4469,9 +4469,9 @@
   },
   {
     "day": 120,
-    "date": "2027-02-23",
-    "weekday": "Tue",
-    "month": "Feb 2027",
+    "date": "2027-03-26",
+    "weekday": "Fri",
+    "month": "Mar 2027",
     "cluster": "IDEAS",
     "cluster_name": "Dinner ideas & roundups",
     "funnel": "TOFU",
@@ -4529,8 +4529,8 @@
   },
   {
     "day": 122,
-    "date": "2027-02-25",
-    "weekday": "Thu",
+    "date": "2027-02-13",
+    "weekday": "Sat",
     "month": "Feb 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
@@ -4570,8 +4570,8 @@
   },
   {
     "day": 123,
-    "date": "2027-02-26",
-    "weekday": "Fri",
+    "date": "2027-02-15",
+    "weekday": "Mon",
     "month": "Feb 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
@@ -4672,7 +4672,7 @@
       "substitute-for-eggs-for-baking"
     ],
     "word_count": 900,
-    "status": "planned"
+    "status": "skipped – low intent"
   },
   {
     "day": 126,
@@ -4712,9 +4712,9 @@
   },
   {
     "day": 127,
-    "date": "2027-03-02",
+    "date": "2027-02-16",
     "weekday": "Tue",
-    "month": "Mar 2027",
+    "month": "Feb 2027",
     "cluster": "SAVE",
     "cluster_name": "Save recipes from social",
     "funnel": "BOFU",
@@ -4744,12 +4744,12 @@
       "digitize-recipes"
     ],
     "word_count": 1400,
-    "status": "planned"
+    "status": "skipped – covered by recipe-organizer-app-free"
   },
   {
     "day": 128,
-    "date": "2027-03-03",
-    "weekday": "Wed",
+    "date": "2027-03-28",
+    "weekday": "Sun",
     "month": "Mar 2027",
     "cluster": "PLAN",
     "cluster_name": "Meal planning & grocery",
@@ -4784,8 +4784,8 @@
   },
   {
     "day": 129,
-    "date": "2027-03-04",
-    "weekday": "Thu",
+    "date": "2027-03-29",
+    "weekday": "Mon",
     "month": "Mar 2027",
     "cluster": "IDEAS",
     "cluster_name": "Dinner ideas & roundups",
@@ -4856,9 +4856,9 @@
   },
   {
     "day": 131,
-    "date": "2027-03-06",
-    "weekday": "Sat",
-    "month": "Mar 2027",
+    "date": "2027-02-17",
+    "weekday": "Wed",
+    "month": "Feb 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
     "funnel": "BOFU",
@@ -4893,7 +4893,7 @@
       "ai-recipe-generator"
     ],
     "word_count": 1800,
-    "status": "planned"
+    "status": "skipped – covered by recipe-app-best"
   },
   {
     "day": 132,
@@ -4928,8 +4928,8 @@
   },
   {
     "day": 133,
-    "date": "2027-03-08",
-    "weekday": "Mon",
+    "date": "2027-03-30",
+    "weekday": "Tue",
     "month": "Mar 2027",
     "cluster": "PLAN",
     "cluster_name": "Meal planning & grocery",
@@ -5005,9 +5005,9 @@
   },
   {
     "day": 135,
-    "date": "2027-03-10",
-    "weekday": "Wed",
-    "month": "Mar 2027",
+    "date": "2027-02-18",
+    "weekday": "Thu",
+    "month": "Feb 2027",
     "cluster": "FAM",
     "cluster_name": "Family recipes & cookbooks",
     "funnel": "MOFU",
@@ -5042,12 +5042,12 @@
       "family-recipe-book-template"
     ],
     "word_count": 1400,
-    "status": "planned"
+    "status": "skipped – covered by digital-cookbook"
   },
   {
     "day": 136,
-    "date": "2027-03-11",
-    "weekday": "Thu",
+    "date": "2027-03-31",
+    "weekday": "Wed",
     "month": "Mar 2027",
     "cluster": "IDEAS",
     "cluster_name": "Dinner ideas & roundups",
@@ -5112,9 +5112,9 @@
   },
   {
     "day": 138,
-    "date": "2027-03-13",
-    "weekday": "Sat",
-    "month": "Mar 2027",
+    "date": "2027-02-19",
+    "weekday": "Fri",
+    "month": "Feb 2027",
     "cluster": "SAVE",
     "cluster_name": "Save recipes from social",
     "funnel": "BOFU",
@@ -5144,13 +5144,13 @@
       "recipe-organizer-app"
     ],
     "word_count": 1400,
-    "status": "planned"
+    "status": "skipped – covered by how-to-save-recipes-on-facebook"
   },
   {
     "day": 139,
-    "date": "2027-03-14",
+    "date": "2027-02-21",
     "weekday": "Sun",
-    "month": "Mar 2027",
+    "month": "Feb 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
     "funnel": "BOFU",
@@ -5180,13 +5180,13 @@
       "good-recipe-app-for-iphone"
     ],
     "word_count": 1800,
-    "status": "planned"
+    "status": "skipped – covered by recipe-organizer-app-free"
   },
   {
     "day": 140,
-    "date": "2027-03-15",
-    "weekday": "Mon",
-    "month": "Mar 2027",
+    "date": "2027-04-01",
+    "weekday": "Thu",
+    "month": "Apr 2027",
     "cluster": "PLAN",
     "cluster_name": "Meal planning & grocery",
     "funnel": "MOFU",
@@ -5293,9 +5293,9 @@
   },
   {
     "day": 143,
-    "date": "2027-03-18",
-    "weekday": "Thu",
-    "month": "Mar 2027",
+    "date": "2027-04-03",
+    "weekday": "Sat",
+    "month": "Apr 2027",
     "cluster": "IDEAS",
     "cluster_name": "Dinner ideas & roundups",
     "funnel": "TOFU",
@@ -5365,9 +5365,9 @@
   },
   {
     "day": 145,
-    "date": "2027-03-20",
-    "weekday": "Sat",
-    "month": "Mar 2027",
+    "date": "2027-02-23",
+    "weekday": "Tue",
+    "month": "Feb 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
     "funnel": "BOFU",
@@ -5397,13 +5397,13 @@
       "best-recipe-organizer-app"
     ],
     "word_count": 1800,
-    "status": "planned"
+    "status": "skipped – covered by paprika-recipe-manager"
   },
   {
     "day": 146,
-    "date": "2027-03-21",
-    "weekday": "Sun",
-    "month": "Mar 2027",
+    "date": "2027-02-25",
+    "weekday": "Thu",
+    "month": "Feb 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
     "funnel": "BOFU",
@@ -5443,7 +5443,7 @@
       "paprika-meal-planning-app"
     ],
     "word_count": 1800,
-    "status": "planned"
+    "status": "skipped – covered by meal-planning-app-with-grocery-list"
   },
   {
     "day": 147,
@@ -5484,9 +5484,9 @@
   },
   {
     "day": 148,
-    "date": "2027-03-23",
-    "weekday": "Tue",
-    "month": "Mar 2027",
+    "date": "2027-02-26",
+    "weekday": "Fri",
+    "month": "Feb 2027",
     "cluster": "SAVE",
     "cluster_name": "Save recipes from social",
     "funnel": "BOFU",
@@ -5516,13 +5516,13 @@
       "facebook-recipes"
     ],
     "word_count": 1400,
-    "status": "planned"
+    "status": "skipped – covered by how-to-save-recipes-on-tiktok"
   },
   {
     "day": 149,
-    "date": "2027-03-24",
-    "weekday": "Wed",
-    "month": "Mar 2027",
+    "date": "2027-04-04",
+    "weekday": "Sun",
+    "month": "Apr 2027",
     "cluster": "PLAN",
     "cluster_name": "Meal planning & grocery",
     "funnel": "MOFU",
@@ -5556,9 +5556,9 @@
   },
   {
     "day": 150,
-    "date": "2027-03-25",
-    "weekday": "Thu",
-    "month": "Mar 2027",
+    "date": "2027-04-05",
+    "weekday": "Mon",
+    "month": "Apr 2027",
     "cluster": "IDEAS",
     "cluster_name": "Dinner ideas & roundups",
     "funnel": "TOFU",
@@ -5586,8 +5586,8 @@
   },
   {
     "day": 151,
-    "date": "2027-03-26",
-    "weekday": "Fri",
+    "date": "2027-03-02",
+    "weekday": "Tue",
     "month": "Mar 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
@@ -5664,9 +5664,9 @@
   },
   {
     "day": 153,
-    "date": "2027-03-28",
-    "weekday": "Sun",
-    "month": "Mar 2027",
+    "date": "2027-04-07",
+    "weekday": "Wed",
+    "month": "Apr 2027",
     "cluster": "PLAN",
     "cluster_name": "Meal planning & grocery",
     "funnel": "MOFU",
@@ -5700,9 +5700,9 @@
   },
   {
     "day": 154,
-    "date": "2027-03-29",
-    "weekday": "Mon",
-    "month": "Mar 2027",
+    "date": "2027-04-08",
+    "weekday": "Thu",
+    "month": "Apr 2027",
     "cluster": "IDEAS",
     "cluster_name": "Dinner ideas & roundups",
     "funnel": "TOFU",
@@ -5730,8 +5730,8 @@
   },
   {
     "day": 155,
-    "date": "2027-03-30",
-    "weekday": "Tue",
+    "date": "2027-03-03",
+    "weekday": "Wed",
     "month": "Mar 2027",
     "cluster": "SAVE",
     "cluster_name": "Save recipes from social",
@@ -5756,12 +5756,12 @@
       "how-to-save-tiktok-recipes"
     ],
     "word_count": 1400,
-    "status": "planned"
+    "status": "skipped – covered by instagram-recipe-app"
   },
   {
     "day": 156,
-    "date": "2027-03-31",
-    "weekday": "Wed",
+    "date": "2027-03-04",
+    "weekday": "Thu",
     "month": "Mar 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
@@ -5797,12 +5797,12 @@
       "best-grocery-list-app-iphone"
     ],
     "word_count": 1800,
-    "status": "planned"
+    "status": "skipped – covered by meal-planning-app-free"
   },
   {
     "day": 157,
-    "date": "2027-04-01",
-    "weekday": "Thu",
+    "date": "2027-04-09",
+    "weekday": "Fri",
     "month": "Apr 2027",
     "cluster": "PLAN",
     "cluster_name": "Meal planning & grocery",
@@ -5868,7 +5868,7 @@
   },
   {
     "day": 159,
-    "date": "2027-04-03",
+    "date": "2027-04-10",
     "weekday": "Sat",
     "month": "Apr 2027",
     "cluster": "IDEAS",
@@ -5909,9 +5909,9 @@
   },
   {
     "day": 160,
-    "date": "2027-04-04",
-    "weekday": "Sun",
-    "month": "Apr 2027",
+    "date": "2027-03-06",
+    "weekday": "Sat",
+    "month": "Mar 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
     "funnel": "BOFU",
@@ -5945,9 +5945,9 @@
   },
   {
     "day": 161,
-    "date": "2027-04-05",
+    "date": "2027-03-08",
     "weekday": "Mon",
-    "month": "Apr 2027",
+    "month": "Mar 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
     "funnel": "BOFU",
@@ -6006,9 +6006,9 @@
   },
   {
     "day": 163,
-    "date": "2027-04-07",
+    "date": "2027-03-10",
     "weekday": "Wed",
-    "month": "Apr 2027",
+    "month": "Mar 2027",
     "cluster": "SAVE",
     "cluster_name": "Save recipes from social",
     "funnel": "BOFU",
@@ -6032,12 +6032,12 @@
       "instagram-recipe-saver"
     ],
     "word_count": 1400,
-    "status": "planned"
+    "status": "skipped – low intent"
   },
   {
     "day": 164,
-    "date": "2027-04-08",
-    "weekday": "Thu",
+    "date": "2027-04-12",
+    "weekday": "Mon",
     "month": "Apr 2027",
     "cluster": "PLAN",
     "cluster_name": "Meal planning & grocery",
@@ -6066,8 +6066,8 @@
   },
   {
     "day": 165,
-    "date": "2027-04-09",
-    "weekday": "Fri",
+    "date": "2027-04-13",
+    "weekday": "Tue",
     "month": "Apr 2027",
     "cluster": "IDEAS",
     "cluster_name": "Dinner ideas & roundups",
@@ -6102,9 +6102,9 @@
   },
   {
     "day": 166,
-    "date": "2027-04-10",
-    "weekday": "Sat",
-    "month": "Apr 2027",
+    "date": "2027-03-11",
+    "weekday": "Thu",
+    "month": "Mar 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
     "funnel": "BOFU",
@@ -6139,7 +6139,7 @@
       "yummly-recipe-app"
     ],
     "word_count": 1800,
-    "status": "planned"
+    "status": "skipped – covered by recime-review"
   },
   {
     "day": 167,
@@ -6180,8 +6180,8 @@
   },
   {
     "day": 168,
-    "date": "2027-04-12",
-    "weekday": "Mon",
+    "date": "2027-04-14",
+    "weekday": "Wed",
     "month": "Apr 2027",
     "cluster": "PLAN",
     "cluster_name": "Meal planning & grocery",
@@ -6216,8 +6216,8 @@
   },
   {
     "day": 169,
-    "date": "2027-04-13",
-    "weekday": "Tue",
+    "date": "2027-04-15",
+    "weekday": "Thu",
     "month": "Apr 2027",
     "cluster": "IDEAS",
     "cluster_name": "Dinner ideas & roundups",
@@ -6246,9 +6246,9 @@
   },
   {
     "day": 170,
-    "date": "2027-04-14",
-    "weekday": "Wed",
-    "month": "Apr 2027",
+    "date": "2027-03-13",
+    "weekday": "Sat",
+    "month": "Mar 2027",
     "cluster": "SAVE",
     "cluster_name": "Save recipes from social",
     "funnel": "BOFU",
@@ -6272,13 +6272,13 @@
       "how-to-save-recipes-online"
     ],
     "word_count": 1400,
-    "status": "planned"
+    "status": "skipped – covered by app-to-save-tiktok-recipes"
   },
   {
     "day": 171,
-    "date": "2027-04-15",
-    "weekday": "Thu",
-    "month": "Apr 2027",
+    "date": "2027-03-14",
+    "weekday": "Sun",
+    "month": "Mar 2027",
     "cluster": "APP",
     "cluster_name": "Recipe apps & alternatives",
     "funnel": "BOFU",
