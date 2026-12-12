@@ -112,7 +112,7 @@ Take the list on one real shopping trip. Can you check items off with one thumb?
 
 ### The sharing test
 
-If two people shop for your household, see how the list reaches the second person. Some apps sync across devices on a paid plan. Others let you share a plain text copy. Either can work, but know which one you are getting.
+If two people shop for your household, see how the list reaches the second person. Some apps sync across devices on a paid plan. Others let you share a plain text copy. Either can work, but know which one you are getting. If live syncing matters most, compare the [best shared grocery list apps for couples and families](../grocery-list-app-shared/).
 
 ## How do you build a weekly plan and list in 20 minutes?
 

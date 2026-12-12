@@ -148,6 +148,6 @@ For more ideas on stretching each dollar, read our guide to [meal planning on a 
 
 ## Where does Nasi fit in?
 
-The hardest part of a grocery budget is turning a plan into a list. Nasi helps with that step. Save the dinner ideas your family actually likes, from cooking reels on TikTok, Instagram and Facebook or from a photo of a cookbook page, drop them into your weekly meal plan, then tap "Add to shopping list" to send the ingredients to the Tote. You walk into the store with one list for the whole week, and fewer extras end up in the cart.
+The hardest part of a grocery budget is turning a plan into a list. Nasi helps with that step. Save the dinner ideas your family actually likes, from cooking reels on TikTok, Instagram and Facebook or from a photo of a cookbook page, drop them into your weekly meal plan, then tap "Add to shopping list" to send the ingredients to the Tote. You walk into the store with one list for the whole week, and fewer extras end up in the cart. If two adults do the shopping, a [shared grocery list app](../grocery-list-app-shared/) stops the double buying too.
 
 Nasi is free to start with 3 imports every week, and you can learn more on the [Nasi home page](../../).

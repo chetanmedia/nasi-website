@@ -26,7 +26,7 @@ A good meal planner saves you more time than it costs to set up. That sounds obv
 ### The four things that matter
 
 1. **Getting recipes in is easy.** The planner is only as good as the recipes inside it. Check that the app can import from where you actually find food: websites, cookbooks, cooking videos or handwritten cards.
-2. **The plan turns into a grocery list.** This is the whole point. Tap a week, get a list, go shopping.
+2. **The plan turns into a grocery list.** This is the whole point. Tap a week, get a list, go shopping. If someone else in your home shops too, see our guide to [shared grocery list apps](../grocery-list-app-shared/).
 3. **The free tier is usable for real.** A free version that caps you at a handful of recipes is a demo, not a plan.
 4. **It works in the kitchen.** Readable steps, servings you can scale, and a screen that stays on while your hands are covered in flour.
 

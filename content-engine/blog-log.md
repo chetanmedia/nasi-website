@@ -88,3 +88,4 @@
 - 2026-12-10 | crockpot-recipes-pork-tenderloin | Crockpot Pork Tenderloin Recipes | ~1200 words | crockpot recipes pork tenderloin (catch-up)
 - 2026-12-11 | just-the-recipe-app | Just the Recipe: How to Skip the Blog Story and Save Only the Recipe | ~1450 words | just the recipe app (today's row already published; oldest planned)
 - 2026-12-11 | family-valentines-dinner-ideas | Family Valentine's Dinner Ideas | ~880 words | family valentines dinner ideas (catch-up)
+- 2026-12-12 | grocery-list-app-shared | Best Shared Grocery List Apps for Couples and Families | ~1990 words | grocery list app shared (oldest planned; one post per brief)
