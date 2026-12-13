@@ -102,4 +102,4 @@ If ham and bean soup is on repeat, try our [easy chicken soup recipes](../easy-s
 
 Soups are perfect for Nasi's hands-free cook mode. Save a ham and bean soup from a TikTok, Instagram Reel or Facebook video, and Nasi writes out the ingredients and numbered steps. Then cook mode keeps your screen awake, runs your simmer timer, and moves on when you say "next", so you're not touching your phone with messy hands while you stir.
 
-Make a big pot this weekend. It tastes even better the next day.
+Make a big pot this weekend. It tastes even better the next day. Cooking meatless on Fridays? Swap the ham for smoked paprika and see our [Lent recipes for meatless Fridays](../lent-recipes/).
