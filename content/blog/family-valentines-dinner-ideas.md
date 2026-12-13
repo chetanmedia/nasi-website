@@ -17,7 +17,7 @@ faq:
 ---
 The best family Valentine's dinner ideas are familiar meals with a playful twist: heart-shaped pizzas, a build-your-own pasta or taco bar, breakfast for dinner with pink pancakes, or a cozy fondue night. Kids care far more about doing something together than about a fancy menu. Below are 24 ideas grouped by how much time you have and the mood you want, plus a simple plan to pull it off on a school night.
 
-If you are planning a grown-ups-only night too, our list of [Valentine's dinner ideas to cook at home](../valentines-dinner-ideas/) has date-night menus.
+If you are planning a grown-ups-only night too, our list of [Valentine's dinner ideas to cook at home](../valentines-dinner-ideas/) has date-night menus, and our guide to a [romantic Valentine's dinner for two](../romantic-valentines-dinner/) covers scaling recipes down to two plates.
 
 ## What makes a Valentine's dinner work for a family?
 

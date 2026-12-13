@@ -141,4 +141,4 @@ Even a small roast leaves a little extra. That is a bonus, not a problem. Chicke
 
 A lot of the best small-batch holiday ideas show up in cooking reels in December. If you spot one on TikTok, Instagram or Facebook, Nasi can save it as a clean recipe with ingredients, steps and a link back to the creator. Its serving scaler turns a recipe for eight into a recipe for two in one tap, so the shrinking math above is done for you. You can then drop the ingredients into your shopping list and keep everything in a Christmas cookbook for next year.
 
-However you cook it, keep it simple. One great main, two sides, something sweet, and time to enjoy it together. That is a lovely Christmas dinner.
+However you cook it, keep it simple. One great main, two sides, something sweet, and time to enjoy it together. That is a lovely Christmas dinner. Come February, the same approach works for a [romantic Valentine's dinner for two](../romantic-valentines-dinner/).
