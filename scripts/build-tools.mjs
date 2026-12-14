@@ -469,6 +469,7 @@ function hubPage() {
   const up = '../'
   const url = `${SITE}/tools/`
   const cards = [
+    ...(IMPORT_LIVE ? [['import/', '🎬', 'Free recipe video import', 'Paste a TikTok, Instagram or Facebook recipe and cook it step by step, with each step’s clip from the video.', 'conv']] : []),
     ['kitchen-converter/', '🥄', 'Kitchen converter', 'Cups, spoons, fluid ounces, ml and grams, with ingredient-aware weights and the exact scoops to use.', 'conv'],
     ['turkey-calculator/', '🦃', 'Turkey calculator', 'Turkey size for your guests, thaw date, oven times and a full timeline you can add to your calendar.', 'turk'],
     ['substitute-finder/', '🔁', 'Substitute finder', `Out of buttermilk, eggs or cream? ${SUBS.length} ingredients with swaps that work, scaled to your amount.`, 'turk'],
