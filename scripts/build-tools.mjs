@@ -382,7 +382,7 @@ function subPage(s) {
   if (vegan.length && !['milk'].includes(s.id)) faq.push([`Is there a dairy-free or vegan substitute for ${name}?`, `Yes. ${vegan.slice(0, 2).map((w) => `${w.name}: ${p0(w)}`).join('. ')}.`])
   if (s.avoid) faq.push([`When shouldn’t I substitute ${name}?`, s.avoid])
   const related = SUBS.filter((x) => x.cat === s.cat && x.id !== s.id).slice(0, 8)
-  const relLinks = [...related.map((r) => [`tools/substitute/${r.id}/`, `${r.e} ${titleKw(r.kw)}`]), ['tools/substitute-finder/', '🔁 All substitutes'], ['tools/kitchen-converter/', '🥄 Kitchen converter'], ['tools/recipe-scaler/', '⚖️ Recipe scaler']]
+  const relLinks = [...related.map((r) => [`tools/substitute/${r.id}/`, `${r.e} ${titleKw(r.kw)}`]), ['tools/substitute-finder/', '🔁 All substitutes'], ['tools/kitchen-converter/', '🥄 Kitchen converter'], ['tools/recipe-scaler/', '⚖️ Recipe scaler'], ['tools/import/', '🎬 Recipe video importer']]
   return head({ title: `${h1}: ${s.swaps.length > 1 ? `${s.swaps.length} Swaps That Work` : 'The Swap That Works'} · Nasi`, description: desc, url, image: `${SITE}/og.jpg`, up, css: ['tools/tools.css'], type: 'website', extra: ld(faqLd(faq)) + ld(crumbLd([['Home', SITE + '/'], ['Tools', SITE + '/tools/'], ['Substitute finder', SITE + '/tools/substitute-finder/'], [h1, url]])) }) + nav(up, 'tools') + `
 <main class="wrap tool subs">
   <header class="thead small"><p class="crumbs"><a href="${up}tools/">Tools</a> <span>/</span> <a href="${up}tools/substitute-finder/">Substitute finder</a></p>
@@ -469,17 +469,17 @@ function hubPage() {
   const up = '../'
   const url = `${SITE}/tools/`
   const cards = [
-    ...(IMPORT_LIVE ? [['import/', '🎬', 'Free recipe video import', 'Paste a TikTok, Instagram or Facebook recipe and cook it step by step, with each step’s clip from the video.', 'conv']] : []),
+    ...(IMPORT_LIVE ? [['import/', '🎬', 'Recipe video importer', 'Paste a TikTok, Instagram or Facebook recipe video. Get the full recipe with amounts, then cook it step by step while each step plays its own clip from the video. One free import, no sign-up.', 'feat']] : []),
     ['kitchen-converter/', '🥄', 'Kitchen converter', 'Cups, spoons, fluid ounces, ml and grams, with ingredient-aware weights and the exact scoops to use.', 'conv'],
     ['turkey-calculator/', '🦃', 'Turkey calculator', 'Turkey size for your guests, thaw date, oven times and a full timeline you can add to your calendar.', 'turk'],
     ['substitute-finder/', '🔁', 'Substitute finder', `Out of buttermilk, eggs or cream? ${SUBS.length} ingredients with swaps that work, scaled to your amount.`, 'turk'],
     ['recipe-scaler/', '⚖️', 'Recipe scaler', 'Paste any recipe, pick your servings, and every amount resizes into easy kitchen measurements.', 'conv']
   ]
-  return head({ title: 'Free Kitchen Tools · Nasi', description: 'Free kitchen tools from Nasi: a kitchen measurement converter and a Thanksgiving turkey calculator. No sign-up, works on your phone.', url, image: `${SITE}/og.jpg`, up, css: ['tools/tools.css'], type: 'website' }) + nav(up, 'tools') + `
+  return head({ title: 'Free Kitchen Tools · Nasi', description: 'Free kitchen tools from Nasi: import a recipe from a TikTok, Instagram or Facebook video, convert measurements, scale recipes, find substitutes and plan your turkey. No sign-up.', url, image: `${SITE}/og.jpg`, up, css: ['tools/tools.css'], type: 'website' }) + nav(up, 'tools') + `
 <main class="wrap tool hub">
   <header class="thead"><p class="eyebrow">Free kitchen tools</p><h1>Little tools for <em>busy kitchens</em></h1><p class="sub">Quick answers while your hands are covered in flour. No sign-up, works great on your phone.</p></header>
   <section class="hubgrid">
-    ${cards.map(([h, e, b, p, c]) => `<a class="hcard ${c}" href="${up}tools/${h}"><i>${e}</i><b>${b}</b><p>${p}</p><em>Open tool →</em></a>`).join('')}
+    ${cards.map(([h, e, b, p, c]) => `<a class="hcard ${c}" href="${up}tools/${h}">${c === 'feat' ? '<span class="new">New · free</span>' : ''}<i>${e}</i><b>${b}</b><p>${p}</p><em>${c === 'feat' ? 'Try it free →' : 'Open tool →'}</em></a>`).join('')}
 
   </section>
   <section class="pop rv"><h2>Quick conversions</h2><div class="links">${pages.filter((_, i) => i % 3 === 0).slice(0, 18).map((r) => `<a href="${up}tools/convert/${r.slug}/">${esc(r.short)}</a>`).join('')}</div></section>

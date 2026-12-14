@@ -143,6 +143,10 @@ a.hcard:hover i { transform: scale(1.15) rotate(-8deg) }
 .hcard b { font: 700 26px/1.15 var(--f); letter-spacing: -.03em }
 .hcard p { margin: 0; color: var(--mut); font-size: 15.5px; line-height: 1.6 }
 .hcard em { font-style: normal; margin-top: 8px; font-weight: 600; color: var(--gold2) }
+.hcard.feat { grid-column: 1 / -1; background: var(--esp); border-color: rgba(255, 215, 160, .22) }
+.hcard.feat b { font-size: clamp(26px, 3.4vw, 34px) }
+.hcard.feat p { max-width: 640px; font-size: 16.5px }
+.hcard .new { position: absolute; top: 26px; right: 26px; padding: 6px 12px; border-radius: 999px; font: 600 12.5px var(--f); color: #14100C; background: linear-gradient(135deg, var(--gold2), var(--gold)) }
 .hcard.soon { opacity: .55; background: var(--card) }
 .hcard.soon em { color: var(--mut) }
 
