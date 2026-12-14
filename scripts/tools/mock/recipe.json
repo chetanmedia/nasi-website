@@ -1,0 +1,38 @@
+{
+  "id": "sample-noodles",
+  "title": "Crispy Chilli Garlic Noodles",
+  "sourceName": "TikTok",
+  "sourceURL": "https://www.tiktok.com/@wokwithmei",
+  "creatorHandle": "wokwithmei",
+  "recipeSummary": "Garlicky, spicy noodles from pantry staples in 20 minutes. The crunch comes from pouring sizzling oil straight over the chilli crisp.",
+  "coverURL": "mock/sample-poster.jpg",
+  "videoURL": "mock/sample.mp4",
+  "videoDurationSec": 26,
+  "prepMinutes": 5,
+  "cookMinutes": 15,
+  "servings": 2,
+  "difficulty": "Easy",
+  "amountsEstimated": true,
+  "ingredients": [
+    { "text": "200 g dried wheat noodles", "name": "dried wheat noodles", "amountText": "200 g", "qty": { "min": 200, "unit": "g" }, "source": "stated", "addedAtSec": 1, "stepIndex": 0, "emoji": "🍜" },
+    { "text": "6 garlic cloves, thinly sliced", "name": "garlic cloves", "note": "thinly sliced", "amountText": "6", "qty": { "min": 6, "unit": "" }, "source": "seen", "addedAtSec": 12, "stepIndex": 2, "emoji": "🧄" },
+    { "text": "2 tbsp chilli crisp", "name": "chilli crisp", "amountText": "2 tbsp", "qty": { "min": 2, "unit": "tbsp" }, "source": "stated", "addedAtSec": 7, "stepIndex": 1, "emoji": "🌶️" },
+    { "text": "1½ tbsp light soy sauce", "name": "light soy sauce", "amountText": "1½ tbsp", "qty": { "min": 1.5, "unit": "tbsp" }, "source": "stated", "addedAtSec": 8, "stepIndex": 1, "emoji": "🥢" },
+    { "text": "1 tsp black vinegar", "name": "black vinegar", "amountText": "1 tsp", "qty": { "min": 1, "unit": "tsp" }, "source": "seen", "addedAtSec": 9, "stepIndex": 1, "emoji": "🍶" },
+    { "text": "1 tsp sugar", "name": "sugar", "amountText": "1 tsp", "qty": { "min": 1, "unit": "tsp" }, "source": "estimated", "addedAtSec": 10, "stepIndex": 1, "emoji": "🍯" },
+    { "text": "3 tbsp neutral oil", "name": "neutral oil", "amountText": "3 tbsp", "qty": { "min": 3, "unit": "tbsp" }, "source": "estimated", "addedAtSec": 11, "stepIndex": 2, "emoji": "🫒" },
+    { "text": "2 spring onions", "name": "spring onions", "note": "whites and greens split", "amountText": "2", "qty": { "min": 2, "unit": "" }, "source": "seen", "addedAtSec": 13, "stepIndex": 2, "emoji": "🌱" },
+    { "text": "1 tbsp toasted sesame seeds", "name": "toasted sesame seeds", "amountText": "1 tbsp", "qty": { "min": 1, "unit": "tbsp" }, "source": "estimated", "addedAtSec": 23, "stepIndex": 4, "emoji": "⚪" }
+  ],
+  "steps": [
+    { "title": "Boil the noodles", "text": "Boil the noodles for a minute less than the packet says. Drain and keep a splash of the cooking water.", "startSec": 0, "endSec": 6, "timerSec": 240, "equipment": ["Pot"], "thumbUrl": "mock/step1.jpg" },
+    { "title": "Mix the sauce", "text": "Stir the chilli crisp, soy sauce, black vinegar and sugar together in a big bowl.", "startSec": 6, "endSec": 11, "equipment": ["Bowl"], "thumbUrl": "mock/step2.jpg" },
+    { "title": "Fry the garlic", "text": "Heat the oil until it shimmers. Add the garlic and the spring onion whites for 30 seconds.", "startSec": 11, "endSec": 16, "timerSec": 30, "equipment": ["Wok"], "thumbUrl": "mock/step3.jpg" },
+    { "title": "Pour the hot oil", "text": "Pour the sizzling oil straight over the sauce. Stand back, it hisses.", "startSec": 16, "endSec": 20, "equipment": [], "thumbUrl": "mock/step4.jpg" },
+    { "title": "Toss and serve", "text": "Toss in the noodles with a little cooking water. Finish with sesame seeds and the spring onion greens.", "startSec": 20, "endSec": 26, "equipment": [], "thumbUrl": "mock/step5.jpg" }
+  ],
+  "tips": [
+    { "text": "Scoop out a mug of the noodle water before you drain. It loosens the sauce so it coats every strand.", "atSec": 4 },
+    { "text": "Pour the oil while it is still sizzling. That is where the crunch comes from.", "atSec": 17 }
+  ]
+}

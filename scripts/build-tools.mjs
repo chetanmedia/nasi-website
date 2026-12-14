@@ -486,6 +486,143 @@ function hubPage() {
 </main>` + foot(up, ['tools/converter.js'])
 }
 
+
+/* ---------- free web import ---------- */
+const IMPORT_LIVE = !!CFG.importApi
+function importPage() {
+  const up = '../../'
+  const url = `${SITE}/tools/import/`
+  const desc = 'Paste a TikTok, Instagram or Facebook recipe video and cook it step by step, with each step’s clip from the video. One free import, no sign-up.'
+  const faq = [
+    ['Is it really free?', 'Yes. Your first import on this page is free with no sign-up. To keep importing, get the Nasi app on iPhone or Android.'],
+    ['Which links work?', 'One recipe video from TikTok, Instagram (reels and posts) or Facebook (reels and videos). Open the video, tap Share, then Copy link, and paste it here.'],
+    ['What do I get?', 'The same recipe page you get in the app: ingredients with amounts, step-by-step instructions, and a cook mode where each step plays its own clip from the creator’s video, with timers.'],
+    ['Can I keep the recipe?', 'Yes. Get Nasi from the button under your recipe and it will be waiting in your recipes. You also get a short code in case you need it.'],
+    ['Does the creator get credit?', 'Always. Every recipe links back to the original video and shows the creator’s handle.']
+  ]
+  const data = { api: CFG.importApi || '', turnstile: CFG.turnstileSiteKey || '', appStore: CFG.appStore, playStore: CFG.playStore }
+  const sheetX = '<button class="sh-x" aria-label="Close" data-i="x"></button>'
+  return head({ title: 'Free Recipe Video Importer: TikTok, Instagram, Facebook · Nasi', description: desc, url, image: `${SITE}/og.jpg`, up, css: ['tools/tools.css', 'tools/import.css'], type: 'website', robots: IMPORT_LIVE ? '' : 'noindex, nofollow', extra: (IMPORT_LIVE ? ld(appLd('Nasi Recipe Importer', url, desc)) + ld(faqLd(faq)) : '') + '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">' }) + nav(up, 'tools') + `
+<main class="wrap tool imp" data-cfg="${esc(JSON.stringify(data))}" data-phone="idle">
+  <section class="imp-hero">
+    <div class="imp-copy">
+      <p class="eyebrow">Free · one import · no sign-up</p>
+      <h1>Paste a recipe reel. <em>Cook it step by step.</em></h1>
+      <p class="sub">Drop in a TikTok, Instagram or Facebook link and use the recipe exactly like in the Nasi app. Every step plays its own clip from the video, so you see how it’s done.</p>
+      <form class="imp-form" novalidate>
+        <label class="sr" for="imp-url">Recipe video link</label>
+        <div class="imp-field">
+          <span class="imp-ic" data-i="link"></span>
+          <input id="imp-url" class="imp-url" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste a TikTok, Instagram or Facebook link">
+          <button class="imp-go" type="submit"><span>Import</span><i data-i="next"></i></button>
+        </div>
+        <div class="imp-ts"></div>
+        <p class="imp-msg" hidden role="alert"></p>
+        <div class="imp-plats"><span><i data-src-icon="TikTok"></i>TikTok</span><span><i data-src-icon="Instagram"></i>Instagram</span><span><i data-src-icon="Facebook"></i>Facebook</span><button type="button" class="imp-sample">See an example first</button></div>
+      </form>
+      <div class="imp-after" aria-live="polite"></div>
+      <ol class="imp-how">
+        <li><b>Copy the link</b><span>On the video, tap Share, then Copy link.</span></li>
+        <li><b>Paste it here</b><span>Nasi watches the video and writes the recipe.</span></li>
+        <li><b>Start cooking</b><span>One step per screen, with that step’s clip and timers.</span></li>
+      </ol>
+    </div>
+    <div class="imp-stage">
+      <p class="imp-mockbadge">Preview mode · every link opens a sample recipe</p>
+      <div class="ph"><div class="ph-dev"><div class="ph-scr">
+        <div class="ph-status"><b>9:41</b><span class="island"></span><span class="sys"><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx=".7"/><rect x="5" y="5.5" width="3" height="6.5" rx=".7"/><rect x="10" y="3" width="3" height="9" rx=".7"/><rect x="15" y="0" width="3" height="12" rx=".7"/></svg><svg viewBox="0 0 16 12"><path d="M8 2.6c2.3 0 4.4.9 6 2.4l1.1-1.2A10.2 10.2 0 0 0 8 1C5.3 1 2.8 2 .9 3.8L2 5c1.6-1.5 3.7-2.4 6-2.4zm0 3.3c1.4 0 2.7.5 3.7 1.4l1.1-1.2A7 7 0 0 0 8 4.3a7 7 0 0 0-4.8 1.8l1.1 1.2c1-.9 2.3-1.4 3.7-1.4zm0 3.3c.6 0 1.1.2 1.5.6L8 11.3 6.5 9.8c.4-.4.9-.6 1.5-.6z"/></svg><svg viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.8" fill="none" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2.5"/><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2z" opacity=".4"/></svg></span></div>
+
+        <section class="screen in" data-screen="idle">
+          <div class="pi-nav"><button class="pi-cancel">Cancel</button><b>Import from URL</b><button class="pi-go" disabled>Import</button></div>
+          <div class="pi-body">
+            <p class="pi-lbl">Instagram, TikTok, or Facebook URL</p>
+            <div class="pi-field"><i data-i="link"></i><input class="pi-url" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://www.instagram.com/reel/…" aria-label="Recipe video link"><button class="pi-clear" hidden aria-label="Clear" data-i="clear"></button></div>
+            <button class="pi-paste"><i data-i="clip"></i>Paste from Clipboard</button>
+            <div class="pi-plats"><span><i data-src-icon="Instagram"></i>Instagram</span><span><i data-src-icon="TikTok"></i>TikTok</span><span><i data-src-icon="Facebook"></i>Facebook</span></div>
+            <div class="pi-how"><b>How to import:</b><p><i>1.</i>Open Instagram, TikTok, or Facebook</p><p><i>2.</i>Find the recipe post</p><p><i>3.</i>Tap Share → Copy Link</p><p><i>4.</i>Come back here and paste</p></div>
+            <p class="pi-err" hidden><i data-i="warn"></i><span></span></p>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="loading" hidden>
+          <div class="ld"><div class="ld-pan"></div><div class="ld-t"><h3>Nasi is on it</h3><p class="ld-from">From TikTok</p></div><div class="ld-bar"><i></i></div><ul class="ld-steps"></ul></div>
+        </section>
+
+        <section class="screen" data-screen="detail" hidden>
+          <div class="dt-scroll"><div class="dt-bg"></div><div class="dt-body"></div></div>
+          <div class="dt-chrome"><button class="gl dt-back" aria-label="Back" data-i="back"></button><span></span><button class="gl" aria-label="Favourite" data-gate="favourite" data-i="heart"></button><button class="gl" aria-label="More" data-gate="menu" data-i="dots"></button></div>
+          <button class="go-cook"><i data-i="play"></i><span>Start cooking</span></button>
+        </section>
+
+        <section class="screen" data-screen="cook" data-mode="video" hidden>
+          <div class="ck-video"><video muted playsinline preload="auto"></video><span class="grad"></span></div>
+          <div class="ck-ibg"><i></i><i></i></div>
+          <div class="ck-ui">
+            <div class="ck-bars"></div>
+            <div class="ck-head"><button class="cgl ck-close" aria-label="Close cook mode" data-i="x"></button><span class="sp"></span><button class="cgl ck-timers" aria-label="Timer" data-i="timer"></button><button class="cgl ck-ings" aria-label="Ingredients" data-i="basket"></button><button class="cgl ck-mic" aria-label="Turn on hands-free" data-i="mic"></button><span class="ck-count">1/5</span></div>
+            <div class="ck-tt"><b class="ck-title"></b><small class="ck-of"></small></div>
+            <div class="ck-prog"></div>
+            <div class="ck-mrow"><button class="cgl ck-mute" aria-label="Unmute video" data-i="muted"></button></div>
+            <div class="ck-fill"></div>
+            <div class="ck-info"></div>
+            <div class="ck-voice"><i data-i="micOff"></i><span>Say “next” or “back” with hands-free in the app</span><button class="ck-say" aria-label="Read this step aloud" data-i="speaker"></button></div>
+            <div class="ck-rail"></div>
+            <div class="ck-ctrl"><button class="ck-back" aria-label="Previous step" data-i="back"></button><button class="ck-next"></button></div>
+          </div>
+          <div class="ck-finish" hidden><div class="fi-card"><span class="fi-e">🎉</span><h3>Nice work</h3><p class="fi-line"></p><p class="fi-q">How did it turn out?</p><div class="fi-stars">${[1, 2, 3, 4, 5].map((r) => `<button data-r="${r}" aria-label="${r} star${r > 1 ? 's' : ''}">★</button>`).join('')}</div><button class="fi-done">Done</button><button class="fi-back">Back to steps</button></div></div>
+        </section>
+
+        <div class="ph-sheet" data-sheet="notice" hidden><div class="sh-card cn">
+          <p class="cn-k">BEFORE YOU COOK</p><h3>Cook with care.</h3>
+          <p class="cn-p">Nasi reads recipes from creators’ videos and it can get things wrong. Make sure everything is cooked through, watch for allergens, and take care with hot pans and knives.</p>
+          <p class="cn-est"><i data-i="warn"></i><span>Some amounts were estimated from the video. Taste and adjust as you go.</span></p>
+          <button class="cn-toggle"><i data-i="circle"></i><span>Don’t show this again</span></button>
+          <div class="cn-btns"><button class="cta cn-start">Start cooking</button><button class="cta ghost cn-cancel">Not now</button></div>
+        </div></div>
+        <div class="ph-sheet" data-sheet="mode" hidden><div class="sh-card mo">
+          <h3>How do you want to cook?</h3>
+          <button data-mode="video"><i class="mi acc" data-i="video"></i><span><b>Video mode</b><small>Each step loops its clip from the creator's video.</small></span><em data-i="next"></em></button>
+          <button data-mode="instructions"><i class="mi" data-i="text"></i><span><b>Instructions mode</b><small>Big text, one step at a time, timers and hands-free.</small></span><em data-i="next"></em></button>
+        </div></div>
+        <div class="ph-sheet dark" data-sheet="ings" hidden><div class="sh-card tall">${sheetX}<div class="sh-body"></div></div></div>
+        <div class="ph-sheet dark" data-sheet="timers" hidden><div class="sh-card">${sheetX}<div class="sh-body"></div></div></div>
+        <div class="ph-moment" hidden><div class="mv"><video muted playsinline></video><b></b><button class="mx" aria-label="Close" data-i="x"></button></div></div>
+        <div class="ph-toast" role="status"></div>
+        <span class="ph-home"></span>
+      </div></div></div>
+    </div>
+  </section>
+  <div class="tbody"><article class="prose rv">
+<h2>Why cook from the video clips?</h2>
+<p>Recipe videos show things a written recipe can’t: how thin to slice the garlic, how hot the oil should look, when the sauce is thick enough. Nasi keeps those moments. Each step in cook mode loops its own few seconds of the original video, right next to the instruction and any timer.</p>
+<h2>What Nasi pulls out of a video</h2>
+<ul><li><strong>Ingredients with amounts</strong>, from what the creator says, shows on screen and writes in the caption. Amounts Nasi had to estimate are marked with a ~.</li><li><strong>Steps with their clips</strong>, timed to the video.</li><li><strong>Timers</strong> wherever a step needs one.</li><li><strong>Tips</strong> the creator mentions along the way.</li></ul>
+<p>Want to resize it? The <a href="${up}tools/recipe-scaler/">recipe scaler</a> and <a href="${up}tools/kitchen-converter/">kitchen converter</a> are free too.</p>
+  </article><aside class="tside">${appCard(up)}</aside></div>
+  ${faqHtml(faq)}
+</main>` + foot(up, ['tools/importer.js'])
+}
+
+/* ---------- /get/: smart store link used by the QR code ---------- */
+function getPage() {
+  const up = '../'
+  return head({ title: 'Get Nasi · Recipe Saver for iPhone and Android', description: 'Get the Nasi app on the App Store or Google Play.', url: `${SITE}/get/`, image: `${SITE}/og.jpg`, up, css: ['tools/tools.css', 'tools/import.css'], type: 'website', robots: 'noindex, follow' }) + `
+<main class="getp" data-app="${esc(CFG.appStore)}" data-play="${esc(CFG.playStore)}">
+  <img src="${up}img/nasi-icon.png" width="88" height="88" alt="">
+  <h1>Get Nasi</h1>
+  <p class="gp-sub">Save recipes from reels, then cook them step by step.</p>
+  <div class="gp-code" hidden><p>Your recipe code</p><b></b><small>It’s copied when you tap the App Store button. If Nasi asks, paste it to find your recipe.</small></div>
+  <div class="imp-stores gp-stores">
+    <a class="st-btn gp-ios" href="${esc(CFG.appStore)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.72c1.25-.02 2.04-1.13 2.8-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.48-3.71zM14.08 5.85c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.78-.97 2.83 1.02.08 2.07-.52 2.71-1.29z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+    <a class="st-btn gp-and" href="${esc(CFG.playStore)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00A0FF" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.3-.6-.7-.6-1.2V3c0-.5.2-.9.6-1.2z"/><path fill="#00D26A" d="M17.1 8.7 13.8 12 3.6 1.8c.4-.3 1-.3 1.5 0z"/><path fill="#FFC400" d="M20.4 10.6c.8.5.8 2.3 0 2.8l-3.3 1.9-3.3-3.3 3.3-3.3z"/><path fill="#FF3A44" d="M17.1 15.3 5.1 22.2c-.5.3-1.1.3-1.5 0L13.8 12z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+  </div>
+  <a class="gp-home" href="${up}">Visit getnasi.app</a>
+</main>
+<script type="module" src="${up}tools/get.js"></script>
+<script defer src="${up}blog/blog.js"></script>
+</body></html>`
+}
+
 /* ---------- write ---------- */
 fs.mkdirSync(OUT, { recursive: true })
 for (const f of ['core.js', 'subs.js', 'converter.js', 'turkey.js', 'substitute.js', 'scaler.js', 'tools.css']) fs.copyFileSync(path.join(ROOT, 'scripts/tools', f), path.join(OUT, f))
@@ -496,6 +633,15 @@ for (const p of pages) write(`convert/${p.slug}`, amountPage(p), { sitemap: fals
 write('substitute-finder', finderPage())
 for (const s of SUBS) write(`substitute/${s.id}`, subPage(s))
 write('recipe-scaler', scalerPage())
+/* Free web import. Left out of the sitemap and noindexed until site.config importApi is set. */
+for (const f of ['importer.js', 'import.css', 'get.js']) fs.copyFileSync(path.join(ROOT, 'scripts/tools', f), path.join(OUT, f))
+fs.copyFileSync(path.join(ROOT, 'node_modules/qrcode-generator/dist/qrcode.mjs'), path.join(OUT, 'qrcode.mjs'))
+fs.copyFileSync(path.join(ROOT, 'node_modules/lottie-web/build/player/lottie_light.min.js'), path.join(OUT, 'lottie_light.min.js'))
+fs.cpSync(path.join(ROOT, 'scripts/tools/anim'), path.join(OUT, 'anim'), { recursive: true })
+fs.cpSync(path.join(ROOT, 'scripts/tools/mock'), path.join(OUT, 'mock'), { recursive: true })
+write('import', importPage(), { sitemap: IMPORT_LIVE })
+fs.mkdirSync(path.join(ROOT, 'dist/get'), { recursive: true })
+fs.writeFileSync(path.join(ROOT, 'dist/get/index.html'), getPage())
 
 /* sitemap: add tool URLs */
 const sm = path.join(ROOT, 'dist/sitemap.xml')
