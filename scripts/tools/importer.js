@@ -38,17 +38,25 @@ export function track(name, props = {}) {
 }
 
 /* ---------- links ---------- */
+/* Accept any TikTok, Instagram or Facebook link except a bare profile or home page; the server
+ * reports links without a recipe. */
 const PLATFORMS = [
-  ['TikTok', /(^|\.)tiktok\.com$/i, /^\/(@[\w.-]+\/(video|photo)\/\d+|t\/\w+|v\/\d+|\w{6,})/i],
-  ['Instagram', /(^|\.)instagram\.com$/i, /^\/(([\w.]+\/)?(reel|reels|p|tv)\/[\w-]+)/i],
-  ['Facebook', /(^|\.)(facebook\.com|fb\.watch|fb\.com)$/i, /^\/(reel\/\d+|watch|share\/[rv]\/|[\w.]+\/videos\/|video\.php|story\.php|\w{6,})/i]
+  ['TikTok', /(^|\.)tiktok\.com$/i, /^\/(@[\w.-]+\/?)?$/],
+  ['Instagram', /(^|\.)instagram\.com$/i, /^\/([\w.]+\/?)?$/],
+  ['Facebook', /^fb\.watch$/i, /^\/?$/],
+  ['Facebook', /(^|\.)(facebook\.com|fb\.com)$/i, /^\/((?!watch\/?$)[\w-]+\/?|profile\.php)?$/]
 ]
+const NOT_PROFILE = /^\/(reel|reels|p|tv|share|watch|stories|t|v)\/?$/i
 export function parseLink(text) {
   const m = String(text || '').match(/https?:\/\/[^\s<>"']+|(?:www\.|vm\.|vt\.|m\.)?(?:tiktok|instagram|facebook)\.com\/[^\s<>"']+|fb\.watch\/[^\s<>"']+/i)
   if (!m) return { error: 'empty' }
   let u
   try { u = new URL(/^https?:/i.test(m[0]) ? m[0] : 'https://' + m[0]) } catch { return { error: 'unsupported' } }
-  for (const [name, host, p] of PLATFORMS) if (host.test(u.hostname)) return p.test(u.pathname) || u.hostname.startsWith('fb.watch') ? { platform: name, url: u.href.replace(/[).,]+$/, '') } : { error: 'notvideo', platform: name }
+  for (const [name, host, profile] of PLATFORMS) {
+    if (!host.test(u.hostname)) continue
+    const bare = profile.test(u.pathname) && !NOT_PROFILE.test(u.pathname) && !(name === 'Facebook' && /^\/watch/i.test(u.pathname) && u.search)
+    return bare ? { error: 'notvideo', platform: name } : { platform: name, url: u.href.replace(/[).,]+$/, '') }
+  }
   return { error: 'unsupported' }
 }
 const ERR = {
