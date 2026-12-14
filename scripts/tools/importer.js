@@ -247,7 +247,8 @@ $('.pi-paste').addEventListener('click', async () => {
 $('.imp-form').addEventListener('submit', (e) => { e.preventDefault(); start(pageInput.value) })
 
 /* ---------- messages + lock ---------- */
-const used = () => !!store.get('nasi_free_import')
+const ONE_FREE = cfg.oneFree !== false
+const used = () => ONE_FREE && !!store.get('nasi_free_import')
 function setMsg(text, kind = 'err') {
   const m = $('.imp-msg')
   m.textContent = text
@@ -287,7 +288,7 @@ function claimPanel(rec) {
   const saved = store.get('nasi_free_import') || {}
   const days = saved.expiresAt ? Math.max(1, Math.round((new Date(saved.expiresAt) - Date.now()) / 864e5)) : 7
   $('.imp-after').innerHTML = `<div class="imp-claim">
-    <p class="eyebrow">Your free import</p>
+    <p class="eyebrow">${ONE_FREE ? 'Your free import' : 'Your recipe'}</p>
     <h2>${esc(rec.title)} is ready</h2>
     <p>Cook it right here, or keep it. Get Nasi and it’s waiting in your recipes${saved.code ? ', with this code if you need it' : ''}.</p>
     ${saved.code ? `<button class="imp-code" type="button" aria-label="Copy code"><span>${fmtCode(saved.code)}</span><em>Copy</em></button><small class="imp-exp">Saved for ${days} day${days === 1 ? '' : 's'}</small>` : ''}

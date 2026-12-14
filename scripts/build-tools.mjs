@@ -469,7 +469,7 @@ function hubPage() {
   const up = '../'
   const url = `${SITE}/tools/`
   const cards = [
-    ...(IMPORT_LIVE ? [['import/', '🎬', 'Recipe video importer', 'Paste a TikTok, Instagram or Facebook recipe video. Get the full recipe with amounts, then cook it step by step while each step plays its own clip from the video. One free import, no sign-up.', 'feat']] : []),
+    ...(IMPORT_LIVE ? [['import/', '🎬', 'Recipe video importer', 'Paste a TikTok, Instagram or Facebook recipe video. Get the full recipe with amounts, then cook it step by step while each step plays its own clip from the video. ' + (ONE_FREE ? 'One free import, no sign-up.' : 'Free, no sign-up.'), 'feat']] : []),
     ['kitchen-converter/', '🥄', 'Kitchen converter', 'Cups, spoons, fluid ounces, ml and grams, with ingredient-aware weights and the exact scoops to use.', 'conv'],
     ['turkey-calculator/', '🦃', 'Turkey calculator', 'Turkey size for your guests, thaw date, oven times and a full timeline you can add to your calendar.', 'turk'],
     ['substitute-finder/', '🔁', 'Substitute finder', `Out of buttermilk, eggs or cream? ${SUBS.length} ingredients with swaps that work, scaled to your amount.`, 'turk'],
@@ -490,24 +490,25 @@ function hubPage() {
 
 /* ---------- free web import ---------- */
 const IMPORT_LIVE = !!CFG.importApi
+const ONE_FREE = CFG.importOneFree !== false
 function importPage() {
   const up = '../../'
   const url = `${SITE}/tools/import/`
-  const desc = 'Paste a TikTok, Instagram or Facebook recipe video and cook it step by step, with each step’s clip from the video. One free import, no sign-up.'
+  const desc = `Paste a TikTok, Instagram or Facebook recipe video and cook it step by step, with each step’s clip from the video. ${ONE_FREE ? 'One free import, no' : 'Free, no'} sign-up.`
   const faq = [
-    ['Is it really free?', 'Yes. Your first import on this page is free with no sign-up. To keep importing, get the Nasi app on iPhone or Android.'],
+    ['Is it really free?', ONE_FREE ? 'Yes. Your first import on this page is free with no sign-up. To keep importing, get the Nasi app on iPhone or Android.' : 'Yes. Imports on this page are free with no sign-up. Get the Nasi app on iPhone or Android to keep your recipes, import straight from the share button and use hands-free cooking.'],
     ['Which links work?', 'One recipe video from TikTok, Instagram (reels and posts) or Facebook (reels and videos). Open the video, tap Share, then Copy link, and paste it here.'],
     ['What do I get?', 'The same recipe page you get in the app: ingredients with amounts, step-by-step instructions, and a cook mode where each step plays its own clip from the creator’s video, with timers.'],
     ['Can I keep the recipe?', 'Yes. Get Nasi from the button under your recipe and it will be waiting in your recipes. You also get a short code in case you need it.'],
     ['Does the creator get credit?', 'Always. Every recipe links back to the original video and shows the creator’s handle.']
   ]
-  const data = { api: CFG.importApi || '', turnstile: CFG.turnstileSiteKey || '', appStore: CFG.appStore, playStore: CFG.playStore }
+  const data = { api: CFG.importApi || '', turnstile: CFG.turnstileSiteKey || '', appStore: CFG.appStore, playStore: CFG.playStore, oneFree: ONE_FREE }
   const sheetX = '<button class="sh-x" aria-label="Close" data-i="x"></button>'
   return head({ title: 'Free Recipe Video Importer: TikTok, Instagram, Facebook · Nasi', description: desc, url, image: `${SITE}/og.jpg`, up, css: ['tools/tools.css', 'tools/import.css'], type: 'website', robots: IMPORT_LIVE ? '' : 'noindex, nofollow', extra: (IMPORT_LIVE ? ld(appLd('Nasi Recipe Importer', url, desc)) + ld(faqLd(faq)) : '') + '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">' }) + nav(up, 'tools') + `
 <main class="wrap tool imp" data-cfg="${esc(JSON.stringify(data))}" data-phone="idle">
   <section class="imp-hero">
     <div class="imp-copy">
-      <p class="eyebrow">Free · one import · no sign-up</p>
+      <p class="eyebrow">${ONE_FREE ? 'Free · one import · no sign-up' : 'Free · no sign-up'}</p>
       <h1>Paste a recipe reel. <em>Cook it step by step.</em></h1>
       <p class="sub">Drop in a TikTok, Instagram or Facebook link and use the recipe exactly like in the Nasi app. Every step plays its own clip from the video, so you see how it’s done.</p>
       <form class="imp-form" novalidate>

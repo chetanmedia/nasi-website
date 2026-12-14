@@ -4,5 +4,6 @@
   "email": "chetu699@gmail.com",
   "playStore": "https://play.google.com/store/apps/details?id=com.nasi.app",
   "importApi": "https://recipe-processor-production.up.railway.app",
-  "turnstileSiteKey": "0x4AAAAAAGujT71paP1tayca"
+  "turnstileSiteKey": "0x4AAAAAAGujT71paP1tayca",
+  "importOneFree": false
 }
