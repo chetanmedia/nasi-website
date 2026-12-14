@@ -2,5 +2,7 @@
   "url": "https://getnasi.app",
   "appStore": "https://apps.apple.com/us/app/nasi-recipe-saver/id6809348987",
   "email": "chetu699@gmail.com",
-  "playStore": "https://play.google.com/store/apps/details?id=com.nasi.app"
+  "playStore": "https://play.google.com/store/apps/details?id=com.nasi.app",
+  "importApi": "",
+  "turnstileSiteKey": "0x4AAAAAAGujT71paP1tayca"
 }
