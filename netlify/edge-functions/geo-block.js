@@ -2,7 +2,9 @@
 // Owner pass: open https://getnasi.app/?as_ignore=true once per browser. It loads the site, sets a
 // one-year cookie, and Appsight excludes you. Optional extra key: GEO_BYPASS_KEY + ?bypass=<key>.
 
-const BLOCKED = new Set(['IN', 'PK', 'BD', 'NP']) // India, Pakistan, Bangladesh, Nepal
+// Paused 14 Dec 2026 (Chetan): no countries blocked for now. To turn it back on, restore:
+// const BLOCKED = new Set(['IN', 'PK', 'BD', 'NP']) // India, Pakistan, Bangladesh, Nepal
+const BLOCKED = new Set([])
 const COOKIE = 'nasi_bypass'
 
 // Icon files are always served, so the browser tab shows the Nasi icon even on the blocked page.
