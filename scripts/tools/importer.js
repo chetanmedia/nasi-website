@@ -32,7 +32,7 @@ export function track(name, props = {}) {
   try { window.posthog?.capture?.(name, p) } catch {}
   try { (window.dataLayer = window.dataLayer || []).push({ event: name, ...p }) } catch {}
   if (API && !MOCK) {
-    try { navigator.sendBeacon(`${API}/api/web-import/event`, new Blob([JSON.stringify({ name, props: p, deviceId, path: location.pathname, ref: document.referrer || undefined })], { type: 'application/json' })) } catch {}
+    try { navigator.sendBeacon(`${API}/api/web-import/event`, new Blob([JSON.stringify({ name, props: p, deviceId, path: location.pathname, ref: document.referrer || undefined })], { type: 'text/plain' })) } catch {}
   }
   if (MOCK || qs.has('debug')) console.info('[nasi funnel]', name, p)
 }
