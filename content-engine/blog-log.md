@@ -91,3 +91,4 @@
 - 2026-12-12 | grocery-list-app-shared | Best Shared Grocery List Apps for Couples and Families | ~1990 words | grocery list app shared (oldest planned; one post per brief)
 - 2026-12-13 | lent-recipes | Lent Recipes: Meatless Meals for Fridays | ~1070 words | lent recipes (today's row already published; oldest planned)
 - 2026-12-13 | romantic-valentines-dinner | Romantic Valentine's Dinner for Two | ~1250 words | romantic valentines dinner (catch-up)
+- 2026-12-14 | instagram-recipe-app | Best Instagram Recipe Apps for Saving Reels | ~1720 words | instagram recipe app (today's row already published; oldest planned)
