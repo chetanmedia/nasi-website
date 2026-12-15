@@ -90,7 +90,7 @@ Paprika has been a favorite with serious home cooks for years. It has a built-in
 
 ### Copy Me That
 
-Copy Me That is a simple, affordable clipper. A browser extension and app let you save recipes from websites, then organize, plan meals and build shopping lists.
+Copy Me That is a simple, affordable clipper. A browser extension and app let you save recipes from websites, then organize, plan meals and build shopping lists. Our [full Copy Me That review](../copy-me-that/) covers its pricing and limits.
 
 **Price:** A free tier, plus Premium at $12.99 a year or $24.99 for lifetime access, according to the Copy Me That premium page.
 

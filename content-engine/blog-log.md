@@ -93,3 +93,4 @@
 - 2026-12-13 | romantic-valentines-dinner | Romantic Valentine's Dinner for Two | ~1250 words | romantic valentines dinner (catch-up)
 - 2026-12-14 | instagram-recipe-app | Best Instagram Recipe Apps for Saving Reels | ~1720 words | instagram recipe app (today's row already published; oldest planned)
 - 2026-12-14 | meatless-lent-recipes | Meatless Lent Recipes the Whole Family Likes | ~1170 words | meatless lent recipes (catch-up)
+- 2026-12-15 | copy-me-that | Copy Me That Review and the Best Alternatives | ~1850 words | copy me that (today's row already published; oldest planned)

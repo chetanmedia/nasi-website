@@ -69,7 +69,7 @@ Paprika has been a favorite for years. Its built-in browser grabs recipes from w
 
 ### Copy Me That: the budget web clipper
 
-Copy Me That clips recipes from websites with a browser extension or its app. The free tier is genuinely useful, and Premium is $12.99 a year.
+Copy Me That clips recipes from websites with a browser extension or its app. The free tier is genuinely useful, and Premium is $12.99 a year. Read our [Copy Me That review](../copy-me-that/) for its strengths and gaps.
 
 **Pick it if:** you want a low-cost home for website recipes.
 **Skip it if:** you need video import.
