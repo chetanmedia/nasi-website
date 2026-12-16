@@ -84,8 +84,8 @@ export function GooglePlay({ small }) {
     </a>
   )
 }
-export function StoreButtons({ small }) {
-  return <span className="stores"><AppStore small={small} /><GooglePlay small={small} /></span>
+export function StoreButtons({ small, source }) {
+  return <span className="stores" data-store-source={source}><AppStore small={small} /><GooglePlay small={small} /></span>
 }
 /* one button in the nav: opens the right store on a phone, or jumps to both buttons on desktop */
 export function GetApp() {

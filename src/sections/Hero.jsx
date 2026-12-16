@@ -74,7 +74,7 @@ export function Hero() {
             Share a TikTok, Instagram or Facebook reel to Nasi. Get a clean recipe with exact amounts and step-by-step instructions.
           </motion.p>
           <motion.div className="cta-row" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.75, duration: 0.8 }}>
-            <StoreButtons />
+            <StoreButtons source="hero" />
             <a className="ghost" href="#how">See how it works <Icon n="chevd" size={18} /></a>
           </motion.div>
         </div>

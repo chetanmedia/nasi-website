@@ -115,7 +115,7 @@ export function Final() {
         </motion.div>
         <Title as="h2" className="center">Stop screenshotting recipes. *Start cooking them.*</Title>
         <Reveal as="p" className="sub center">Free on the App Store and Google Play.</Reveal>
-        <Reveal className="final-cta"><StoreButtons /></Reveal>
+        <Reveal className="final-cta"><StoreButtons source="footer" /></Reveal>
       </div>
     </section>
   )

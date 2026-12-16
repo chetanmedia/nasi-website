@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/build-blog.mjs && node scripts/build-tools.mjs",
+    "build": "vite build && node scripts/build-analytics.mjs && node scripts/build-blog.mjs && node scripts/build-tools.mjs",
     "preview": "vite preview",
     "blog": "node scripts/build-blog.mjs && node scripts/build-tools.mjs"
   },
@@ -17,6 +17,7 @@
     "@react-three/fiber": "8.17.10",
     "framer-motion": "11.11.9",
     "lenis": "1.1.13",
+    "posthog-js": "^1.463.0",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "three": "0.169.0"

@@ -29,13 +29,18 @@ export function track(name, props = {}) {
   const p = { ...props, mock: MOCK || undefined }
   try { window.appsight?.track?.(name, p) } catch {}
   try { window.umami?.track?.(name, p) } catch {}
-  try { window.posthog?.capture?.(name, p) } catch {}
   try { (window.dataLayer = window.dataLayer || []).push({ event: name, ...p }) } catch {}
   if (API && !MOCK) {
     try { navigator.sendBeacon(`${API}/api/web-import/event`, new Blob([JSON.stringify({ name, props: p, deviceId, path: location.pathname, ref: document.referrer || undefined })], { type: 'text/plain' })) } catch {}
   }
   if (MOCK || qs.has('debug')) console.info('[nasi funnel]', name, p)
 }
+/* PostHog events (snake_case, same names as the apps). Never send the pasted URL, only its platform. */
+function ph(name, props = {}) {
+  try { window.posthog?.capture?.(name, props) } catch {}
+  if (MOCK || qs.has('debug')) console.info('[posthog]', name, props)
+}
+const phPlatform = (text, p) => p?.platform ? p.platform.toLowerCase() : /(^|\.|\/\/)(youtube\.com|youtu\.be)\b/i.test(String(text || '')) ? 'youtube' : 'other'
 
 /* ---------- links ---------- */
 /* Accept any TikTok, Instagram or Facebook link except a bare profile or home page; the server
@@ -267,7 +272,7 @@ function setMsg(text, kind = 'err') {
 }
 function storeLinks(place, code) {
   const claim = code ? `&referrer=${encodeURIComponent(`utm_source=web_import&claim=${code}`)}` : ''
-  return `<div class="imp-stores">
+  return `<div class="imp-stores" data-store-source="tools_import">
     <a class="st-btn" data-store="app_store" data-place="${place}" href="${esc(cfg.appStore)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.72c1.25-.02 2.04-1.13 2.8-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.48-3.71zM14.08 5.85c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.78-.97 2.83 1.02.08 2.07-.52 2.71-1.29z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
     <a class="st-btn" data-store="google_play" data-place="${place}" href="${esc(cfg.playStore + claim)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00A0FF" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.3-.6-.7-.6-1.2V3c0-.5.2-.9.6-1.2z"/><path fill="#00D26A" d="M17.1 8.7 13.8 12 3.6 1.8c.4-.3 1-.3 1.5 0z"/><path fill="#FFC400" d="M20.4 10.6c.8.5.8 2.3 0 2.8l-3.3 1.9-3.3-3.3 3.3-3.3z"/><path fill="#FF3A44" d="M17.1 15.3 5.1 22.2c-.5.3-1.1.3-1.5 0L13.8 12z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
   </div>`
@@ -322,6 +327,7 @@ function showLocked(reason = 'second_import') {
   </div>`
   $('.imp-reopen')?.addEventListener('click', () => { openRecipe(saved.recipe); track('reopen_free_recipe') })
   track('locked_seen', { reason })
+  ph('tool_import_locked', { reason })
 }
 
 /* ---------- import ---------- */
@@ -344,7 +350,13 @@ function turnstileToken() {
 async function start(text) {
   if (busy) return
   const p = parseLink(text)
-  if (p.error) { setMsg(ERR[p.error]); track('import_invalid', { reason: p.error }); return }
+  const platform = phPlatform(text, p)
+  if (p.error !== 'empty') ph('tool_import_submitted', { platform })
+  if (p.error) {
+    setMsg(ERR[p.error]); track('import_invalid', { reason: p.error })
+    if (p.error !== 'empty') ph('tool_import_failed', { platform, reason: p.error })
+    return
+  }
   if (used()) { showLocked(); return }
   busy = true
   setMsg('')
@@ -360,6 +372,7 @@ async function start(text) {
     const rec = normalize(res.recipe)
     store.set('nasi_free_import', { at: Date.now(), url: p.url, title: rec.title, code: res.claim?.code || '', expiresAt: res.claim?.expiresAt || '', recipe: rec })
     track('import_finished', { platform: p.platform, seconds: Math.round((performance.now() - t0) / 1000), steps: rec.steps.length, clips: rec.steps.some((s) => s.startSec != null || s.clipUrl) })
+    ph('tool_import_completed', { platform, steps: rec.steps.length, has_video: !!rec.videoURL })
     openRecipe(rec)
     claimPanel(rec)
     $('.imp-form').classList.add('spent')
@@ -367,6 +380,7 @@ async function start(text) {
     loader.fail()
     const code = err.code || 'network'
     track('import_failed', { platform: p.platform, reason: code })
+    ph('tool_import_failed', { platform, reason: code })
     if (code === 'limit') { store.set('nasi_free_import', store.get('nasi_free_import') || { at: Date.now() }); showLocked('server_limit'); setTimeout(() => show('idle'), 900) }
     else { setMsg(ERR[code] || ERR.network); setTimeout(() => show('idle'), 1400) }
   } finally { busy = false; root.classList.remove('running') }
@@ -695,6 +709,7 @@ function startCook(i, mode) {
   $('.ck-bars', cook).innerHTML = R.steps.map((_, k) => `<button aria-label="Step ${k + 1}"><i></i></button>`).join('')
   $('.ck-prog', cook).innerHTML = R.steps.map((_, k) => `<button aria-label="Step ${k + 1}"></button>`).join('')
   show('cook')
+  ph('tool_cook_started', { mode: C.mode })
   renderStep(true)
   track('cook_started', { mode: C.mode, from_step: i + 1 })
   clearInterval(tick); tick = setInterval(renderTimers, 250)
@@ -720,6 +735,7 @@ function renderStep(first) {
   if (first) paint(); else { info.classList.add('out'); setTimeout(paint, 180) }
   if (C.mode === 'video') segment(cv, s, { onProgress: (p) => { const f = $('.ck-bars button.now i', cook); if (f) f.style.width = `${Math.max(4, p * 100)}%` } })
   track('cook_step', { step: C.i + 1, mode: C.mode })
+  ph('tool_cook_step_viewed', { step_index: C.i })
 }
 function go(i) {
   if (i < 0) return
