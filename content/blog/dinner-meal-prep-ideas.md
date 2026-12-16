@@ -25,7 +25,7 @@ Not every dinner survives a few days in the fridge. The ones that do share a few
 
 - **They reheat well.** Saucy, braised and baked dishes often taste better the next day.
 - **They hold their texture.** Grains, roasted vegetables and stewed meats stay pleasant. Fried food and crisp salads do not.
-- **They scale easily.** Doubling a pot of chili takes the same effort as making one batch.
+- **They scale easily.** Doubling a pot of chili takes the same effort as making one batch, and these [crockpot meal prep ideas](../crockpot-meal-prep-ideas/) make it even more hands-off.
 - **They are flexible.** A base that works with rice one night and wraps the next keeps the week interesting.
 
 ## What are easy dinner meal prep ideas?

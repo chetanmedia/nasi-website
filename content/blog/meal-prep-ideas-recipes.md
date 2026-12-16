@@ -61,7 +61,7 @@ Dinners can be a little more generous. These all reheat in one container with no
 11. **Sheet pan sausage and vegetables.** Peppers, onions, potatoes and sliced sausage. One pan, five dinners.
 12. **Chicken tikka-style curry.** Marinated chicken in a spiced tomato and cream sauce, served with rice.
 13. **Stuffed peppers.** Rice, ground meat or beans, and tomato sauce, baked inside the peppers. They reheat whole.
-14. **Shredded pork or chicken from the slow cooker.** Use it in bowls, tacos and sandwiches all week.
+14. **Shredded pork or chicken from the slow cooker.** Use it in bowls, tacos and sandwiches all week. For more hands-off batches, see these [crockpot meal prep ideas](../crockpot-meal-prep-ideas/).
 15. **Turkey meatballs in marinara.** Freeze some, eat some. Serve over pasta, zucchini or in a sub roll.
 16. **Beef and broccoli stir-fry.** Keep the broccoli slightly crisp when you cook it; it softens as it reheats.
 17. **Coconut chicken soup.** Ginger, lemongrass if you have it, mushrooms and chicken in a rich broth.
