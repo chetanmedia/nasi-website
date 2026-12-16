@@ -1,9 +1,9 @@
 ---
 title: Privacy Policy
-updated: 2026-11-02
+updated: 2026-12-16
 ---
 
-Nasi (“Nasi,” “we,” “our,” or “us”) helps you save recipes from TikTok, Instagram and Facebook videos, photos and PDFs and turn them into organized, cookable recipes. This Privacy Policy explains what information we collect, how we use it, and the choices you have when you use the Nasi mobile app and related services (the “Service”).
+Nasi (“Nasi,” “we,” “our,” or “us”) helps you save recipes from TikTok, Instagram and Facebook videos, photos and PDFs and turn them into organized, cookable recipes. This Privacy Policy explains what information we collect, how we use it, and the choices you have when you use the Nasi mobile app, our website at getnasi.app (including its free tools) and related services (the “Service”).
 
 By using the Service, you agree to the collection and use of information as described in this policy.
 
@@ -41,6 +41,34 @@ You can sign up with Apple, Google or email and password. If you use Sign in wit
 
 **Technical logs.** Our servers keep limited technical logs, such as import job status and error messages, to run the Service and fix problems.
 
+## Our Website and Free Tools
+
+This section covers getnasi.app, including the blog, the free kitchen tools and the free recipe video importer.
+
+**Website analytics.** We use PostHog to understand how people use the website, so we can improve it. PostHog collects:
+
+- Pages you visit, how long you stay, and the buttons and links you tap, such as the App Store and Google Play buttons.
+- Your browser, device type, screen size, the page that referred you, and an approximate location (country and city) worked out from your IP address.
+- A random identifier stored in your browser, so visits from the same browser can be grouped together.
+
+We don’t ask for your name or email on the website, and we don’t use PostHog to build a profile of who you are.
+
+**Session replays.** PostHog may record how a visit plays out on screen, such as scrolling, clicks and page changes, so we can find and fix problems. Everything you type into a form or text box is masked and never recorded. Replays are kept for a limited time and are visible only to the Nasi team.
+
+We also use Appsight for simple, aggregate page-view counts.
+
+**Free recipe video importer.** When you use the importer at getnasi.app/tools/import:
+
+- We process the link you paste in the same way as an import in the app (see “How Recipe Importing Works” below). Our analytics record only which platform the link came from (TikTok, Instagram or Facebook), never the link itself.
+- To keep the free import fair and stop abuse, we use a random identifier stored in your browser and a one-way hashed version of your IP address. These are kept for up to 30 days and are not linked to your name or email.
+- Cloudflare Turnstile checks that you’re a person and not a bot. Cloudflare may process information about your browser and device to do this.
+- Your imported recipe is saved so you can open it again and add it to the Nasi app. You get a short code that works for 7 days. If you claim it in the app, the recipe is copied into your account.
+- Basic events, such as whether an import finished, whether you started cooking and which store button you tapped, are stored on our servers to measure how the tool is used.
+
+**Cookies and browser storage.** The website uses browser storage (cookies and local storage) for analytics, to remember your free import and recipe, and to keep the site working. We don’t use advertising cookies. You can clear or block cookies and site data in your browser settings at any time; the site will still work, though your free import won’t be remembered.
+
+**Regional availability.** The website isn’t available in every country. Our hosting provider uses your approximate location to decide whether to show the site or a “not available in your region” page. The privacy policy and account deletion pages are available everywhere.
+
 We do not use third-party advertising SDKs. We don’t sell your data or show you ads, and we don’t track you across other companies’ apps and websites.
 
 ## Information That Stays on Your Device
@@ -68,18 +96,21 @@ We use your information to:
 
 ## How Recipe Importing Works
 
-**Public content only.** When you import a social media link, Nasi processes the publicly available content of that post: the caption, title, description, thumbnail, and the video’s audio. We can’t access private accounts or private posts, and we never ask for or store your social media passwords.
+**Public content only.** When you import a social media link, Nasi processes the publicly available content of that post: the caption, title, description, thumbnail, the video and its audio. We can’t access private accounts or private posts, and we never ask for or store your social media passwords.
 
-**Video audio.** Many creators say the recipe out loud instead of writing it. To capture it, our servers may temporarily download the audio of a public video and turn it into a text transcript. This happens in temporary storage, and the audio file is deleted once processing is done.
+**Videos.** Many creators say or show the recipe instead of writing it. To capture it, our servers download the public video, turn its audio into a text transcript and look at what happens on screen. We keep a copy of the video so that each step of your recipe can play its own clip from it. Temporary working files, such as separate audio files, are deleted once processing is done.
 
 **Photos and PDFs.** When you import a photo, screenshot or PDF, it’s sent to our servers to read the recipe text and details. An imported photo may be kept as the cover image of that recipe in your library.
 
-**AI processing.** To structure recipes, we send the following to OpenAI:
+**AI processing.** To structure recipes, we send the following to Google’s Gemini API:
 
-- Captions, transcripts, and extracted text.
+- Captions, transcripts and extracted text.
+- The public recipe video.
 - Recipe photos or PDF page images.
 
-It’s used only to generate your recipe. Under OpenAI’s API data policy, this data isn’t used to train their models.
+It’s used only to generate your recipe. We use Gemini through Google’s paid API, under terms that don’t allow Google to use this data to train its models.
+
+We also use OpenAI to draw the small ingredient illustrations shown next to ingredients. Only ingredient names are sent for this, never your photos, videos or account details.
 
 **Reusing recipes from the same public link.** If you import a public link that has already been turned into a recipe for another user, Nasi may reuse that already-processed recipe. This makes imports faster and reduces processing. Only the recipe content from the public post is reused. Your account details, library, notes, ratings and other personal information are never shared with other users.
 
@@ -114,16 +145,23 @@ Nasi relies on these providers. Each one handles data under its own privacy poli
 |---|---|
 | Supabase | Account authentication and secure database storage for your account, recipes and cookbooks |
 | Railway | Hosting for the servers that process recipe imports |
-| OpenAI | AI processing to turn captions, transcripts, photos and PDFs into structured recipes, and to transcribe video audio |
+| Google (Gemini API) | AI processing to turn captions, videos, transcripts, photos and PDFs into structured recipes, and to transcribe video audio |
+| OpenAI | Drawing ingredient illustrations from ingredient names |
 | Apify | Retrieving publicly available captions and metadata from social media links |
 | RevenueCat | Managing subscriptions, free trials and purchase status |
 | Apple | Sign in with Apple, App Store distribution, payment processing and on-device speech recognition |
 | Google | Sign in with Google if you choose it, Google Play distribution and payment processing on Android, and Android speech recognition |
+| Netlify | Hosting for the getnasi.app website |
+| PostHog | Website analytics and session replays on getnasi.app |
+| Appsight | Aggregate page-view counts on getnasi.app |
+| Cloudflare | Bot protection (Turnstile) on the free recipe video importer |
 
 ## Data Retention
 
 - **Account and library.** We keep your account and recipe library for as long as your account is active.
-- **Video audio and temporary files.** These are deleted after the import finishes.
+- **Imported videos.** We keep a copy of the public video so step clips can play, and so later imports of the same public post can reuse it. It contains only the creator’s public video, never your personal information.
+- **Temporary files.** Separate audio files and other working files are deleted after the import finishes.
+- **Website data.** Free-import limits are kept for up to 30 days, recipe codes for 7 days, and analytics and session replays for a limited period set in our analytics account.
 - **Server logs.** These are kept only as long as needed to run and troubleshoot the Service.
 - **After account deletion.** When you delete your account, we delete or anonymize your personal information within a reasonable time, unless we’re legally required to keep it.
 
