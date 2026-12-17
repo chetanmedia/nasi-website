@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 Nasi (“Nasi,” “we,” “our,” or “us”) helps you save recipes from TikTok, Instagram and Facebook videos, photos and PDFs and turn them into organized, cookable recipes. This Privacy Policy explains what information we collect, how we use it, and the choices you have when you use the Nasi mobile app, our website at getnasi.app (including its free tools) and related services (the “Service”).
@@ -41,17 +41,26 @@ You can sign up with Apple, Google or email and password. If you use Sign in wit
 
 **Technical logs.** Our servers keep limited technical logs, such as import job status and error messages, to run the Service and fix problems.
 
+**App analytics and session replays.** We use PostHog for product analytics and session replays inside the Nasi iOS and Android apps, so we can understand how the app is used, find problems and improve it. In the apps, PostHog records:
+
+- The screens and steps you view and the buttons you tap.
+- Your imports, including which platform a recipe came from (such as TikTok, Instagram or Facebook). It records only the platform, never the link itself.
+- Purchases, such as starting a trial or subscribing.
+- How you use cook mode.
+
+When you’re signed in, this information is linked to your Nasi account ID, email address and name, so we can understand and support your use of the app. Session replays show how you moved through the app; anything you type is masked and never recorded. Replays are kept for a limited time and are visible only to the Nasi team.
+
 ## Our Website and Free Tools
 
 This section covers getnasi.app, including the blog, the free kitchen tools and the free recipe video importer.
 
-**Website analytics.** We use PostHog to understand how people use the website, so we can improve it. PostHog collects:
+**Website analytics.** We also use PostHog on the website to understand how people use it, so we can improve it. On the website, PostHog collects:
 
 - Pages you visit, how long you stay, and the buttons and links you tap, such as the App Store and Google Play buttons.
 - Your browser, device type, screen size, the page that referred you, and an approximate location (country and city) worked out from your IP address.
 - A random identifier stored in your browser, so visits from the same browser can be grouped together.
 
-We don’t ask for your name or email on the website, and we don’t use PostHog to build a profile of who you are.
+We don’t ask for your name or email on the website, and website analytics aren’t linked to your Nasi account.
 
 **Session replays.** PostHog may record how a visit plays out on screen, such as scrolling, clicks and page changes, so we can find and fix problems. Everything you type into a form or text box is masked and never recorded. Replays are kept for a limited time and are visible only to the Nasi team.
 
@@ -152,7 +161,7 @@ Nasi relies on these providers. Each one handles data under its own privacy poli
 | Apple | Sign in with Apple, App Store distribution, payment processing and on-device speech recognition |
 | Google | Sign in with Google if you choose it, Google Play distribution and payment processing on Android, and Android speech recognition |
 | Netlify | Hosting for the getnasi.app website |
-| PostHog | Website analytics and session replays on getnasi.app |
+| PostHog | Product analytics and session replays in the Nasi iOS and Android apps and on getnasi.app |
 | Appsight | Aggregate page-view counts on getnasi.app |
 | Cloudflare | Bot protection (Turnstile) on the free recipe video importer |
 
