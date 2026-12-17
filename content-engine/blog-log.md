@@ -96,3 +96,4 @@
 - 2026-12-15 | copy-me-that | Copy Me That Review and the Best Alternatives | ~1850 words | copy me that (today's row already published; oldest planned)
 - 2026-12-16 | crockpot-meal-prep-ideas | Crockpot Meal Prep Ideas | ~1360 words | crockpot meal prep ideas (today's row already published; oldest planned)
 - 2026-12-17 | easy-dinner-ideas-chicken | Easy Chicken Dinner Ideas | ~1435 words | easy dinner ideas chicken (today's row already published; oldest planned)
+- 2026-12-17 | crockpot-recipes-with-ground-beef | Crockpot Recipes With Ground Beef | ~1346 words | crockpot recipes with ground beef (catch-up)
