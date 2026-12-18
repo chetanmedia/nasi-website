@@ -83,7 +83,7 @@ Recipe Keeper feels like the recipe box your family kept for decades, just on yo
 
 ### Samsung Food: free planning and discovery
 
-Samsung Food is free to use for saving website recipes, planning meals and making shopping lists, with a paid tier for extras.
+Samsung Food is free to use for saving website recipes, planning meals and making shopping lists, with a paid tier for extras. For the full picture, read our [Samsung Food app review](../samsung-food-app/).
 
 **Pick it if:** meal planning matters more to you than a private archive.
 **Skip it if:** you want a quiet place for just your own recipes.

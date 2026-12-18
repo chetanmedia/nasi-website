@@ -77,7 +77,7 @@ Recipe Keeper feels like a classic recipe box. You can import from websites, typ
 
 ### Samsung Food: free planning, paid extras
 
-Samsung Food (the app that grew out of Whisk) is free to use for saving recipes from websites, building meal plans and making shopping lists. A paid tier adds extra planning and nutrition features.
+Samsung Food (the app that grew out of Whisk) is free to use for saving recipes from websites, building meal plans and making shopping lists. A paid tier adds extra planning and nutrition features. For the full picture, read our [Samsung Food app review](../samsung-food-app/).
 
 **Good for:** people who want free meal planning more than a private archive.
 **Watch for:** it leans toward discovery, so your own collection can feel secondary.
