@@ -78,7 +78,7 @@ ReciMe is one of the best known apps for saving recipes from social media. It im
 
 ## Which recipe app is best for recipe websites?
 
-If your recipes mostly come from food blogs and big recipe sites, the older organizers are still excellent.
+If your recipes mostly come from food blogs and big recipe sites, the older organizers are still excellent. If you just want the ingredients and steps without the blog story, see [how to keep just the recipe](/blog/just-the-recipe-app/).
 
 ### Paprika
 

@@ -50,7 +50,7 @@ Here is how the main options compare. Prices and limits change, so we keep paid 
 | Recipe Keeper | Yes | Yes | Yes | Recipe cap on the free version | No | Yes | iPhone, Android, Windows, Mac, web |
 | ReciMe | Check the app | Yes | Yes | Limited smart imports | Yes | Yes | iPhone, Android |
 
-Two names you may still see in older lists: Mealime, whose own closing page says it was discontinued on October 21, 2026, and Yummly, which closed in December 2024. If either one held your plans, you need a new home for those recipes.
+Two names you may still see in older lists: Mealime, whose own closing page says it was discontinued on October 21, 2026, and Yummly, which closed in December 2024. If either one held your plans, you need a new home for those recipes. If what you mainly need is one list the whole household can add to, see our pick of [shared grocery list apps for couples and families](/blog/grocery-list-app-shared/).
 
 ## Which app should you pick for the way you cook?
 

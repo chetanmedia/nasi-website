@@ -88,7 +88,7 @@ Some recipe apps can read the Reel for you. With [Nasi](../../), you tap **Share
 | Screenshot the caption | A few seconds | Yes | Only if in the caption | No |
 | Share to a recipe app | Under a minute | Yes | Yes | Yes |
 
-Most people use a mix: bookmark everything that looks good, then save the ones you actually plan to cook as written recipes.
+Most people use a mix: bookmark everything that looks good, then save the ones you actually plan to cook as written recipes. If you want an app for that second step, we compared the [best Instagram recipe apps for saving Reels](/blog/instagram-recipe-app/).
 
 ## Can you use the same method for TikTok and Facebook?
 

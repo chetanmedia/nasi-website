@@ -86,3 +86,4 @@ Once it is a real recipe you can scale the servings, add the ingredients to your
 - **Sort by when you cook, not by cuisine.** Cookbooks like "Weeknight wins", "Date night" and "Weekend projects" are easier to pick from on a Tuesday.
 - **Cook it within a week.** Plan it the day you save it so it does not get buried.
 - **Keep the source.** Creators deserve the credit, and the original video is handy for technique.
+- **Skip the blog story for web recipes.** For recipes on food blogs rather than in videos, here is [how to keep just the recipe](/blog/just-the-recipe-app/) without the life story and ads.
