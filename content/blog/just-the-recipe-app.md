@@ -1,5 +1,5 @@
 ---
-title: "Just the Recipe: How to Skip the Blog Story and Save Only the Recipe"
+title: "Just the Recipe App: Skip the Blog Story, Save Only the Recipe"
 description: Want a just the recipe app? Learn the fastest ways to skip long blog stories, keep only ingredients and steps, and save clean recipes you can cook from.
 date: 2026-12-11
 cluster: SAVE
