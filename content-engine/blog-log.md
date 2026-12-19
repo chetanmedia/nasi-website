@@ -98,3 +98,4 @@
 - 2026-12-17 | easy-dinner-ideas-chicken | Easy Chicken Dinner Ideas | ~1435 words | easy dinner ideas chicken (today's row already published; oldest planned)
 - 2026-12-17 | crockpot-recipes-with-ground-beef | Crockpot Recipes With Ground Beef | ~1346 words | crockpot recipes with ground beef (catch-up)
 - 2026-12-18 | samsung-food-app | Samsung Food (Formerly Whisk) Review for Recipe Saving | ~1710 words | samsung food app (oldest planned; mealime-review skipped, Mealime discontinued Oct 21 2026)
+- 2026-12-19 | ai-recipe-generator | AI Recipe Generators vs Recipe Savers: Which One Do You Need? | ~1800 words body | ai recipe generator (today's row already published; oldest planned)

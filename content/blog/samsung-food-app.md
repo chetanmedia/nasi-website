@@ -55,7 +55,7 @@ This is the gap. Samsung Food is built around recipe pages and its own community
 
 ### Meal planning
 
-You can drag saved recipes onto a weekly planner. It is simple and free, and it works well if you plan a few dinners at a time. Our guide on [how to meal plan for a week](../how-to-meal-plan-for-a-week/) walks through a routine that fits any planner.
+You can drag saved recipes onto a weekly planner. It is simple and free, and it works well if you plan a few dinners at a time. If you are weighing Food+ for its AI features, our comparison of [AI recipe generators and recipe savers](../ai-recipe-generator/) explains what each kind of tool is good at. Our guide on [how to meal plan for a week](../how-to-meal-plan-for-a-week/) walks through a routine that fits any planner.
 
 ### Shopping list
 

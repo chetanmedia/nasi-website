@@ -155,7 +155,7 @@ Ask yourself three questions.
 
 ### 1. Where do your recipes come from?
 
-Look at your last ten saved recipes. If most are videos on TikTok or Instagram, a video-first app saves you the most time. If most are blog links, a web clipper fits better. Mixed? Choose the app that handles your most common source best, and use screenshots or pasted text for the rest.
+Look at your last ten saved recipes. If most are videos on TikTok or Instagram, a video-first app saves you the most time. If most are blog links, a web clipper fits better. If you mostly want new ideas rather than a place to keep recipes, read our guide to [AI recipe generators vs recipe savers](../ai-recipe-generator/). Mixed? Choose the app that handles your most common source best, and use screenshots or pasted text for the rest.
 
 ### 2. What device do you use?
 
