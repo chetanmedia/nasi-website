@@ -144,7 +144,7 @@ If you're anywhere in the USDA range for your rung, you're normal. If you're abo
 
 The goal isn't the lowest number. It's a number that feeds your family well and doesn't make you dread the checkout.
 
-For more ideas on stretching each dollar, read our guide to [meal planning on a grocery budget](../meal-planning-for-grocery-budget/).
+For more ideas on stretching each dollar, read our guide to [meal planning on a grocery budget](../meal-planning-for-grocery-budget/). Feeding one fewer person? See our [grocery budget for a family of 3](../grocery-budget-family-3/).
 
 ## Where does Nasi fit in?
 

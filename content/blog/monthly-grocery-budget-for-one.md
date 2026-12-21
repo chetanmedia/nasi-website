@@ -26,7 +26,7 @@ There is no single right number. Rent, region, diet and how often you eat out al
 
 ### Use the USDA Food Plans as a benchmark
 
-The U.S. Department of Agriculture publishes the cost of a healthy diet at four levels: Thrifty, Low-Cost, Moderate-Cost and Liberal. The figures are split by age and sex and updated monthly for inflation. Search "USDA Food Plans cost of food monthly reports" to see the current numbers for an adult your age. They assume you cook nearly everything at home, so treat them as a guide, not a rule.
+The U.S. Department of Agriculture publishes the cost of a healthy diet at four levels: Thrifty, Low-Cost, Moderate-Cost and Liberal. The figures are split by age and sex and updated monthly for inflation. Search "USDA Food Plans cost of food monthly reports" to see the current numbers for an adult your age. They assume you cook nearly everything at home, so treat them as a guide, not a rule. If you are budgeting for a small household instead, our guide to a [grocery budget for a family of 3](../grocery-budget-family-3/) shows how to add up the USDA lines.
 
 ### Check what you really spend
 

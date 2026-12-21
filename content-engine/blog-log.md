@@ -100,3 +100,4 @@
 - 2026-12-18 | samsung-food-app | Samsung Food (Formerly Whisk) Review for Recipe Saving | ~1710 words | samsung food app (oldest planned; mealime-review skipped, Mealime discontinued Oct 21 2026)
 - 2026-12-19 | ai-recipe-generator | AI Recipe Generators vs Recipe Savers: Which One Do You Need? | ~1800 words body | ai recipe generator (today's row already published; oldest planned)
 - 2026-12-20 | st-patricks-day-food | St. Patrick's Day Food: Irish Classics and Easy Ideas | ~1150 words | st patricks day food (today's row already published; oldest planned)
+- 2026-12-21 | grocery-budget-family-3 | Grocery Budget for a Family of 3 | ~1575 words | grocery budget family 3 (oldest planned; one post per brief)
