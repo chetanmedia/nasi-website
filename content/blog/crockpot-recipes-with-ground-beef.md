@@ -77,7 +77,7 @@ For when the usual rotation feels tired.
 19. **Beefy mac and cheese.** Beef, pasta and a cheese sauce. Cook the pasta separately or add it near the end so it does not overcook.
 20. **Pizza casserole.** Beef, pizza sauce, cooked pasta, pepperoni and mozzarella. Kids tend to love this one.
 
-Want more slow cooker ideas? Our [crockpot meal prep ideas](../crockpot-meal-prep-ideas/) show how to turn one batch into a week of lunches, and our roundup of [crockpot pork tenderloin recipes](../crockpot-recipes-pork-tenderloin/) works when you want a change from beef.
+Want more slow cooker ideas? Our [crockpot meal prep ideas](../crockpot-meal-prep-ideas/) show how to turn one batch into a week of lunches, and our roundup of [crockpot pork tenderloin recipes](../crockpot-recipes-pork-tenderloin/) works when you want a change from beef. For a bigger cut on a slow weekend, try [corned beef and cabbage in the crockpot](../crockpot-recipes-corned-beef/).
 
 ## How do I store and reheat crockpot ground beef leftovers?
 

@@ -53,7 +53,7 @@ St. Patrick's Day often lands midweek. These keep the spirit without the long co
 9. **Reuben sandwiches.** Corned beef, sauerkraut and Swiss cheese on toasted rye. Great for using up leftovers.
 10. **Skillet shepherd's pie.** Make the filling in an oven-safe pan, spread mash on top and broil until browned.
 11. **Potato and leek soup.** Blended smooth, finished with cream and chives. Serve with soda bread.
-12. **Slow cooker corned beef.** Load it in the morning and come home to dinner. If that sounds good, our [crockpot meal prep ideas](../crockpot-meal-prep-ideas/) has more set-and-forget meals.
+12. **Slow cooker corned beef.** Load it in the morning and come home to dinner. Our [crockpot corned beef and cabbage guide](../crockpot-recipes-corned-beef/) has the times and steps. If that sounds good, our [crockpot meal prep ideas](../crockpot-meal-prep-ideas/) has more set-and-forget meals.
 
 ## What sides should I serve?
 

@@ -50,7 +50,7 @@ These are described in general terms so you can use your favorite version of eac
 7. **Classic beef chili.** The most forgiving meal prep there is, and it freezes beautifully. See our [slow cooker chili guide](../chili-recipe-for-slow-cooker/).
 8. **Beef barbacoa-style meat.** Chuck roast with chiles and spices for tacos and burrito bowls.
 9. **Pulled pork.** Pork shoulder cooked low until it falls apart. Sauce each portion as you eat it.
-10. **Beef stew.** Chuck, carrots and potatoes in a rich broth. Better on day two.
+10. **Beef stew.** Chuck, carrots and potatoes in a rich broth. Better on day two. For a brisket version of the same idea, see our [slow cooker corned beef and cabbage](../crockpot-recipes-corned-beef/).
 11. **Korean-style beef.** Sweet and savory shredded beef for rice bowls with quick pickles.
 12. **Pork carnitas.** Shred, then crisp portions in a hot pan when you reheat.
 
