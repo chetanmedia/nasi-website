@@ -147,6 +147,8 @@ The fastest answer is often in recipes you've already saved. That video of a cre
 
 If you are just starting to build that collection, here is [how to save recipes from TikTok, Instagram and Facebook](../how-to-save-recipes-from-tiktok-instagram-facebook/).
 
+Wondering whether an app that invents a recipe from your ingredient list would do the job better? We compare the two approaches in [AI recipe generators vs recipe savers](../ai-recipe-generator/).
+
 ## Quick recap
 
 - Start with what spoils first.
