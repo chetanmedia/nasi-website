@@ -17,7 +17,7 @@ faq:
 ---
 The meatless Lent recipes families like best are the ones that already feel familiar: cheesy pasta, crispy fish, loaded potatoes and build-your-own tacos. Below are 24 ideas grouped by how much time you have and what mood the table is in, plus a simple way to plan every Friday of Lent so nobody asks "what's for dinner?" at 5 p.m.
 
-These are general ideas, not full recipes. Pick a few that sound good, find a version you trust (or one you saved from a creator you love), and rotate them through the season. In 2027, Ash Wednesday is February 10 and Easter is March 28.
+These are general ideas, not full recipes. Pick a few that sound good, find a version you trust (or one you saved from a creator you love), and rotate them through the season. In 2027, Ash Wednesday is February 10 and Easter is March 28. For the big day itself, see our [Easter dinner menus from classic to casual](../easter-dinner-ideas/).
 
 ## What makes a meatless meal work for the whole family?
 

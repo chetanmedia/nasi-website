@@ -112,4 +112,4 @@ Friday is easier when the rest of the week is planned too. Our guide on [how to 
 
 If your Lent ideas come from cooking reels, save them as you scroll. In Nasi, tap Share → Nasi on a TikTok, Instagram Reel or Facebook video and it writes out the ingredients with amounts, numbered steps, servings and cook time, with a link back to the creator. You can also scan a handwritten family recipe card or a cookbook page.
 
-Then drop your picks into Nasi's weekly meal plan so every Friday from Ash Wednesday to Easter is already sorted, and send the ingredients to your shopping list in one tap. A "Lent" cookbook makes it easy to find the same favorites again next year.
+Then drop your picks into Nasi's weekly meal plan so every Friday from Ash Wednesday to Easter is already sorted, and send the ingredients to your shopping list in one tap. A "Lent" cookbook makes it easy to find the same favorites again next year. When the season ends, our [Easter dinner ideas and menus](../easter-dinner-ideas/) can help you plan Sunday.

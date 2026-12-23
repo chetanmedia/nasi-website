@@ -102,3 +102,4 @@
 - 2026-12-20 | st-patricks-day-food | St. Patrick's Day Food: Irish Classics and Easy Ideas | ~1150 words | st patricks day food (today's row already published; oldest planned)
 - 2026-12-21 | grocery-budget-family-3 | Grocery Budget for a Family of 3 | ~1575 words | grocery budget family 3 (oldest planned; one post per brief)
 - 2026-12-22 | crockpot-recipes-corned-beef | Crockpot Corned Beef and Cabbage | ~1445 words | crockpot recipes corned beef (oldest planned; st-patricks-day-food-ideas skipped, covered by st-patricks-day-food; one post per brief)
+- 2026-12-23 | easter-dinner-ideas | Easter Dinner Ideas: Menus From Classic to Casual | ~1440 words | easter dinner ideas (today's row already published; oldest planned; one post per brief)
