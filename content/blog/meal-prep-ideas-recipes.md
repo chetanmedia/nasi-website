@@ -2,7 +2,7 @@
 title: "Meal Prep Ideas: 30 Recipes That Reheat Well"
 description: "Meal prep ideas and recipes that taste good on day four: 30 make-ahead meals that reheat well, how long each keeps, and how to date your containers."
 date: 2026-11-14
-updated: 2026-11-25
+updated: "2026-11-25"
 cluster: PLAN
 cover: tofu
 keywords: [meal prep ideas recipes, meal prep ideas, easy meal prep ideas, meal prep recipes that reheat well, make ahead lunches]

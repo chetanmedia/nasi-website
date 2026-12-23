@@ -2,7 +2,7 @@
 title: How Many Tablespoons in a Cup? (Quick Chart)
 description: There are 16 tablespoons in a cup. Here is a quick chart for 1/4, 1/3, 1/2 and 3/4 cup, plus teaspoons, fluid ounces and milliliters.
 date: 2026-10-27
-updated: 2026-11-23
+updated: "2026-11-23"
 cluster: REF
 cover: tofu
 keywords: [how many tablespoons in a cup, how many tablespoons in 1/4 cup, how many tablespoons in 1/3 cup, teaspoons to tablespoons]

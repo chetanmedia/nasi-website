@@ -2,7 +2,7 @@
 title: "Yam Recipes for Thanksgiving: 24 Sweet and Savory Sides"
 description: Yam Thanksgiving recipes and sweet potato sides for every table. 24 ideas, from classic casserole to savory mash, plus make-ahead tips and how much to buy.
 date: 2026-11-13
-updated: 2026-11-23
+updated: "2026-11-23"
 cluster: SEAS
 cover: mango
 keywords: [yam thanksgiving recipes, yam recipes for thanksgiving, savory yams for thanksgiving, yams or sweet potatoes for thanksgiving, thanksgiving recipes with sweet potato, candied yams thanksgiving, sweet potato casserole, make ahead sweet potatoes]
