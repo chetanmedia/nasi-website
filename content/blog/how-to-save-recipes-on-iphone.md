@@ -80,7 +80,7 @@ A recipe app is worth it when any of these sound familiar:
 - You have recipes spread across Notes, Photos, Safari and three social apps.
 - You save cooking videos and can never remember the amounts.
 - You want to scale a recipe for more people without doing the math.
-- You'd like to build a shopping list or meal plan from what you saved.
+- You'd like to build a shopping list or meal plan from what you saved. (If a list is all you need, compare the [grocery list apps that work best on iPhone](../best-grocery-list-app-iphone/) instead.)
 
 ### What to look for in an iPhone recipe app
 

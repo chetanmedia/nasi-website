@@ -103,3 +103,4 @@
 - 2026-12-21 | grocery-budget-family-3 | Grocery Budget for a Family of 3 | ~1575 words | grocery budget family 3 (oldest planned; one post per brief)
 - 2026-12-22 | crockpot-recipes-corned-beef | Crockpot Corned Beef and Cabbage | ~1445 words | crockpot recipes corned beef (oldest planned; st-patricks-day-food-ideas skipped, covered by st-patricks-day-food; one post per brief)
 - 2026-12-23 | easter-dinner-ideas | Easter Dinner Ideas: Menus From Classic to Casual | ~1440 words | easter dinner ideas (today's row already published; oldest planned; one post per brief)
+- 2026-12-24 | best-grocery-list-app-iphone | Best Grocery List App for iPhone | ~2000 words | best grocery list app iphone (today's row already published; oldest planned; one post per brief)

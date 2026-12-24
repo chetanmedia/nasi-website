@@ -103,7 +103,7 @@ If everyone in your house uses an iPhone, you already have a decent shared groce
 
 **Good for:** couples who both use Apple devices and want zero new apps.
 
-**Keep in mind:** Android users cannot join, and there is no recipe support.
+**Keep in mind:** Android users cannot join, and there is no recipe support. For setup steps, Siri tips and paid alternatives, see our guide to the [best grocery list app for iPhone](../best-grocery-list-app-iphone/).
 
 ### Google Keep: best for quick, mixed households
 
