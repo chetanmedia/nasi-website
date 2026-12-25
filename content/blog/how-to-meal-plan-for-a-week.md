@@ -159,7 +159,7 @@ A plan is only useful if it survives Wednesday. These small habits help.
 
 ### Post the plan where you will see it
 
-On the fridge, on your phone's lock screen, or in a meal planning app. If you have to dig for it, you will forget it.
+On the fridge, on your phone's lock screen, or in a meal planning app (if you want one to draft the week for you, see our guide to [AI-powered meal planning apps](/blog/ai-powered-meal-planning-app/)). If you have to dig for it, you will forget it.
 
 ### Check tomorrow's dinner tonight
 
