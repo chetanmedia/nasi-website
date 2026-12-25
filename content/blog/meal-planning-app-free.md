@@ -32,7 +32,7 @@ A good meal planner saves you more time than it costs to set up. That sounds obv
 
 ### What you can skip
 
-Calorie targets, AI-generated menus and pantry tracking are nice extras. They are rarely why people stick with a planner. Most families eat the same 15 to 25 dinners on rotation. An app that makes that rotation easy to plan beats one that suggests 400 new recipes you will never cook.
+Calorie targets, AI-generated menus and pantry tracking are nice extras. They are rarely why people stick with a planner. Most families eat the same 15 to 25 dinners on rotation. An app that makes that rotation easy to plan beats one that suggests 400 new recipes you will never cook. If you are curious about the AI side, here is [how AI powered meal planners compare](../ai-powered-meal-planning-app/).
 
 ## Which free meal planning apps are worth using?
 

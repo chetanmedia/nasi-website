@@ -68,7 +68,7 @@ Nasi fills that gap. Share a TikTok, Instagram Reel or Facebook video to Nasi, o
 
 Samsung Food grew out of Whisk. Its free plan lets you save recipes from websites, place them on a weekly calendar and build a shopping list. It also has a large community recipe library when you need ideas.
 
-**Where free stops:** The paid Food+ tier adds AI meal plans and other extras. Pricing varies by region, so check the app. You do not need a Samsung phone to use it.
+**Where free stops:** The paid Food+ tier adds AI meal plans and other extras (our guide to [AI meal planning apps](../ai-powered-meal-planning-app/) explains what those do well). Pricing varies by region, so check the app. You do not need a Samsung phone to use it.
 
 ### You want simple and cheap: Copy Me That
 

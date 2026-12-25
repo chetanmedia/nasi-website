@@ -31,7 +31,7 @@ AI recipe generators come in a few shapes:
 
 - **General AI chatbots.** You type a request in plain language and the chatbot writes a recipe. Most have a free tier.
 - **Dedicated AI recipe apps and websites.** These wrap a chatbot in a cooking interface, with fields for ingredients, diet and time.
-- **AI features inside bigger food apps.** Some meal planning apps now add a "generate a recipe" button alongside their saved recipes.
+- **AI features inside bigger food apps.** Some meal planning apps now add a "generate a recipe" button alongside their saved recipes. If you want a whole week drafted for you, see [what AI meal planning apps can and cannot do](../ai-powered-meal-planning-app/).
 
 ### What they are good at
 
