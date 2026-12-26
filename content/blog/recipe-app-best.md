@@ -136,7 +136,7 @@ For a planning method that works with any app, see our guide on [how to meal pla
 
 ## What happened to Yummly?
 
-Yummly, once one of the most popular recipe apps, shut down its website and apps in December 2024. If you still have an old export or screenshots of your Yummly favorites, you can rebuild your collection in any app here. A screenshot scan is often the fastest way to bring those recipes back.
+Yummly, once one of the most popular recipe apps, shut down its website and apps in December 2024. If you still have an old export or screenshots of your Yummly favorites, you can rebuild your collection in any app here. A screenshot scan is often the fastest way to bring those recipes back. We also wrote a full guide to [replacing Yummly and tracking down your old favorites](../yummly-recipe-app/).
 
 ## What is the best free recipe app?
 

@@ -70,7 +70,7 @@ Samsung Food (formerly Whisk) is free for saving recipes, building meal plans an
 
 ### What about Yummly?
 
-Yummly shut down its website and apps in December 2024. If you had favorites there, screenshots or an old export are your best way to rebuild them in a new app.
+Yummly shut down its website and apps in December 2024. If you had favorites there, screenshots or an old export are your best way to rebuild them in a new app. Our [Yummly replacement guide](../yummly-recipe-app/) has more places to look.
 
 ## How do I pick the right digital cookbook app?
 

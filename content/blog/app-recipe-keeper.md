@@ -146,7 +146,7 @@ Moving recipes is a good moment to clean up. Fix vague amounts, add servings and
 
 ## A note on Yummly
 
-If you are looking for a new recipe keeper because Yummly is gone, you are not alone. Yummly's website and apps shut down in December 2024, so any saved recipes there need a new home. Any of the apps above can take over, depending on where your recipes come from.
+If you are looking for a new recipe keeper because Yummly is gone, you are not alone. Yummly's website and apps shut down in December 2024, so any saved recipes there need a new home. Any of the apps above can take over, depending on where your recipes come from. Our guide to [Yummly alternatives and finding your old recipes](../yummly-recipe-app/) covers the move step by step.
 
 ## The bottom line
 
