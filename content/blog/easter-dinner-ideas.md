@@ -19,7 +19,7 @@ The best Easter dinner ideas start with one main (ham, lamb, chicken or salmon),
 
 ## What are the classic Easter dinner mains?
 
-Any of these can hold the center of the table. Pick the one that suits your oven, your budget and your crowd.
+Any of these can hold the center of the table. Pick the one that suits your oven, your budget and your crowd. If money is tight this year, start with our [inexpensive Easter dinner ideas](../inexpensive-easter-dinner-ideas/) instead.
 
 1. **Glazed baked ham.** Brown sugar, mustard and a little vinegar make a sticky, balanced glaze. Most hams are sold fully cooked, so you're really just warming it through.
 2. **Roast leg of lamb.** Garlic, rosemary and lemon are all it needs. Boneless is easier to carve.

@@ -25,7 +25,7 @@ Most versions share the same simple base.
 ### The building blocks
 
 - **Beans.** Dried navy or great northern beans are classic. Canned beans work for a quick version.
-- **Ham.** A meaty leftover ham bone, a smoked ham hock, or diced cooked ham.
+- **Ham.** A meaty leftover ham bone, a smoked ham hock, or diced cooked ham. A sale ham from a [low-cost Easter dinner](../inexpensive-easter-dinner-ideas/) gives you both the bone and the meat.
 - **Aromatics.** Onion, carrot, celery and garlic.
 - **Liquid.** Water or low-sodium broth. Ham is salty, so taste before adding more salt.
 - **Seasoning.** Bay leaf, black pepper and thyme. A splash of vinegar at the end brightens it.
