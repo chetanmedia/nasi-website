@@ -26,7 +26,7 @@ Any of these can hold the center of the table. Pick the one that suits your oven
 3. **Rack of lamb.** Quick to roast and good for four people or fewer.
 4. **Herb roast chicken.** Cheaper than ham or lamb, and nearly everyone likes it. Roast two for a bigger table.
 5. **Pork loin with apples.** Lean, easy to slice and lovely with a pan sauce.
-6. **Beef roast with horseradish cream.** A good choice for a family that never warmed to ham.
+6. **Beef roast with horseradish cream.** A good choice for a family that never warmed to ham. There are more [Easter mains that skip the ham](../no-ham-easter-dinner-ideas/) if that's you.
 
 ## What are easy, casual Easter dinner ideas?
 

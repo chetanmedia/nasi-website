@@ -21,7 +21,7 @@ Grocery prices vary by store and by week, so you won't find made-up totals here.
 
 ## What are the cheapest mains for Easter dinner?
 
-The main is where most of the money goes. Choose it first, and choose it from what's on sale.
+The main is where most of the money goes. Choose it first, and choose it from what's on sale. If nobody at your table likes ham, here are [ideas for Easter dinner without ham](../no-ham-easter-dinner-ideas/).
 
 1. **Bone-in ham on sale.** Stores often discount ham before Easter. A bone-in half usually costs less per pound than boneless or spiral-cut, and the bone makes soup.
 2. **Lemon and herb roast chicken.** One lemon, some garlic, butter and dried herbs. It looks like a holiday and costs like a weeknight.

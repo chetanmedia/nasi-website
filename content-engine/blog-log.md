@@ -107,3 +107,4 @@
 - 2026-12-25 | ai-powered-meal-planning-app | AI Meal Planning Apps: What They Can and Cannot Do | ~1873 words | ai powered meal planning app (today's row already published; oldest planned; easter-dinner-ideas-easy skipped, covered by easter-dinner-ideas; one post per brief)
 - 2026-12-26 | yummly-recipe-app | Yummly Alternatives: Where to Keep Your Recipes Now | ~1801 words | yummly recipe app (today's row already published; oldest planned; one post per brief)
 - 2026-12-27 | inexpensive-easter-dinner-ideas | Inexpensive Easter Dinner Ideas | ~1635 words | inexpensive easter dinner ideas (today's row already published; oldest planned; one post per brief)
+- 2026-12-28 | no-ham-easter-dinner-ideas | Easter Dinner Without Ham | ~1530 words | no ham easter dinner ideas (today's row already published; oldest planned; one post per brief)
