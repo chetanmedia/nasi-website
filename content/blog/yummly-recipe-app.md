@@ -125,7 +125,7 @@ Here's the short version.
 - **You save cooking videos and never cook them:** Nasi.
 - **You mainly want dinners planned for you:** compare a few [free meal planning apps](../meal-planning-app-free/) first.
 
-It's fine to use two. Plenty of cooks use one app for browsing and another for the recipes they make again and again. Just decide which one is the real home.
+It's fine to use two. Plenty of cooks use one app for browsing and another for the recipes they make again and again. Just decide which one is the real home. If the labels are confusing, here is [the difference between a cookbook app and a recipe app](../cookbook-recipe-app/).
 
 ## How do you move to a new recipe app without losing a weekend?
 

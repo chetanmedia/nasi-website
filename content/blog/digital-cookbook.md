@@ -30,7 +30,7 @@ A digital cookbook keeps the good parts (one place, your own picks, organized yo
 
 ### Is it the same as an ebook cookbook?
 
-No. An ebook cookbook is a published book you read on a tablet. A digital cookbook is your own collection, built from many sources. This post is about the second kind.
+No. An ebook cookbook is a published book you read on a tablet. A digital cookbook is your own collection, built from many sources. This post is about the second kind. If you are weighing both, see [how cookbook apps and recipe apps differ](../cookbook-recipe-app/).
 
 ## Which digital cookbook apps are worth using?
 
