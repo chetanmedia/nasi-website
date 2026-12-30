@@ -97,7 +97,7 @@ Use one as it is, or swap a dish or two.
 - **The quick one (2 to 4 people):** baked salmon, new potatoes, asparagus, strawberries and cream.
 - **The meatless table (6 to 8 people):** vegetable lasagna, roasted carrots, bitter greens, garlic bread, pavlova.
 
-Watching the total? The roast chicken menu is usually the cheapest of the meat options. Our [inexpensive Easter dinner ideas](../inexpensive-easter-dinner-ideas/) have more ways to trim the bill. If your recipe feeds four and you're expecting nine, the [recipe scaler](../../tools/recipe-scaler/) will adjust the amounts.
+Watching the total? The roast chicken menu is usually the cheapest of the meat options. Our [inexpensive Easter dinner ideas](../inexpensive-easter-dinner-ideas/) have more ways to trim the bill. If your recipe feeds four and you're expecting nine, the [recipe scaler](../../tools/recipe-scaler/) will adjust the amounts. Hosting a really big group? Our guide to [Easter dinner for a crowd](../easy-easter-dinner-ideas-for-a-crowd/) has buying amounts for up to 30 people.
 
 ## How do I time a leg of lamb for Easter dinner?
 

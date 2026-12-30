@@ -97,7 +97,7 @@ Too much food feels generous on Sunday and expensive by Thursday. These are roug
 - **Other vegetables:** 1/4 pound
 - **Rolls:** 1 to 2
 
-Use the [recipe scaler](../../tools/recipe-scaler/) if your recipe serves four and you're feeding nine.
+Use the [recipe scaler](../../tools/recipe-scaler/) if your recipe serves four and you're feeding nine. For bigger groups, there's a buying table in our guide to [Easter dinner for a crowd](../easy-easter-dinner-ideas-for-a-crowd/).
 
 ### Let guests bring something
 

@@ -90,7 +90,7 @@ These are handy starting points. Go a little lower if there are lots of sides or
 - **Asparagus or carrots:** about 1/4 pound per person
 - **Deviled eggs:** 2 to 3 halves per person
 
-If your recipe serves four and you have ten coming, the [recipe scaler](../../tools/recipe-scaler/) will do the math.
+If your recipe serves four and you have ten coming, the [recipe scaler](../../tools/recipe-scaler/) will do the math. For 15 guests or more, see our plan for [Easter dinner for a crowd](../easy-easter-dinner-ideas-for-a-crowd/).
 
 ## How do I time an Easter dinner?
 

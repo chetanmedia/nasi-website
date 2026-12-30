@@ -109,3 +109,4 @@
 - 2026-12-27 | inexpensive-easter-dinner-ideas | Inexpensive Easter Dinner Ideas | ~1635 words | inexpensive easter dinner ideas (today's row already published; oldest planned; one post per brief)
 - 2026-12-28 | no-ham-easter-dinner-ideas | Easter Dinner Without Ham | ~1530 words | no ham easter dinner ideas (today's row already published; oldest planned; one post per brief)
 - 2026-12-29 | cookbook-recipe-app | Cookbook Apps vs Recipe Apps: What Is the Difference? | ~1760 words | cookbook recipe app (today's row already published; oldest planned; one post per brief)
+- 2026-12-30 | easy-easter-dinner-ideas-for-a-crowd | Easter Dinner for a Crowd | ~1680 words | easy easter dinner ideas for a crowd (no open row for today; oldest planned; one post per brief)
