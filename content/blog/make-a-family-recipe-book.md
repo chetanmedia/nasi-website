@@ -2,6 +2,7 @@
 title: How to Make a Family Recipe Book (Digital and Printed)
 description: "Make a family recipe book step by step: gather recipes, test them, add stories and photos, then share it digitally or print copies everyone will keep."
 date: 2026-11-15
+updated: "2026-12-30"
 cluster: FAM
 cover: burrata
 keywords: [make a family recipe book, create a family recipe book, how to make family recipe book, make family recipe book, family cookbook]
@@ -10,6 +11,10 @@ faq:
     a: Start by collecting every recipe you can find, from recipe cards and cookbook margins to texts and cooking videos. Ask relatives for their must-have dishes, then pick a simple format and a deadline, such as a holiday or a birthday, so the project actually gets finished.
   - q: Should a family recipe book be digital or printed?
     a: Both, if you can. A digital version is easy to search, update and share with relatives anywhere, while a printed book makes a lasting keepsake and gift. Many families build the digital collection first and print from it once it feels complete.
+  - q: What is the best way to preserve family recipes?
+    a: Use two copies. Scan or photograph every original card, then keep a digital, searchable collection that the whole family can reach. Store the originals in acid-free sleeves away from heat, light and moisture.
+  - q: How do I get recipes from relatives who cook without measuring?
+    a: Cook with them and measure as they go. Catch each handful or pinch in a measuring spoon or cup before it goes in the pot, and write the amounts down right away. A short video of them cooking keeps their voice and their technique too.
   - q: How many recipes should a family cookbook have?
     a: There is no set number. Twenty to forty recipes is a comfortable size for a first edition, enough to feel complete without taking a year to finish. You can always add a second volume later.
   - q: How do I preserve handwritten recipe cards?
@@ -54,6 +59,22 @@ For dishes nobody ever wrote down, cook alongside the person who makes them. Mea
 ### Scan cards before anything else
 
 Photograph or scan each handwritten card in even daylight, front and back. Do it before the cards get handled again. Store the originals in acid-free sleeves, away from heat and sunlight.
+
+## How do you preserve handwritten recipe cards?
+
+Scanning comes first (see above). Then protect the originals and the copies.
+
+### Store the originals safely
+
+- Use acid-free sleeves or an archival photo box.
+- Keep cards away from sunlight, the stove and damp spots like under the sink.
+- Store them flat, not rubber-banded together.
+- Handle them with clean, dry hands.
+- Do not laminate or tape precious originals, since heat and adhesives can damage them over time.
+
+### Make backups in two places
+
+Keep the scans in at least two places, like a cloud folder and a recipe app with backup. Share the folder with a sibling or cousin, so one lost phone does not mean lost recipes.
 
 ## How do I choose and test the recipes?
 
@@ -101,6 +122,20 @@ Include photos of the finished dish, the cooks, family meals over the years, and
 ### Helpful pages
 
 Consider adding a contents page, an index by ingredient, a family tree showing who contributed what, a holiday menu or two, and a simple measurement conversion page.
+
+## What is the best family recipe book format?
+
+Each format has a job, and many families end up using two of them: a digital collection that is easy to update and share, plus a small printed book that becomes the keepsake.
+
+| Format | Best for | Easy to share | Easy to update | Survives the long term |
+|---|---|---|---|---|
+| Printed photo book | Gifts and keepsakes | Print more copies | No, needs a new edition | Yes, if stored well |
+| Blank fill-in journal | Handwriting lovers | Hard to copy | Yes, by hand | Only one copy exists |
+| Binder with recipe cards | Cooking from daily | Photocopy pages | Yes, add pages | Fair, pages get stained |
+| Shared document | Families who collaborate | Yes, share a link | Yes | Yes, if backed up |
+| Recipe app or digital cookbook | Searching and cooking | Yes | Yes | Yes, with sync and backup |
+
+A **printed book** is the hardest to change, so build the collection digitally first and print once it feels complete. A **blank fill-in journal** is charming, but only one copy exists, so photograph each page once it is filled in. A **binder of cards** in plastic sleeves is the cheap working copy that lives on the counter; our [free recipe card templates](../recipe-card-template-free/) give it a clean look.
 
 ## How do I make a digital family recipe book?
 

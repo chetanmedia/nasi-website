@@ -102,7 +102,7 @@ This is the part people search most, so here is what we could confirm.
 
 ### ReciMe
 
-ReciMe is free to download with a cap on smart imports. In fall 2026, price trackers listed ReciMe Plus at $39.99 a year in the US with a free trial. We break the plans down in [Is ReciMe free?](../is-recime-app-free/).
+ReciMe is free to download with a cap on smart imports. In fall 2026, price trackers listed ReciMe Plus at $39.99 a year in the US with a free trial. We break the plans down in [Is ReciMe free?](../recime-review/).
 
 ### Recipe Keeper
 

@@ -136,7 +136,7 @@ A free tier is the best way to test. Just make sure it lets you import enough re
 
 ## What about recipes from TikTok and Facebook?
 
-Most people do not save from just one app. You might find a pasta on Instagram, a dumpling fold on TikTok and a casserole your aunt shared on Facebook. It is worth picking a saver that handles all three, so your recipes end up in one place instead of three. Our guide to the [best app to save TikTok recipes](../app-to-save-tiktok-recipes/) covers the TikTok side in more detail.
+Most people do not save from just one app. You might find a pasta on Instagram, a dumpling fold on TikTok and a casserole your aunt shared on Facebook. It is worth picking a saver that handles all three, so your recipes end up in one place instead of three. Our guide to the [best app to save TikTok recipes](../how-to-save-recipes-on-tiktok/) covers the TikTok side in more detail.
 
 For recipes from YouTube, Pinterest or food blogs, the simplest route in most video-first apps is to screenshot the written recipe and scan it, or copy the text and paste it in.
 

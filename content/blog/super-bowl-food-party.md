@@ -85,7 +85,7 @@ Shop for everything except fresh herbs, avocados and bread. Make cookies or brow
 
 ### The day before
 
-Cook the chili or pulled pork and refrigerate it. Mix cold dips (except guacamole) and chill them. Chop vegetables for the veggie tray and store them in containers with a damp paper towel. Make slider patties or meatballs and keep them covered in the fridge. Our [meal prep guide](../how-to-meal-prep/) has more tips on prepping in batches.
+Cook the chili or pulled pork and refrigerate it. Mix cold dips (except guacamole) and chill them. Chop vegetables for the veggie tray and store them in containers with a damp paper towel. Make slider patties or meatballs and keep them covered in the fridge. Our [meal prep guide](../how-to-meal-prep-for-week/) has more tips on prepping in batches.
 
 ### Game day morning
 

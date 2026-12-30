@@ -105,7 +105,7 @@ Kids and light eaters balance out big eaters, so you rarely need more than that.
 
 ## How do you plan Super Bowl food without stress?
 
-Make a short plan a few days out. List each dish, when you will cook it, and what you can make ahead. Dips, chili, pulled meat, pasta salad and bars can all be ready the day before. If you like to plan the whole week, our guide on [how to meal prep](../how-to-meal-prep/) has helpful habits, and the make-ahead tricks in [easy Christmas dinner ideas](../easy-dinner-ideas-christmas/) work just as well for a game day crowd.
+Make a short plan a few days out. List each dish, when you will cook it, and what you can make ahead. Dips, chili, pulled meat, pasta salad and bars can all be ready the day before. If you like to plan the whole week, our guide on [how to meal prep](../how-to-meal-prep-for-week/) has helpful habits, and the make-ahead tricks in [easy Christmas dinner ideas](../easy-dinner-ideas-christmas/) work just as well for a game day crowd.
 
 Then do the math for your guest list. That is where Nasi helps: save the game day recipes you find on TikTok, Instagram Reels or Facebook, and the servings scaler adjusts every ingredient amount when your party grows from 6 to 16. Add the whole menu to the Tote, your shopping list, and you have one list for the store. Nasi is free with 3 imports every week, and Nasi Pro is $29.99 a year with a 3-day free trial.
 

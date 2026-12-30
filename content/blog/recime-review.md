@@ -2,6 +2,7 @@
 title: "ReciMe Review: Honest Pros, Cons and Who It Suits"
 description: "Our ReciMe review covers imports, meal planning, grocery lists and price, with honest pros and cons so you can decide if ReciMe is worth it for you."
 date: 2026-11-22
+updated: "2026-12-30"
 cluster: APP
 cover: reel1
 keywords: [recime review, recime app reviews, recime app review, is recime worth it]
@@ -12,6 +13,10 @@ faq:
     a: Reviewers generally find ReciMe accurate when the recipe is written in the post caption. Accuracy drops when the creator only says or shows the recipe in the video, so always check amounts before you cook.
   - q: How much does ReciMe cost?
     a: ReciMe is free to download with a limited number of smart imports. In fall 2026, price trackers listed ReciMe Plus at $39.99 a year in the US with a free trial, but check the upgrade screen in the app for your exact price.
+  - q: Is ReciMe free to use?
+    a: Yes. ReciMe is free to download and has a free version you can keep using. The free version caps how many recipes you can import with its smart import, and the paid plan, ReciMe Plus, removes that cap and adds extra features.
+  - q: How do I cancel a ReciMe free trial on iPhone?
+    a: Open the Settings app, tap your name, then Subscriptions, pick ReciMe and tap Cancel Subscription. Do it at least a day before the trial ends so you are not charged.
   - q: What is a good alternative to ReciMe for saving cooking reels?
     a: Nasi is built for TikTok, Instagram Reels and Facebook videos. It watches the video, listens to the creator and reads the caption, so it can catch recipes that are only spoken. It is free with 3 imports a week, and Nasi Pro is $29.99 a year with a 3-day free trial.
 ---
@@ -30,7 +35,7 @@ ReciMe's App Store listing says it saves recipes from Instagram, Facebook, TikTo
 
 ### Who makes it?
 
-ReciMe is made by a small app company and is sold as a freemium app. You can use it free, and a paid plan called ReciMe Plus lifts the limits. We cover the money side in more detail in [Is ReciMe free?](../is-recime-app-free/).
+ReciMe is made by a small app company and is sold as a freemium app. You can use it free, and a paid plan called ReciMe Plus lifts the limits. We cover the money side below in [Is ReciMe free, and how much does it cost?](#is-recime-free-and-how-much-does-it-cost).
 
 ## How well does ReciMe import recipes?
 
@@ -70,15 +75,27 @@ ReciMe builds a grocery list from your chosen recipes. That is one of the featur
 
 The listing says ReciMe can calculate calories for recipes. Treat any app's nutrition numbers as estimates, since they depend on how the ingredient was matched and how much you actually use.
 
-## How much does ReciMe cost?
+## Is ReciMe free, and how much does it cost?
 
-ReciMe is free to download. The free version caps smart imports, and ReciMe Plus removes that cap.
+ReciMe is free to download, and you can keep using the free version without starting a trial. It lets you import a limited number of recipes from social posts and websites, type recipes in by hand, and cook from what you have saved. The limit you hit first is imports: the smart import that turns a reel or a web page into a tidy recipe is capped. Reports of the exact cap differ (one price tracker described a weekly allowance, an older review a fixed total), so check the app itself. ReciMe Plus removes that cap.
 
-In fall 2026, subscription price trackers listed ReciMe Plus at $39.99 a year in the US, with a free trial. Prices can change and vary by country, so the upgrade screen in the app is the only number you should trust. App Store reviewers are split on value. Some say they happily pay, others call it expensive for what they use.
+In fall 2026, subscription price trackers listed ReciMe Plus at $39.99 a year in the US, and App Pricing Lab showed the same option among its in-app purchases. ReciMe Plus has offered a free trial, reported as 7 days, that turns into a paid subscription unless you cancel. You may still see older, lower prices online, including on ReciMe's own blog. Prices change and vary by country, so the upgrade screen in the app (or In-App Purchases on the App Store listing) is the only number you should trust. App Store reviewers are split on value. Some say they happily pay, others call it expensive for what they use.
+
+| App | Free version | Paid price | Social video import | Recipe website import |
+|---|---|---|---|---|
+| ReciMe | Yes, capped imports | ReciMe Plus, listed at $39.99/year in the US (fall 2026) | Yes | Yes |
+| Nasi | Yes, 3 imports every week | Nasi Pro, $29.99/year with a 3-day free trial | TikTok, Instagram Reels, Facebook | No (scan a screenshot or paste text) |
+| Paprika | Paid app, no subscription | One-time purchase per platform (check store) | Not a focus | Yes |
+| Copy Me That | Yes | Optional premium (check site) | Not a focus | Yes |
+| Recipe Keeper | Yes, limited | One-time upgrade (check store) | Not a focus | Yes |
 
 ### Is the free version enough?
 
-For a light user, maybe. If you save one or two recipes a week, the free tier can work. If you save reels every time you scroll, you will likely hit the cap fast and feel nudged toward Plus.
+For a light user, maybe. If you save one or two recipes a week, the free tier can work. If you save reels every time you scroll, you will likely hit the cap fast and feel nudged toward Plus. Plus makes sense if you save from both social media and recipe websites, save more each week than the free cap allows, and will use its planning and grocery features every week.
+
+### How do you cancel ReciMe or its free trial?
+
+ReciMe bills through the App Store or Google Play, so you cancel there, not inside the app. On iPhone: Settings, your name, Subscriptions, ReciMe, Cancel Subscription. On Android: Google Play Store, your profile picture, Payments and subscriptions, Subscriptions, ReciMe, Cancel. Do it at least a day before the trial ends; you usually keep access until the end of the period you have paid for. Before you leave, look for an export or share option in ReciMe's settings so you keep your recipes.
 
 ## What are ReciMe's pros and cons?
 

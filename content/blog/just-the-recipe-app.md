@@ -93,7 +93,7 @@ A recipe app gives every recipe the same layout, lets you search by ingredient, 
 
 Plenty of the best recipes now live in short videos, not blog posts. Those have the opposite problem: no story to skip, but often no written recipe either. Amounts get said out loud, flashed on screen for half a second, or tucked into a caption.
 
-Our guide on [how to save recipes from TikTok, Instagram and Facebook](../how-to-save-recipes-from-tiktok-instagram-facebook/) covers that side in detail, and if TikTok is where you find most of your dinners, see [the best app to save TikTok recipes](../app-to-save-tiktok-recipes/).
+Our guide on [how to save recipes from TikTok, Instagram and Facebook](../how-to-save-recipes-from-tiktok-instagram-facebook/) covers that side in detail, and if TikTok is where you find most of your dinners, see [the best app to save TikTok recipes](../how-to-save-recipes-on-tiktok/).
 
 ## How do I keep a recipe collection clean over time?
 

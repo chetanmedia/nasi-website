@@ -1,7 +1,8 @@
 ---
 title: The Best Free Recipe Organizer Apps (Tested Side by Side)
-description: Looking for a free recipe organizer app? We compare 6 free tiers on limits, import sources and cooking tools so you can pick one and stop losing recipes.
+description: Looking for a free recipe organizer app? We compare 5 free tiers on limits, import sources and cooking tools so you can pick one and stop losing recipes.
 date: 2026-11-17
+updated: "2026-12-30"
 cluster: APP
 cover: reel2
 keywords: [recipe organizer app free, best recipe organizer app free, best free recipe organizer app, digital recipe organizer app]
@@ -14,15 +15,19 @@ faq:
     a: Yes. You can keep recipes in the Notes app, a shared photo album or a folder of screenshots. It works for a handful of recipes, but you lose search by ingredient, servings scaling and shopping lists, which is where an organizer app earns its place.
   - q: Do free recipe apps let me export my recipes?
     a: Some do and some do not, and export options often sit behind the paid tier. Check the app's settings or help page for an export option before you save hundreds of recipes, so you are never locked in.
-  - q: Is Yummly still a free option?
-    a: No. Yummly's website and apps shut down in December 2024, so it is no longer an option for saving or organizing recipes.
+  - q: Which recipe apps have no subscription?
+    a: Paprika and Recipe Keeper use one-time purchases instead of subscriptions, but each platform is bought separately. Paprika has no free tier on iPhone, while Recipe Keeper has a free version with a recipe limit.
+  - q: How do I avoid being charged after a free trial?
+    a: On iPhone, open Settings, tap your name, then Subscriptions, and cancel at least a day before the trial ends. You usually keep access until the trial period is over.
+  - q: Are Yummly and Mealime still free options?
+    a: No. Both have shut down. Yummly closed in December 2024, and Mealime's own closing page says the app was discontinued on October 21, 2026. If you used either, move your recipes into an app that is still active.
 ---
 
 The best free recipe organizer app is the one whose free plan fits how you actually save recipes. If your recipes start as TikTok, Instagram Reels or Facebook videos, choose a free app that turns a video into a written recipe. If you mostly clip from recipe websites, a free web clipper like Copy Me That or the free tier of Recipe Keeper will serve you better. Below we lay six free tiers side by side, explain the limits that matter, and help you pick one in five minutes.
 
 ## What makes a free recipe organizer app worth using?
 
-A recipe organizer has one job: get a recipe out of wherever you found it and into a place where you can find it and cook from it later. Free plans differ a lot in how well they do that job. If you want to see where each paywall kicks in, read our guide to [free recipe apps with no paywall surprises](../recipe-app-free/).
+A recipe organizer has one job: get a recipe out of wherever you found it and into a place where you can find it and cook from it later. Free plans differ a lot in how well they do that job. If you want to see where each paywall kicks in, read our guide to free recipe apps with no paywall surprises.
 
 ### The four things we checked
 
@@ -46,9 +51,8 @@ Here is the short version. Each app has a free way in. The table shows what the 
 | Recipe Keeper | Free tier with a recipe cap (check app) | A long-term digital recipe box | No | Yes | One-time Pro upgrade | iPhone, Android, Windows, Mac, web |
 | Samsung Food | Free, with a paid tier for extras | Meal planning and recipe discovery | Not its main focus | Yes | Food+ (check app) | iPhone, Android, web |
 | ReciMe | Free tier with limits (check app) | Social and web recipes in one place | Yes | Yes | Subscription (check app) | iPhone, Android |
-| Mealime | Free meal plans | Ready-made healthy weeknight plans | No | Not its main focus | Pro tier (check app) | iPhone, Android, web |
 
-Paprika is a popular organizer too, but it is a one-time paid purchase per platform rather than a free app, so we left it out of the table. Yummly is gone: its apps and website shut down in December 2024.
+Paprika is a popular organizer too, but it is a one-time paid purchase per platform rather than a free app, so we left it out of the table. You pay once per platform and keep the app, with free cloud sync; it is excellent for recipe websites, does not import social video, and the App Store listing offers no free trial on iPhone. Yummly is gone (its apps and website shut down in December 2024), and Mealime's closing page says the app was discontinued on October 21, 2026.
 
 ## What does each free plan actually give you?
 
@@ -89,13 +93,6 @@ ReciMe saves recipes from social platforms and from websites. It has a free tier
 **Good for:** people who want one app for both reels and blogs.
 **Watch for:** check the current free limit before you commit a big collection.
 
-### Mealime: free meal plans, not an archive
-
-Mealime is less of an organizer and more of a planner. You pick meals from its own library and it builds a plan and grocery list. The free plan is useful. The paid tier adds more recipes and features.
-
-**Good for:** busy weeknights when you do not want to decide.
-**Watch for:** it is not designed to store recipes you found elsewhere.
-
 ## Which free recipe organizer should you pick?
 
 Start with one question: where did the last ten recipes you saved come from?
@@ -110,13 +107,15 @@ A web clipper is your friend. Copy Me That and Recipe Keeper both handle website
 
 ### If you mostly need help planning the week
 
-Samsung Food or Mealime will get you further for free than a pure organizer. You can pair either one with a separate app for your own saved recipes. Our [guide to meal planning for a week](../how-to-meal-plan-for-a-week/) walks through a simple routine that works with any of them.
+Samsung Food will get you further for free than a pure organizer. You can pair it with a separate app for your own saved recipes. Our [guide to meal planning for a week](../how-to-meal-plan-for-a-week/) walks through a simple routine that works with any of them.
 
 ### If you have a box of handwritten cards
 
 Choose an app with a good photo scan. Nasi, Recipe Keeper and several others can turn a photo of a card into text. If you want a printed keepsake too, see [how to make a family recipe book](../make-a-family-recipe-book/).
 
 ## What are the hidden limits of free recipe apps?
+
+Very few recipe apps are free with no limits forever. Most follow one of three models: **freemium with a cap** (free for as long as you like, with a limit on imports, recipes or smart features; usually the most honest model), **a free trial that turns into a subscription** (where most surprise charges come from), or **paid upfront with no subscription** (no free tier, and you may need to buy it again on another platform). Within those models, these are the limits to check.
 
 Free plans are generous at first. The friction tends to show up a few weeks in.
 
@@ -131,6 +130,10 @@ Sync across devices, meal planning, cook mode and export are common paid feature
 ### Export and lock-in
 
 Before you move hundreds of recipes into any app, check whether you can get them back out. Look for an export option in settings or the help page. If there is none on the free plan, keep that in mind.
+
+### Trials that renew
+
+If you start a free trial, set a phone reminder for the day before it ends. On iPhone you can cancel in Settings, then your name, then Subscriptions. Better still, save five recipes you actually want to cook, from the places you actually find them, before the trial starts: within a day you will know whether the app fits.
 
 ### Ads and upsells
 

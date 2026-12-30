@@ -176,4 +176,4 @@ If your dinners mostly come from reels and short videos, add Nasi to whichever l
 
 A shared grocery list is a small change that saves real time, money and texting. AnyList is the best all-rounder, OurGroceries is the simplest, Bring! is the most visual, and Apple Reminders and Google Keep are free and good enough for many homes.
 
-Try your top pick together for one week. If both of you are still using it by the next shop, you have found your app. For a wider look at the cooking side, see our picks for the [best recipe apps](../recipe-app-best/), the [best free meal planning apps](../meal-planning-app-free/), and [meal planning apps with a grocery list built in](../meal-planning-app-with-grocery-list/).
+Try your top pick together for one week. If both of you are still using it by the next shop, you have found your app. For a wider look at the cooking side, see our picks for the [best recipe apps](../recipe-app-best/), the [best free meal planning apps](../meal-planning-app-free/), and [meal planning apps with a grocery list built in](../meal-planning-app-free/).

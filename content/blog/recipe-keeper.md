@@ -128,7 +128,7 @@ It is a weaker fit if:
 - Most of your recipes come from TikTok, Instagram Reels or Facebook videos.
 - You want amounts and steps pulled out of a video for you, without pausing and typing.
 
-If you are still weighing the field, our guide to the [best recipe keeper apps for iPhone](../app-recipe-keeper/) lays out six options by use case.
+If you are still weighing the field, our guide to the [best recipe keeper apps for iPhone](../recipe-app-best/) lays out six options by use case.
 
 ## What if your recipes come from cooking videos?
 

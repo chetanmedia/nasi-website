@@ -1,7 +1,8 @@
 ---
 title: The Best Recipe Apps, Ranked by Home Cooks Who Save From Social
-description: The best recipe app depends on where your recipes come from. We compare 7 apps on price, import sources and cooking features so you can pick fast.
+description: The best recipe app depends on where your recipes come from. We compare 6 apps on price, import sources and cooking features so you can pick fast.
 date: 2026-11-13
+updated: "2026-12-30"
 cluster: APP
 cover: reel1
 keywords: [recipe app best, best recipe app free, good recipe app, what is the best recipe app, best recipe app reddit]
@@ -13,7 +14,11 @@ faq:
   - q: Is there a recipe app that works offline?
     a: Yes. Paprika and Recipe Keeper both store recipes on your device, so you can cook without a connection. Most apps that sync to the cloud also keep a copy of recipes you have opened, but check before you rely on it in a spotty kitchen.
   - q: Is Yummly still available?
-    a: No. Yummly's website and apps shut down in December 2024. If you used it, you will need a new home for your saved recipes.
+    a: No. Yummly's website and apps shut down in December 2024, and Mealime was discontinued on October 21, 2026. If you used either, you will need a new home for your saved recipes.
+  - q: What is the best recipe keeper app for iPhone?
+    a: It depends on where your recipes come from. Paprika and Recipe Keeper are strong for website recipes and family collections. If most of your recipes come from TikTok or Instagram videos, pick an app that can turn a video into a written recipe.
+  - q: Which recipe keeper app is a one-time purchase?
+    a: Paprika is a one-time purchase per platform, listed at $4.99 for iPhone and iPad in the US App Store. Copy Me That also offers a lifetime option on its premium plan.
   - q: Do I need to pay for a recipe app?
     a: Not always. If you save a few recipes a week, a free tier is often enough. Paying makes sense when you hit import limits, want sync across devices, or rely on features like meal planning and cook mode every week.
 ---
@@ -48,7 +53,6 @@ Here is the short version. Details on each app follow.
 | Copy Me That | Budget web clipping | No | Yes, with browser extension | Free tier; Premium $12.99/year | iPhone, Android, web |
 | Recipe Keeper | A long-term digital recipe box | No | Yes | Free tier plus one-time Pro upgrade | iPhone, Android, Windows, Mac, web |
 | Samsung Food | Free meal planning and discovery | Not its main focus | Yes | Free; paid Food+ tier | iPhone, Android, web |
-| Mealime | Ready-made healthy meal plans | No | Not its main focus | Free; paid Pro tier | iPhone, Android, web |
 
 ## Which recipe app is best for saving from TikTok and Instagram?
 
@@ -124,23 +128,16 @@ Samsung Food (which grew out of Whisk) is free to use for saving recipes, buildi
 
 **Pick it if:** you want strong free meal planning and like browsing new recipes.
 
-### Mealime
-
-Mealime is less a recipe saver and more a meal-planning service. You pick your diet and preferences, choose from its own quick, healthy recipes, and it builds a grocery list. The Pro tier adds extras like nutrition information and more recipes.
-
-**Price:** Free, with a paid Pro tier. Mealime has changed its pricing over time, so check the upgrade screen for current plans.
-
-**Pick it if:** you want someone else to plan dinner, not a place to store recipes you found.
 
 For a planning method that works with any app, see our guide on [how to meal plan for a week](../how-to-meal-plan-for-a-week/).
 
-## What happened to Yummly?
+## What happened to Yummly and Mealime?
 
-Yummly, once one of the most popular recipe apps, shut down its website and apps in December 2024. If you still have an old export or screenshots of your Yummly favorites, you can rebuild your collection in any app here. A screenshot scan is often the fastest way to bring those recipes back. We also wrote a full guide to [replacing Yummly and tracking down your old favorites](../yummly-recipe-app/).
+Yummly, once one of the most popular recipe apps, shut down its website and apps in December 2024. If you still have an old export or screenshots of your Yummly favorites, you can rebuild your collection in any app here. A screenshot scan is often the fastest way to bring those recipes back. We also wrote a full guide to [replacing Yummly and tracking down your old favorites](../yummly-recipe-app/). Mealime, the ready-made meal plan app, has gone too: its own closing page says it was discontinued on October 21, 2026. For planning now, Samsung Food is the closest free option.
 
 ## What is the best free recipe app?
 
-Most apps on this list have a useful free tier. The right one depends on how many recipes you save, and our comparison of [free recipe apps with no paywall surprises](../recipe-app-free/) shows where each free tier stops:
+Most apps on this list have a useful free tier. The right one depends on how many recipes you save, and our comparison of [free recipe apps with no paywall surprises](../recipe-organizer-app-free/) shows where each free tier stops:
 
 - **Saving a few video recipes a week:** Nasi's free plan gives you 3 imports every week, plus scanning and manual recipes.
 - **Clipping lots of web recipes on a budget:** Copy Me That's free tier, then Premium if you outgrow it.
@@ -169,6 +166,26 @@ One-time apps like Paprika and Recipe Keeper suit people who rarely change tools
 
 Install your top two. Save the same five recipes in each: one video, one website, one screenshot, one handwritten card and one you type in. Then cook one meal from each app. You will know within a weekend.
 
+## How do you move your recipes into a new recipe app?
+
+Switching apps feels like a big job, but it does not have to happen all at once.
+
+### Start with your top 20
+
+Do not try to move hundreds of recipes in one weekend. Pick the 20 recipes you actually cook most and move those first. The rest can follow when you need them.
+
+### Use export files where you can
+
+Many recipe keepers can export your collection as a file, and some can import files from other apps. Formats differ, and photos or notes do not always come through cleanly, so test a small batch before moving everything.
+
+### Screenshot or paste what will not import
+
+When a recipe is stuck in an old app or a notes file, a screenshot or a quick copy and paste is often the fastest way out. Apps that scan screenshots or accept pasted text can turn that into a clean recipe.
+
+### Tidy as you go
+
+Moving recipes is a good moment to clean up. Fix vague amounts, add servings and cook time, and delete the recipes you saved but never made. A smaller, tidier collection is easier to cook from.
+
 ## Which recipe app should you choose?
 
 - **You save from TikTok, Instagram Reels or Facebook:** Nasi or ReciMe (both on iPhone and Android).
@@ -176,7 +193,6 @@ Install your top two. Save the same five recipes in each: one video, one website
 - **You want the cheapest web clipper:** Copy Me That.
 - **You want a permanent recipe box on every device:** Recipe Keeper.
 - **You want free meal planning:** Samsung Food.
-- **You want ready-made meal plans:** Mealime.
 
 ## Why we built Nasi for social recipes
 

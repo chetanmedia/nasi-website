@@ -1,7 +1,8 @@
 ---
 title: "How to Meal Prep for the Week: A Sunday Game Plan"
-description: "Learn how to meal prep for the week in about two hours on Sunday, with an hour-by-hour plan, a shopping strategy and safe storage times for every container."
+description: "How to meal prep for the week in about two hours on Sunday: an hour-by-hour plan, 20 meal prep ideas and safe storage times for every container."
 date: 2026-12-03
+updated: "2026-12-30"
 cluster: PLAN
 cover: salmon
 keywords: [how to meal prep for week, how to meal prep for the week, how to meal prep, sunday meal prep plan]
@@ -12,6 +13,8 @@ faq:
     a: Most cooked meals keep safely for 3 to 4 days in the fridge at 40°F or below. For Thursday and Friday, freeze those portions on Sunday and move them to the fridge to thaw the night before.
   - q: What should I meal prep first on Sunday?
     a: Start whatever takes longest and needs the least attention, like rice in a pot or a tray of vegetables in the oven. While those cook, prepare your protein and make a sauce, then wash and chop raw vegetables last.
+  - q: What is the difference between meal planning and meal prep?
+    a: Meal planning is deciding what you will eat and writing a shopping list. Meal prep is the cooking and portioning you do ahead of time. Planning comes first, and it makes prep much faster.
   - q: How many meals should I prep as a beginner?
     a: Start with lunches for four or five workdays, or three dinners. Prepping every single meal on your first try is the fastest way to burn out, so build up once the routine feels easy.
 ---
@@ -96,6 +99,41 @@ Repetition is the main reason people quit. A few tricks fix it:
 - **Add one fresh thing at mealtime.** Herbs, a squeeze of lime, a fried egg, or crunchy nuts.
 - **Rotate proteins weekly.** Chicken this week, turkey or beans next week.
 
+## What should you meal prep this week? 20 ideas
+
+Here are 20 ideas to get you started, sorted by how much time they take, and good for a New Year reset too. Each one is a general idea, so make it your own with whatever you like to eat.
+
+### Quick preps (30 minutes or less)
+
+1. **Egg muffins:** whisked eggs baked in a muffin tin with chopped vegetables and cheese.
+2. **Overnight oats:** oats soaked in milk or yogurt with fruit, ready to grab in the morning.
+3. **Chicken and veggie wraps:** cooked chicken, crunchy vegetables and a sauce, rolled up the morning you eat them.
+4. **Chickpea salad jars:** chickpeas, cucumber, tomato and herbs with a lemony dressing on the side.
+5. **Tuna or salmon rice bowls:** canned fish over rice with cucumber, edamame and a soy-sesame drizzle.
+6. **Yogurt parfait cups:** yogurt with granola and berries packed separately to stay crunchy.
+7. **Peanut noodle salad:** noodles, shredded cabbage and carrots tossed in a peanut sauce.
+
+### Sunday batch cooks (about 1 hour)
+
+8. **Sheet pan chicken and vegetables:** one pan, one seasoning, four lunches.
+9. **Turkey taco bowls:** seasoned ground turkey with rice, beans, corn and salsa. For more, see our [meal prep ideas with ground turkey](../meal-prep-ideas-with-ground-turkey/).
+10. **Baked salmon with roasted potatoes and green beans:** simple, filling and good reheated gently.
+11. **Teriyaki tofu with broccoli and rice:** a great meat-free option that reheats well.
+12. **Turkey meatballs with marinara:** serve over pasta, rice or in a sub roll.
+13. **Greek chicken bowls:** chicken, rice, cucumber, tomato, olives and a yogurt sauce on the side.
+14. **Burrito freezer pack:** rice, beans, cheese and a protein rolled in tortillas, wrapped and frozen.
+
+### Cozy make-ahead pots (hands-off cooking)
+
+15. **Lentil soup:** cheap, hearty and even better on day two.
+16. **Slow cooker chili:** a big pot for lunches now and the freezer later.
+17. **Chicken and vegetable soup:** light and warming after holiday eating.
+18. **Coconut chickpea curry:** freezes well and pairs with rice or flatbread.
+19. **Beef and barley stew:** filling and very freezer friendly.
+20. **Minestrone:** a vegetable-packed soup that welcomes whatever is in your crisper drawer.
+
+Want more? Our [high-protein meal prep ideas](../meal-prep-ideas-high-protein/) and [breakfast meal prep ideas](../meal-prep-ideas-for-breakfast/) round out the week.
+
 ## How do you keep meal prep going past week one?
 
 The first Sunday is exciting. The fourth Sunday is where habits get made. Keep it easy:
@@ -104,8 +142,10 @@ The first Sunday is exciting. The fourth Sunday is where habits get made. Keep i
 - **Take notes.** "Needed more sauce" or "only lasted three days" helps next week's plan.
 - **Plan a lighter week sometimes.** Prepping just a grain and a protein still beats nothing.
 - **Leave one night open** for leftovers, eating out or a fun cook.
+- **Prep ingredients, not just meals.** On busy weeks, cook a pot of grains, a tray of roasted vegetables, a protein and one sauce, then mix them into different meals.
+- **Make prep day pleasant.** Music or a podcast, a clear counter and washing as you go. If prep feels like a chore you dread, it will not last.
 
-For more inspiration once the routine sticks, browse our [beginner's guide to meal prep](../how-to-meal-prep/) and our [meal prep ideas and recipes](../meal-prep-ideas-recipes/).
+For more inspiration once the routine sticks, browse our [meal prep ideas and recipes](../meal-prep-ideas-recipes/).
 
 ## Where should you keep your meal prep recipes and plan?
 

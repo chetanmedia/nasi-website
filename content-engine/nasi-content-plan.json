@@ -1134,7 +1134,7 @@
     "pinned": false,
     "title": "Is ReciMe Free? ReciMe Cost, Plans and Limits Explained",
     "slug": "is-recime-app-free",
-    "url": "/blog/is-recime-app-free/",
+    "url": "/blog/recime-review/",
     "primary_keyword": "is recime app free",
     "volume": 2400,
     "sd": 40,
@@ -1171,7 +1171,7 @@
       "apps-like-recime"
     ],
     "word_count": 1800,
-    "status": "published"
+    "status": "merged into recime-review (2026-12-30)"
   },
   {
     "day": 32,
@@ -2337,7 +2337,7 @@
     "pinned": true,
     "title": "New Year Meal Prep: Start the Year With a Plan",
     "slug": "how-to-meal-prep",
-    "url": "/blog/how-to-meal-prep/",
+    "url": "/blog/how-to-meal-prep-for-week/",
     "primary_keyword": "how to meal prep",
     "volume": 3600,
     "sd": 58,
@@ -2359,7 +2359,7 @@
       "easy-dinner-ideas-christmas"
     ],
     "word_count": 1400,
-    "status": "published"
+    "status": "merged into how-to-meal-prep-for-week (2026-12-30)"
   },
   {
     "day": 65,
@@ -2373,7 +2373,7 @@
     "pinned": false,
     "title": "Best Recipe Keeper Apps for iPhone",
     "slug": "app-recipe-keeper",
-    "url": "/blog/app-recipe-keeper/",
+    "url": "/blog/recipe-app-best/",
     "primary_keyword": "app recipe keeper",
     "volume": 1900,
     "sd": 16,
@@ -2405,7 +2405,7 @@
       "recipe-keeper-vs-paprika"
     ],
     "word_count": 1800,
-    "status": "published"
+    "status": "merged into recipe-app-best (2026-12-30)"
   },
   {
     "day": 66,
@@ -2456,7 +2456,7 @@
     "pinned": false,
     "title": "How to Save TikTok Recipes for Free (and Keep the Amounts)",
     "slug": "saving-tiktok-recipes",
-    "url": "/blog/saving-tiktok-recipes/",
+    "url": "/blog/how-to-save-recipes-on-tiktok/",
     "primary_keyword": "saving tiktok recipes",
     "volume": 90,
     "sd": 21,
@@ -2483,7 +2483,7 @@
       "how-to-save-recipes-on-iphone"
     ],
     "word_count": 1400,
-    "status": "published"
+    "status": "merged into how-to-save-recipes-on-tiktok (2026-12-30)"
   },
   {
     "day": 68,
@@ -2780,7 +2780,7 @@
     "pinned": false,
     "title": "How to Turn a Cooking Video Into a Written Recipe",
     "slug": "app-to-save-tiktok-recipes",
-    "url": "/blog/app-to-save-tiktok-recipes/",
+    "url": "/blog/how-to-save-recipes-on-tiktok/",
     "primary_keyword": "app to save tiktok recipes",
     "volume": 40,
     "sd": 42,
@@ -2802,7 +2802,7 @@
       "saving-tiktok-recipes"
     ],
     "word_count": 1400,
-    "status": "published"
+    "status": "merged into how-to-save-recipes-on-tiktok (2026-12-30)"
   },
   {
     "day": 76,
@@ -2816,7 +2816,7 @@
     "pinned": false,
     "title": "Best Free Recipe Apps With No Paywall Surprises",
     "slug": "recipe-app-free",
-    "url": "/blog/recipe-app-free/",
+    "url": "/blog/recipe-organizer-app-free/",
     "primary_keyword": "recipe app free",
     "volume": 1900,
     "sd": 23,
@@ -2843,7 +2843,7 @@
       "recipe-keeper"
     ],
     "word_count": 1800,
-    "status": "published"
+    "status": "merged into recipe-organizer-app-free (2026-12-30)"
   },
   {
     "day": 77,
@@ -3299,7 +3299,7 @@
     "pinned": false,
     "title": "Best Meal Planning Apps With a Grocery List Built In",
     "slug": "meal-planning-app-with-grocery-list",
-    "url": "/blog/meal-planning-app-with-grocery-list/",
+    "url": "/blog/meal-planning-app-free/",
     "primary_keyword": "meal planning app with grocery list",
     "volume": 590,
     "sd": 36,
@@ -3331,7 +3331,7 @@
       "meal-planning-app-free"
     ],
     "word_count": 1800,
-    "status": "published"
+    "status": "merged into meal-planning-app-free (2026-12-30)"
   },
   {
     "day": 90,
@@ -3464,7 +3464,7 @@
     "pinned": false,
     "title": "Best Ways to Preserve Family Recipes for Good",
     "slug": "best-family-recipe-book",
-    "url": "/blog/best-family-recipe-book/",
+    "url": "/blog/make-a-family-recipe-book/",
     "primary_keyword": "best family recipe book",
     "volume": 140,
     "sd": 20,
@@ -3486,7 +3486,7 @@
       "recipe-card-template-free"
     ],
     "word_count": 1400,
-    "status": "published"
+    "status": "merged into make-a-family-recipe-book (2026-12-30)"
   },
   {
     "day": 94,
@@ -3853,7 +3853,7 @@
       "grocery-list-app-shared"
     ],
     "word_count": 1800,
-    "status": "skipped – covered by app-to-save-tiktok-recipes"
+    "status": "skipped – covered by how-to-save-recipes-on-tiktok"
   },
   {
     "day": 104,
@@ -5443,7 +5443,7 @@
       "paprika-meal-planning-app"
     ],
     "word_count": 1800,
-    "status": "skipped – covered by meal-planning-app-with-grocery-list"
+    "status": "skipped – covered by meal-planning-app-free"
   },
   {
     "day": 147,
@@ -6272,7 +6272,7 @@
       "how-to-save-recipes-online"
     ],
     "word_count": 1400,
-    "status": "skipped – covered by app-to-save-tiktok-recipes"
+    "status": "skipped – covered by how-to-save-recipes-on-tiktok"
   },
   {
     "day": 171,

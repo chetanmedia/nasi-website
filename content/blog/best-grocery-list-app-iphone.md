@@ -127,7 +127,7 @@ Find the line that sounds like you.
 - **You hate subscriptions:** Reminders, or the one-time OurGroceries upgrade.
 - **You cook from recipe websites and plan ahead:** AnyList Complete.
 - **You find dinner on TikTok or Instagram:** Nasi for the recipes, next to whichever list app you like.
-- **You want a full weekly planner first and a list second:** start with these [meal planning apps with a grocery list built in](../meal-planning-app-with-grocery-list/).
+- **You want a full weekly planner first and a list second:** start with these [meal planning apps with a grocery list built in](../meal-planning-app-free/).
 
 Still stuck? Use Reminders for one week. If something annoys you, you will know exactly which feature to go looking for.
 

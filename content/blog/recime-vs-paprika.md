@@ -77,7 +77,7 @@ Paprika has no subscription. You pay once per platform. If you only use an iPhon
 
 ### ReciMe's subscription
 
-ReciMe is free to start, with a cap on smart imports. ReciMe Plus lifts the cap for a yearly fee, reported at $39.99 in the US in fall 2026. Over a few years, that is more than Paprika on one device. We break down the plans in [Is ReciMe free?](../is-recime-app-free/).
+ReciMe is free to start, with a cap on smart imports. ReciMe Plus lifts the cap for a yearly fee, reported at $39.99 in the US in fall 2026. Over a few years, that is more than Paprika on one device. We break down the plans in [Is ReciMe free?](../recime-review/).
 
 ## Who should pick ReciMe?
 

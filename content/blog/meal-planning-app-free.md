@@ -2,6 +2,7 @@
 title: Free Meal Planning Apps That Are Actually Good
 description: Looking for a meal planning app free of paywall tricks? Compare free planners with grocery lists, see where each free tier stops, and pick one fast.
 date: 2026-12-07
+updated: "2026-12-30"
 cluster: APP
 cover: shak
 keywords: [meal planning app free, best meal planning app free, free meal planning app with grocery list, free meal planner app, weekly meal planner app]
@@ -10,6 +11,8 @@ faq:
     a: It depends on where your recipes come from. Samsung Food is a generous free planner for recipe websites, Copy Me That has a free plan with a simple planner and shopping list, and Nasi is free with 3 imports every week if your recipes come from TikTok, Instagram or Facebook videos.
   - q: Is there a free meal planning app with a grocery list?
     a: Yes. Samsung Food, Copy Me That and Nasi all pair a meal plan with a shopping list on their free versions. Check how each one handles duplicate ingredients, because merging "1 onion" and "2 onions" into one line saves real time at the store.
+  - q: Can a meal planning app combine ingredients on the grocery list?
+    a: Many can, but how well they do it varies. Add two recipes that share an ingredient, like onions, and see whether the app gives you one line or two. That five-minute test tells you more than any feature list.
   - q: Is Mealime still free?
     a: No. Mealime's own closing page says the app was discontinued on October 21, 2026, so it is no longer an option. If you planned meals in Mealime, move your favorite recipes into an active app and rebuild a few weeks of plans there.
   - q: Do I need an app to meal plan?
@@ -48,6 +51,27 @@ Here is how the main options compare on their free versions. Prices and limits c
 | Paprika | No | Paid upfront, one-time per platform | Yes | Yes | No | Yes | iPhone, iPad, Mac, Windows, Android |
 
 One name missing from that table: Mealime. It was a popular free planner for years, but its own closing page says the app was discontinued on October 21, 2026. Yummly closed back in December 2024. If either was your planner, you need a new home for your recipes.
+
+## What should a meal planning app's grocery list do?
+
+Planning dinners is the easy part. The tedious part is turning four meals into a list: opening each recipe, copying each ingredient, noticing that two recipes both need garlic, and remembering you already have rice. That copying step is where most paper plans fall apart, and where a good app earns its place. A built-in grocery list should:
+
+1. **Pull ingredients straight from planned recipes.** Tap the week, get the list. No retyping.
+2. **Use the right amounts.** If you scale a recipe from 4 to 6 servings, the list should follow.
+3. **Let you cross off what you have.** Nobody needs a reminder to buy salt every week.
+4. **Accept extra items.** Coffee, dish soap and snacks are on every trip.
+5. **Stay readable in the store.** Big text, easy check-offs, and no ads covering the next item.
+
+Aisle sorting, price estimates and delivery links are nice extras, but a plain list that is always right beats a clever list that is sometimes wrong.
+
+### How do you test a grocery list before committing?
+
+Give each app you are considering the same 15 minutes:
+
+- **The two-recipe test.** Plan two dinners that share ingredients, like a chicken stir-fry and chicken tacos. Does the list show one line for onions or two, with the right amounts?
+- **The scaling test.** Change one recipe from 4 servings to 6 before you build the list, and check the amounts changed too.
+- **The in-store test.** Take the list on one real trip. Can you check items off with one thumb and add "paper towels" in two seconds?
+- **The sharing test.** If two people shop, see how the list reaches the second person: live sync (often paid) or a shared text copy. If live syncing matters most, compare the [best shared grocery list apps for couples and families](../grocery-list-app-shared/). If you want Siri, widgets and an Apple Watch app, start with our [iPhone grocery list app picks](../best-grocery-list-app-iphone/).
 
 ## Which app should you pick for your kind of cooking?
 
@@ -150,4 +174,4 @@ Most of the dinners people actually want to cook these days start as a 45-second
 
 That is what Nasi is for. Import the reel, and it becomes a written recipe you can drop into your weekly meal plan. Tap "Add to shopping list" and the ingredients go into the Tote. On cooking night, hands-free cook mode keeps the screen awake, responds to voice commands like "next" and "back", and has timers built in. It is free with 3 imports every week, which covers the one or two new dinners most plans need.
 
-If your recipes come from websites instead, start with Samsung Food or Copy Me That. Either way, pick one app, plan four dinners this week, and see how much calmer Tuesday feels. For a broader look at recipe apps beyond planning, see our picks for the [best recipe apps](../recipe-app-best/) and the [best free recipe apps](../recipe-app-free/).
+If your recipes come from websites instead, start with Samsung Food or Copy Me That. Either way, pick one app, plan four dinners this week, and see how much calmer Tuesday feels. For a broader look at recipe apps beyond planning, see our picks for the [best recipe apps](../recipe-app-best/) and the [best free recipe apps](../recipe-organizer-app-free/).

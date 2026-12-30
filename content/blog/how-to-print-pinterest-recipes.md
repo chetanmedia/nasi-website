@@ -102,6 +102,6 @@ But you can still get a pinned recipe into Nasi in two easy ways:
 1. **Screenshot and scan.** Open the recipe card on the blog, take a screenshot (or two, if it is long), and scan it into Nasi. It reads the ingredients and steps and turns them into a clean recipe.
 2. **Copy and paste.** Select the recipe text on the blog and paste it into Nasi.
 
-Once it is in, you get a clean recipe you can search, scale for more servings, add to your weekly meal plan or send to your shopping list. On cooking night, hands-free cook mode keeps the screen awake so you do not need a printout at all. And if the same dish also shows up as a reel, sharing the reel works too. Our guides on [saving TikTok recipes](../saving-tiktok-recipes/) and the [best app to save TikTok recipes](../app-to-save-tiktok-recipes/) cover that route.
+Once it is in, you get a clean recipe you can search, scale for more servings, add to your weekly meal plan or send to your shopping list. On cooking night, hands-free cook mode keeps the screen awake so you do not need a printout at all. And if the same dish also shows up as a reel, sharing the reel works too. Our guides on [saving TikTok recipes](../how-to-save-recipes-on-tiktok/) and the [best app to save TikTok recipes](../how-to-save-recipes-on-tiktok/) cover that route.
 
 Nasi is free with 3 imports every week. A printed copy in a binder plus a searchable copy on your phone is a pretty safe way to never lose a favorite again.
