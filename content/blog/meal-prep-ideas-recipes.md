@@ -69,7 +69,7 @@ Dinners can be a little more generous. These all reheat in one container with no
 
 ## What can I meal prep for breakfast?
 
-Breakfast is where a little prep pays off the most. Five minutes on a weekday morning becomes zero.
+Breakfast is where a little prep pays off the most. Five minutes on a weekday morning becomes zero. If you would rather drink yours, see how to [prep a week of smoothies in freezer bags](../how-to-meal-prep-smoothie/).
 
 19. **Egg muffins.** Whisked eggs with spinach, peppers and cheese, baked in a muffin tin. Reheat in 30 to 45 seconds.
 20. **Overnight oats.** Oats, milk and yogurt in jars. Add fruit and nuts the morning you eat them.

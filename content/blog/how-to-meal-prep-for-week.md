@@ -132,7 +132,7 @@ Here are 20 ideas to get you started, sorted by how much time they take, and goo
 19. **Beef and barley stew:** filling and very freezer friendly.
 20. **Minestrone:** a vegetable-packed soup that welcomes whatever is in your crisper drawer.
 
-Want more? Our [high-protein meal prep ideas](../meal-prep-ideas-high-protein/) and [breakfast meal prep ideas](../meal-prep-ideas-for-breakfast/) round out the week.
+Want more? Our [high-protein meal prep ideas](../meal-prep-ideas-high-protein/) and [breakfast meal prep ideas](../meal-prep-ideas-for-breakfast/) round out the week, and [smoothie freezer packs](../how-to-meal-prep-smoothie/) take care of the mornings you have no time to sit down.
 
 ## How do you keep meal prep going past week one?
 

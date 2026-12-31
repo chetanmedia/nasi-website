@@ -44,7 +44,7 @@ These take minutes and no stove. Great if your Sunday is already busy.
 4. **Chia pudding.** Chia seeds whisked into milk, chilled until thick, topped with fruit.
 5. **Yogurt parfait jars.** Yogurt and fruit in jars, with granola packed on the side.
 6. **Cottage cheese bowls.** Cottage cheese with berries and honey, or tomatoes and everything seasoning.
-7. **Smoothie packs.** Fruit, spinach and seeds portioned into freezer bags. Blend with milk in the morning.
+7. **Smoothie packs.** Fruit, spinach and seeds portioned into freezer bags. Blend with milk in the morning. Here is [how to meal prep smoothies for the week](../how-to-meal-prep-smoothie/), with ratios and storage times.
 
 ## What are good make-ahead hot breakfasts?
 
