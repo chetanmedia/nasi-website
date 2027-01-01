@@ -1,7 +1,8 @@
 ---
 title: Best ReciMe Alternatives for Saving Social Media Recipes
-description: Looking for apps like ReciMe? Compare 6 ReciMe alternatives, including free options, on social video import, web clipping, price and meal planning.
-date: 2026-11-17
+description: Looking for apps like ReciMe? Compare 5 ReciMe alternatives, including free options, on social video import, web clipping, price and meal planning.
+date: "2026-11-17"
+updated: "2027-01-01"
 cluster: APP
 cover: reel1
 keywords: [apps like recime, recime free alternative, free apps like recime, apps like recime but free, recime app alternative]
@@ -16,7 +17,7 @@ faq:
     a: Check ReciMe's settings and help pages for an export or share option first. If there is no bulk export on your plan, you can re-import your favorite recipes one at a time from the original video or page, or screenshot and scan them into a new app.
 ---
 
-The best apps like ReciMe are Nasi for recipes that start as TikTok, Instagram or Facebook videos, Paprika and Copy Me That for recipes clipped from websites, and Samsung Food or Mealime if you mostly want meal planning. Several of them have free plans, so you can try one with your own saved recipes before you pay. Below we compare six ReciMe alternatives side by side and explain who each one suits.
+The best apps like ReciMe are Nasi for recipes that start as TikTok, Instagram or Facebook videos, Paprika and Copy Me That for recipes clipped from websites, and Samsung Food if you mostly want meal planning. Several of them have free plans, so you can try one with your own saved recipes before you pay. Below we compare five ReciMe alternatives side by side and explain who each one suits.
 
 ## Why do people look for apps like ReciMe?
 
@@ -45,9 +46,8 @@ Here is a quick comparison.
 | Copy Me That | Budget web clipping | No | Yes, browser extension | Yes | Premium $12.99/year | iPhone, Android, web |
 | Recipe Keeper | A long-term digital recipe box | No | Yes | Free tier with a recipe cap | One-time Pro upgrade | iPhone, Android, Windows, Mac, web |
 | Samsung Food | Free meal planning and discovery | Not its main focus | Yes | Yes | Food+ tier (check app) | iPhone, Android, web |
-| Mealime | Ready-made healthy meal plans | No | Not its main focus | Yes | Pro tier (check app) | iPhone, Android, web |
 
-If you used Yummly in the past, note that it shut down in December 2024, so it is no longer an option.
+If you used Yummly or Mealime in the past, note that both have shut down: Yummly in December 2024, and Mealime on October 21, 2026, according to its own closing page. Neither is an option now.
 
 ## What does each ReciMe alternative do best?
 
@@ -88,12 +88,6 @@ Samsung Food is free to use for saving website recipes, planning meals and makin
 **Pick it if:** meal planning matters more to you than a private archive.
 **Skip it if:** you want a quiet place for just your own recipes.
 
-### Mealime: plans made for you
-
-Mealime builds a meal plan and grocery list from its own recipe library. It is more planner than organizer.
-
-**Pick it if:** you want weeknight decisions made for you.
-**Skip it if:** you want to store recipes you found elsewhere.
 
 ## Are there free apps like ReciMe?
 
@@ -109,7 +103,7 @@ Recipe Keeper's free version limits how many recipes you can store. Fine at firs
 
 ### Free with paid extras
 
-Copy Me That, Samsung Food and Mealime are free to use, with paid tiers for extra features.
+Copy Me That and Samsung Food are free to use, with paid tiers for extra features.
 
 For a deeper look at free plans only, see our comparison of [the best free recipe organizer apps](../recipe-organizer-app-free/).
 
@@ -131,7 +125,7 @@ Either keep ReciMe, or pair a video app like Nasi with a web clipper. Two focuse
 
 ### Mostly planning
 
-Samsung Food or Mealime. You can still keep your saved favorites in a separate organizer.
+Samsung Food. You can still keep your saved favorites in a separate organizer.
 
 ## How do you switch apps without losing recipes?
 
