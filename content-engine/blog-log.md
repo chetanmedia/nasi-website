@@ -111,3 +111,4 @@
 - 2026-12-29 | cookbook-recipe-app | Cookbook Apps vs Recipe Apps: What Is the Difference? | ~1760 words | cookbook recipe app (today's row already published; oldest planned; one post per brief)
 - 2026-12-30 | easy-easter-dinner-ideas-for-a-crowd | Easter Dinner for a Crowd | ~1680 words | easy easter dinner ideas for a crowd (no open row for today; oldest planned; one post per brief)
 - 2026-12-31 | how-to-meal-prep-smoothie | How to Meal Prep Smoothies for the Week | ~1602 words | how to meal prep smoothie (Thursday; oldest planned non-seasonal row; orthodox-lent-recipes left planned, more than 6 weeks out; one post per brief)
+- 2027-01-01 rest day (Mon/Thu schedule)
